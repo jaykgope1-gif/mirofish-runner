@@ -61,33 +61,38 @@ def main():
     a.add_argument("seed"); a.add_argument("requirement"); a.add_argument("out")
     a.add_argument("--rounds", type=int, default=10)
     a.add_argument("--agents-per-hour", type=int, default=4)
+    a.add_argument("--interview-pause", type=int, default=20, help="seconds between interviews (free-tier rate limits)")
+    a.add_argument("--resume", metavar="SIMULATION_ID", help="skip steps 1-4 and collect/interview an existing simulation")
     a.add_argument("--question", default="Answer in English, 3-5 short sentences, as yourself: what is your honest reaction, "
                    "what would make you trust or act on this, and what would stop you?")
     o = a.parse_args()
     os.makedirs(o.out, exist_ok=True)
 
-    print("1/6 world definition", flush=True)
-    pid = upload(o.seed, o.requirement, os.path.basename(o.out))
-    print("2/6 knowledge graph", flush=True)
-    tid = call("POST", "/graph/build", {"project_id": pid})["task_id"]
-    wait("graph", lambda: call("GET", f"/graph/task/{tid}")["status"], lambda s: s in ("completed", "failed"))
-    print("3/6 simulated members", flush=True)
-    sid = call("POST", "/simulation/create", {"project_id": pid, "enable_twitter": False, "enable_reddit": True})["simulation_id"]
-    call("POST", "/simulation/prepare", {"simulation_id": sid, "use_llm_for_profiles": True, "parallel_profile_count": 2})
-    wait("prepare", lambda: call("GET", f"/simulation/{sid}")["status"], lambda s: s in ("ready", "failed"), every=15)
+    pid = None
+    sid = o.resume
+    if not o.resume:
+        print("1/6 world definition", flush=True)
+        pid = upload(o.seed, o.requirement, os.path.basename(o.out))
+        print("2/6 knowledge graph", flush=True)
+        tid = call("POST", "/graph/build", {"project_id": pid})["task_id"]
+        wait("graph", lambda: call("GET", f"/graph/task/{tid}")["status"], lambda s: s in ("completed", "failed"))
+        print("3/6 simulated members", flush=True)
+        sid = call("POST", "/simulation/create", {"project_id": pid, "enable_twitter": False, "enable_reddit": True})["simulation_id"]
+        call("POST", "/simulation/prepare", {"simulation_id": sid, "use_llm_for_profiles": True, "parallel_profile_count": 2})
+        wait("prepare", lambda: call("GET", f"/simulation/{sid}")["status"], lambda s: s in ("ready", "failed"), every=15)
 
-    cfg_path = os.path.join(SIM_DIR, sid, "simulation_config.json")
-    cfg = json.load(open(cfg_path))
-    cfg["time_config"]["agents_per_hour_max"] = o.agents_per_hour
-    cfg["time_config"]["agents_per_hour_min"] = max(1, o.agents_per_hour // 2)
-    json.dump(cfg, open(cfg_path, "w"), ensure_ascii=False, indent=2)
+        cfg_path = os.path.join(SIM_DIR, sid, "simulation_config.json")
+        cfg = json.load(open(cfg_path))
+        cfg["time_config"]["agents_per_hour_max"] = o.agents_per_hour
+        cfg["time_config"]["agents_per_hour_min"] = max(1, o.agents_per_hour // 2)
+        json.dump(cfg, open(cfg_path, "w"), ensure_ascii=False, indent=2)
 
-    print("4/6 simulation", flush=True)
-    call("POST", "/simulation/start", {"simulation_id": sid, "platform": "reddit", "max_rounds": o.rounds,
-                                        "enable_graph_memory_update": False, "force": True})
-    log = os.path.join(SIM_DIR, sid, "simulation.log")
-    wait("simulation", lambda: ("finished" if os.path.exists(log) and "模拟循环完成" in open(log, errors="ignore").read() else "running"),
-         lambda s: s == "finished", every=20, limit=3600)
+        print("4/6 simulation", flush=True)
+        call("POST", "/simulation/start", {"simulation_id": sid, "platform": "reddit", "max_rounds": o.rounds,
+                                            "enable_graph_memory_update": False, "force": True})
+        log = os.path.join(SIM_DIR, sid, "simulation.log")
+        wait("simulation", lambda: ("finished" if os.path.exists(log) and "模拟循环完成" in open(log, errors="ignore").read() else "running"),
+             lambda s: s == "finished", every=20, limit=3600)
 
     print("5/6 collecting posts", flush=True)
     db = sqlite3.connect(os.path.join(SIM_DIR, sid, "reddit_simulation.db")); db.row_factory = sqlite3.Row
@@ -98,12 +103,30 @@ def main():
     comments = [{"post": r["post_id"], "by": users.get(r["user_id"]), "text": r["content"]}
                 for r in db.execute("select * from comment")]
 
-    print("6/6 interviews", flush=True)
-    res = call("POST", "/simulation/interview/batch", {"simulation_id": sid, "platform": "reddit", "timeout": 600,
-               "interviews": [{"agent_id": i, "prompt": o.question} for i in agents]}, timeout=900)
-    interviews = [{"member": agents.get(v.get("agent_id")), "answer": v.get("response")}
-                  for v in (res.get("result") or {}).get("results", {}).values()]
+    save(o.out, sid, pid, posts, comments, [])  # keep the posts even if interviews fail
 
+    print("6/6 interviews (one member at a time, to stay under free-tier rate limits)", flush=True)
+    interviews = []
+    for aid, name in agents.items():
+        answer = None
+        for attempt in range(3):
+            try:
+                r = call("POST", "/simulation/interview", {"simulation_id": sid, "agent_id": aid, "prompt": o.question,
+                                                           "platform": "reddit", "timeout": 180}, timeout=240)
+                res = r.get("result") or r
+                answer = res.get("response") or ((res.get("platforms") or {}).get("reddit") or {}).get("response")
+                break
+            except Exception as e:  # usually a 429 from the model provider
+                print(f"  {name}: retry {attempt + 1} ({str(e)[:80]})", flush=True)
+                time.sleep(30)
+        print(f"  interviewed {name}: {'ok' if answer else 'no answer'}", flush=True)
+        interviews.append({"member": name, "answer": answer})
+        time.sleep(o.interview_pause)
+    save(o.out, sid, pid, posts, comments, interviews)
+
+
+def save(out_dir, sid, pid, posts, comments, interviews):
+    o = argparse.Namespace(out=out_dir)
     out = {"simulation_id": sid, "project_id": pid, "posts": posts, "comments": comments, "interviews": interviews}
     json.dump(out, open(os.path.join(o.out, "results.json"), "w"), ensure_ascii=False, indent=2)
     with open(os.path.join(o.out, "results.md"), "w") as f:
