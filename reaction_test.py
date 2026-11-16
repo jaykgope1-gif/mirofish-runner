@@ -1,6 +1,6 @@
 """One-step MiroFish "Reaction Test" runner for TenderFind SA.
 
-Usage (from /home/user/mirofish, with the backend running on :5001):
+Usage (run from the MiroFish folder, or set MIROFISH_DIR; backend running on :5001):
   backend/.venv/bin/python reaction_test.py SEED_FILE "SIMULATION REQUIREMENT" OUT_DIR [--rounds 10] [--agents-per-hour 4]
        [--question "Interview question for every member"]
 
@@ -11,7 +11,8 @@ import argparse, json, mimetypes, os, sqlite3, sys, time, urllib.request, uuid
 
 API = "http://localhost:5001/api"
 HEAD = {"Accept-Language": "en"}  # without this MiroFish answers in Chinese
-SIM_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "backend", "uploads", "simulations")
+# Run from the MiroFish folder (or set MIROFISH_DIR) so we can read the simulation files.
+SIM_DIR = os.path.join(os.environ.get("MIROFISH_DIR", os.getcwd()), "backend", "uploads", "simulations")
 
 
 def call(method, path, body=None, timeout=600):
