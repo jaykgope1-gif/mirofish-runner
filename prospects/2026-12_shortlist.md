@@ -50,3 +50,12 @@ Also check Zep's plan limits before a 500-person run; the knowledge graph for 10
 - Live Smart Nutrition: [livesmartnutrition.co.za](https://livesmartnutrition.co.za/)
 - NUTRITECH: [nutritechfit.com](https://www.nutritechfit.com/)
 - Groq pricing: [CloudZero](https://www.cloudzero.com/blog/groq-pricing/), [Plugsky](https://plugsky.com/articles/groq-pricing), [MorphLLM](https://www.morphllm.com/groq-pricing)
+
+## Update: 1 December 2026 (evening)
+
+- **Silki:** "Purple November" 50% off everything ends **2 Dec at 12:00**. Hellopeter rating **3/5**, with complaints of 7–10 day deliveries and no status updates, the same leak as Fundamentals. ([TikTok](https://www.tiktok.com/@feelsilki.sa?lang=en), [Hellopeter](https://www.hellopeter.com/silki-skincare-products))
+- **Hluma Kids:** "Order by Wednesday 16 December 2026 for delivery before Christmas"; nationwide 3–5 days; free delivery over R650 is probably current. ([Christmas post](https://hlumakids.co.za/blogs/news/proudly-south-african-gifts-for-kids))
+- **Masodi:** free shipping over **R589** on masodiorganics.com (one storefront says R350); also on Amazon.co.za. ([Masodi](https://masodiorganics.com/))
+
+Audit input packs: `client_audits/silki/`, `client_audits/hlumakids/`, `client_audits/masodi/` (research.txt + offers.json).
+Offer B in each pack is a **challenger idea**, not something the brand runs today; reports must say so.
