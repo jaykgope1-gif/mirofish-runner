@@ -1,0 +1,19 @@
+{
+  "requirement": "Simulate how a small panel of South African online shoppers react on a forum to two offers from the fictional brand Glowbar for its Daily SPF 50 Gel. Glowbar is the brand account that posts both offers. Find the top checkout objection and which offer wins on purchase intent.",
+  "brand_hint": "Glowbar",
+  "posts": [
+    "GLOWBAR - OFFER A. 30% off this week: Daily SPF 50 Gel now R139.30 (was R199). R99 delivery under R450. Ships in 3-5 working days.",
+    "GLOWBAR - OFFER B. Buy one Daily SPF 50 Gel, get the second half price to gift: 2 for R298.50. Ends Sunday. R99 delivery under R450."
+  ],
+  "question": "Glowbar (a fictional South African skincare brand) posted two offers for its Daily SPF 50 Gel (50ml, normally R199).\nOFFER A: 30% off, one gel R139.30 + R99 delivery = R238.30, ships in 3-5 working days.\nOFFER B: buy one, get the second half price to gift: 2 gels R298.50 + R99 delivery = R397.50, ends Sunday.\nAnswer as yourself, honestly, in English, using exactly these six labels, each on its own line:\nCHOICE: A, B or NEITHER (which offer you would actually buy this week)\nLIKELIHOOD_A: 0-10 (how likely you are to complete checkout on offer A)\nLIKELIHOOD_B: 0-10 (how likely you are to complete checkout on offer B)\nBIGGEST_HESITATION: the single biggest thing that could stop you completing checkout (one sentence)\nWHY: one or two sentences explaining your choice\nHEADLINE: one ad headline of at most 12 words that would get someone like you to buy",
+  "objection_categories": [
+    "Delivery fee / free-delivery threshold",
+    "Delivery time / arrival before Christmas",
+    "Price / budget",
+    "Trust in brand or website",
+    "Skin reaction / product doubts",
+    "Don't need a second unit / gift fit",
+    "Payment / card issues",
+    "Other"
+  ]
+}
