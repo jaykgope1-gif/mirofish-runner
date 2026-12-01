@@ -24,6 +24,12 @@ Fixes (safe to run more than once):
    each earlier section into one request, which a free tier rejects as too large. Cap both from .env
    (REPORT_TOOL_RESULT_MAX_CHARS, REPORT_PREV_SECTION_MAX_CHARS). Its replies ask for up to 4,096 output
    tokens, over some free tiers' output-tokens-per-minute cap; REPORT_MAX_TOKENS lowers that.
+7. One model for everything burns a single model's daily token quota. Let the simulation and the
+   ReportAgent use their own models (SIM_LLM_MODEL_NAME, REPORT_LLM_MODEL_NAME; both fall back to
+   LLM_MODEL_NAME), so profiles, forum rounds and the report can each run on a different model.
+8. MiroFish's prompt templates are written in Chinese and models often answer in Chinese despite a
+   one-line "Please respond in English". For non-Chinese locales, make the language instruction say
+   that every heading, sentence and JSON value must be in that language.
 """
 import glob, os, sys
 
@@ -177,6 +183,54 @@ def fix_report_context(root):
     return "report context: tool results and earlier sections now capped from .env"
 
 
+def fix_stage_models(root):
+    msgs = []
+    old = 'llm_model = os.environ.get("LLM_MODEL_NAME", "")'
+    new = 'llm_model = os.environ.get("SIM_LLM_MODEL_NAME") or os.environ.get("LLM_MODEL_NAME", "")  # local patch'
+    for name in ("run_reddit_simulation.py", "run_twitter_simulation.py", "run_parallel_simulation.py"):
+        p = os.path.join(root, "backend", "scripts", name)
+        if os.path.exists(p):
+            s = open(p, encoding="utf-8").read()
+            n = s.count(old)
+            if n:
+                open(p, "w", encoding="utf-8").write(s.replace(old, new))
+            msgs.append(f"{name}: {n}")
+    p = os.path.join(root, "backend", "app", "services", "report_agent.py")
+    s = open(p, encoding="utf-8").read()
+    old_r = "        self.llm = llm_client or LLMClient()\n"
+    new_r = ('        # local patch: the report can run on its own model (REPORT_LLM_MODEL_NAME)\n'
+             '        self.llm = llm_client or LLMClient(model=os.environ.get("REPORT_LLM_MODEL_NAME") or None)\n')
+    if old_r in s:
+        s = s.replace(old_r, new_r)
+        if "\nimport os\n" not in s:
+            s = "import os\n" + s
+        open(p, "w", encoding="utf-8").write(s)
+        msgs.append("report model configurable")
+    elif "REPORT_LLM_MODEL_NAME" in s:
+        msgs.append("report model already patched")
+    else:
+        msgs.append("report LLM client not found (changed upstream?)")
+    return "stage models: " + ", ".join(msgs)
+
+
+def fix_language(root):
+    p = os.path.join(root, "backend", "app", "utils", "locale.py")
+    s = open(p, encoding="utf-8").read()
+    if "local patch: insist on the output language" in s:
+        return "language: already patched"
+    old = "    return lang_config.get('llmInstruction', '请使用中文回答。')\n"
+    new = ("    instruction = lang_config.get('llmInstruction', '请使用中文回答。')\n"
+           "    # local patch: insist on the output language, because the prompt templates are in Chinese\n"
+           "    if locale != 'zh':\n"
+           "        instruction += (' Write every heading, sentence and JSON string value in this language only.'\n"
+           "                        ' Do not write any Chinese, even though these instructions are in Chinese.')\n"
+           "    return instruction\n")
+    if old not in s:
+        return "language: instruction not found (changed upstream?)"
+    open(p, "w", encoding="utf-8").write(s.replace(old, new))
+    return "language: non-Chinese runs now insist on that language everywhere"
+
+
 if __name__ == "__main__":
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -187,3 +241,5 @@ if __name__ == "__main__":
     print(fix_personas(root))
     print(fix_sim_throttle(root))
     print(fix_report_context(root))
+    print(fix_stage_models(root))
+    print(fix_language(root))

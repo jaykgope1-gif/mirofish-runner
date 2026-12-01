@@ -1,2 +1,8 @@
 __pycache__/
 *.pyc
+# Never commit credentials (MiroFish keeps its keys in MiroFish/.env, outside this repo)
+.env
+.env.*
+*.env
+# Backend logs from run_fast_audit.py
+client_audits/**/backend.log

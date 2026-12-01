@@ -30,5 +30,45 @@
     "Price / budget": 7,
     "Delivery fee / free-delivery threshold": 4,
     "Payment / card issues": 2
+  },
+  "buyers_of_A_objections": {
+    "Delivery time / arrival before Christmas": 47,
+    "Skin reaction / product doubts": 10,
+    "Price / budget": 4,
+    "Delivery fee / free-delivery threshold": 3,
+    "Payment / card issues": 2,
+    "Trust in brand or website": 1
+  },
+  "choice_by_segment": {
+    "Convenience-first professional": {
+      "A": 10,
+      "NEITHER": 4
+    },
+    "Deal hunter": {
+      "A": 17,
+      "NEITHER": 1
+    },
+    "Festive gift buyer": {
+      "A": 13,
+      "NEITHER": 1,
+      "B": 2
+    },
+    "Sceptical first-timer": {
+      "NEITHER": 12,
+      "A": 2
+    },
+    "Sensitive-skin worrier": {
+      "A": 4,
+      "NEITHER": 6
+    },
+    "Skincare enthusiast": {
+      "A": 12,
+      "NEITHER": 1,
+      "B": 1
+    },
+    "Tight-budget shopper": {
+      "A": 9,
+      "NEITHER": 5
+    }
   }
 }

@@ -20,41 +20,66 @@ backend/.venv/bin/python /path/to/reaction_test.py SEED.md "WHAT TO SIMULATE" OU
 
 `SEED.md` describes the message being tested, the market and the kinds of people in the audience. Results land in `OUT_DIR/results.md` and `results.json`.
 
-## Run an A/B offer test
-
-`ab_offer_test.py` shows a shopper panel two offers, lets them discuss on a simulated forum, interviews every
-panel member with the same structured question (choice, likelihood per offer, biggest hesitation, headline),
-tallies the answers and runs MiroFish's ReportAgent.
+## Run a client offer audit (default path, one command)
 
 ```bash
-cd MIROFISH
-backend/.venv/bin/python /path/to/ab_offer_test.py SEED.txt OUT_DIR --offers offers.json \
-  --rounds 3 --agents-per-hour 12 --interview-types Consumer --interview-model openai/gpt-oss-20b
+python3 run_fast_audit.py BRAND_RESEARCH.txt offers.json client_audits/BRAND
 ```
 
-MiroFish creates one simulated member per person in the knowledge graph, so a 100-member panel needs a
-100-person roster in the seed. See `client_audits/` for a full worked example (seed, offers, outputs, client report).
+`BRAND_RESEARCH.txt` holds the brand, product, price, current promo, delivery terms and public reviews.
+`offers.json` holds the two offers and the interview question (copy `client_audits/offers.json`).
+The script then:
 
-### Groq free tier settings
+1. installs MiroFish next to this repo if it is missing (`git clone` + `uv sync`) and runs `apply_fixes.py`;
+2. adds the free-tier settings and the per-stage model split below to `MiroFish/.env`, keeping anything already set;
+3. appends a synthetic panel of fictional South African shoppers to the research (`--panel 100`, seven
+   buyer types, `--category skincare`), because MiroFish creates one simulated member per person in the seed;
+4. starts the backend and runs `ab_offer_test.py` end to end, then stops the backend. That covers the knowledge
+   graph, personas (with rate-limited personas repaired from the roster), forum rounds with both offers posted
+   by the brand, structured interviews of every roster shopper, objection labels, tallies and the ReportAgent.
 
-The free tier allows about 8,000 tokens per minute and 200,000 tokens per day per model (1,000 output
-tokens per minute on some models). Add these to MiroFish's `.env` after running `apply_fixes.py`:
+Outputs land in `OUT/simulation_output/`: `tally.json` (choice %, likelihoods, objection %, per buyer type),
+`interviews.json`, `results.json` (forum posts) and `report.md` (ReportAgent).
+Render a client report with `tools/render_pdf.sh report.md report.pdf` (A4, prints the page count).
+
+### Model split and free-tier settings
+
+Groq's free tier allows about 8,000 tokens per minute and **200,000 tokens per day per model**, with
+1,000 output tokens per minute on `qwen`. One model for everything runs out mid-audit, so each stage
+has its own model:
+
+| Stage | Model | `.env` key |
+|---|---|---|
+| Ontology, personas, simulation config | `openai/gpt-oss-120b` | `LLM_MODEL_NAME` |
+| Forum rounds | `qwen/qwen3.8-27b` | `SIM_LLM_MODEL_NAME` |
+| ReportAgent | `qwen/qwen3.8-27b` | `REPORT_LLM_MODEL_NAME` |
+| Interviews and objection labels | `openai/gpt-oss-20b` | `--interview-model` |
+
+Keep the ontology on `gpt-oss-120b`: `qwen` truncates the ontology JSON, and `gpt-oss-20b` fails Groq's JSON mode on it.
+`--profile-model`, `--sim-model` and `--report-model` override a stage for one run only.
+
+A 100-shopper audit uses roughly a full day of `gpt-oss-120b` (personas), about half a day of `qwen` and two
+thirds of a day of `gpt-oss-20b`. That is one audit per day on the free tier; a 500-shopper audit needs a paid tier.
+`run_fast_audit.py` writes these throttling settings (the patches in `apply_fixes.py` read them):
 
 ```
-ONTOLOGY_MAX_TEXT_CHARS=16000
-SIM_LLM_CONCURRENCY=2
-CAMEL_RETRY_ATTEMPTS=8
-CAMEL_RETRY_DELAY=15
-REPORT_AGENT_MAX_TOOL_CALLS=3
-REPORT_AGENT_MAX_REFLECTION_ROUNDS=1
-REPORT_TOOL_RESULT_MAX_CHARS=2000
-REPORT_PREV_SECTION_MAX_CHARS=1200
-REPORT_MAX_TOKENS=900
+ONTOLOGY_MAX_TEXT_CHARS=16000        SIM_LLM_CONCURRENCY=2        CAMEL_RETRY_ATTEMPTS=8
+CAMEL_RETRY_DELAY=15                 REPORT_AGENT_MAX_TOOL_CALLS=3 REPORT_AGENT_MAX_REFLECTION_ROUNDS=1
+REPORT_TOOL_RESULT_MAX_CHARS=2000    REPORT_PREV_SECTION_MAX_CHARS=1200  REPORT_MAX_TOKENS=900
 ```
 
-Spread a large run across models. 124 LLM-written personas used up a whole day's tokens on
-`openai/gpt-oss-120b`, so the simulation and the report ran on `qwen/qwen3.8-27b` and the interviews on
-`openai/gpt-oss-20b`.
+### Running the steps by hand
+
+`ab_offer_test.py` can resume part-way: `--stop-after-prepare`, `--project PROJECT_ID` (reuse a built graph),
+`--sim SIMULATION_ID` (reuse prepared personas), `--skip-sim` (interview and report only), `--skip-report`.
+See its docstring. `client_audits/` holds the full Fundamentals Skincare example: seed, offers, outputs,
+client report and outreach.
+
+### Keys
+
+MiroFish reads `LLM_API_KEY` and `ZEP_API_KEY` from `MiroFish/.env`, outside this repo. In a Claude Code
+cloud session the network proxy injects the real Groq and Zep keys, so placeholders work there. Locally,
+put real keys in `MiroFish/.env`. This repo's `.gitignore` blocks `.env` files; never commit keys.
 
 ## Rules
 

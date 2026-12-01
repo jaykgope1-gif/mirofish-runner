@@ -2,7 +2,7 @@
   {
     "agent_id": 0,
     "member": "shireen_moodley_856",
-    "segment": "professional development",
+    "segment": "Convenience-first professional",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The long 10‑day processing time worries me.  \nWHY: I need a quick, reliable product for my sensitive skin and the single‑unit price is better value than buying two.  \nHEADLINE: “Brighten Safely – 15% Vitamin C, 40% Off, Fast Delivery!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -15,7 +15,7 @@
   {
     "agent_id": 1,
     "member": "nomvula_govender_131",
-    "segment": "Local brands",
+    "segment": "Festive gift buyer",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 8  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The 10‑day processing delay could mean it arrives after Christmas.  \nWHY: I need the serum before 24 Dec, and the single bottle at R89.40 fits my budget; the extra bottle in Offer B is extra cost for a gift I’m not certain about.  \nHEADLINE: “Brighten Your Skin Before Christmas – 40% Off Vitamin C Serum”",
     "choice": "A",
     "likelihood_a": 8.0,
@@ -28,7 +28,7 @@
   {
     "agent_id": 2,
     "member": "lwazi_kruger_521",
-    "segment": "local community events",
+    "segment": "Tight-budget shopper",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 8  \nLIKELIHOOD_B: 5  \nBIGGEST_HESITATION: The long 10‑day processing time worries me for holiday gifting.  \nWHY: I need a quick, reliable option for my routine and the price is right.  \nHEADLINE: “Fast‑Track Your Glow with 15% C Serum—Save 40% Today!”",
     "choice": "A",
     "likelihood_a": 8.0,
@@ -41,7 +41,7 @@
   {
     "agent_id": 4,
     "member": "olwethu_mbatha_456",
-    "segment": "Gauteng local news",
+    "segment": "Deal hunter",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 6  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The long processing time of up to 10 working days could delay my needed skin care.  \nWHY: I need the serum quickly and the single purchase at R89.40 is cheaper than buying two; the 10‑day wait is acceptable for me.  \nHEADLINE: “Get 40% off Vitamin C Serum—Fast Delivery, No Code Needed!”",
     "choice": "A",
     "likelihood_a": 6.0,
@@ -54,7 +54,7 @@
   {
     "agent_id": 5,
     "member": "precious_baloyi_685",
-    "segment": "Community volunteering",
+    "segment": "Convenience-first professional",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The 10‑day processing time feels too slow for a quick skincare fix.  \nWHY: I need the serum soon for my sensitive skin and the price is right, but the long wait makes me cautious.  \nHEADLINE: “Brighten Your Skin, Fast – 40% Off, No Code Needed!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -67,7 +67,7 @@
   {
     "agent_id": 8,
     "member": "thulisile_mathebula_459",
-    "segment": "Online payment issues",
+    "segment": "Festive gift buyer",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 8  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The 10‑day processing delay means I might miss the holiday gift window.  \nWHY: I need the serum quickly for my sensitive skin and the 40% discount is a great deal; buying a second bottle would be extra money I can’t justify right now.  \nHEADLINE: “Brighten Your Skin, Not Your Wallet – 40% Off Now!”",
     "choice": "A",
     "likelihood_a": 8.0,
@@ -93,7 +93,7 @@
   {
     "agent_id": 11,
     "member": "raeesa_moodley_600",
-    "segment": "Ozow payment service",
+    "segment": "Skincare enthusiast",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The long 10‑day processing time worries me about missing my Christmas gift deadline.  \nWHY: The 15% serum at R89 is a great deal and I only need one bottle for my routine, so the higher discount outweighs the extra cost of delivery.  \nHEADLINE: “Brighten Your Skin—15% Vitamin C Serum, 40% Off, Free Delivery”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -106,7 +106,7 @@
   {
     "agent_id": 12,
     "member": "karabo_ngcobo_674",
-    "segment": "Instagram trends",
+    "segment": "Festive gift buyer",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 6  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: I’m worried about a potential breakout and the long shipping time.  \nWHY: The single serum at R89.40 fits my budget and I can test it before gifting; the extra cost and wait for a second bottle feels unnecessary now.  \nHEADLINE: “Brighten Your Skin for Less – 40% Off Vitamin C Serum!”",
     "choice": "A",
     "likelihood_a": 6.0,
@@ -119,7 +119,7 @@
   {
     "agent_id": 13,
     "member": "chantelle_makhubela_754",
-    "segment": "budget-friendly beauty",
+    "segment": "Sceptical first-timer",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 0  \nBIGGEST_HESITATION: I’m not comfortable buying from a brand with no reliable online payment options and uncertain return policy.  \nWHY: The price is decent, but my concerns about payment, delivery delays, and lack of a return guarantee outweigh the savings.  \nHEADLINE: “Safe, Budget‑Friendly Vitamin C – Try It, Love It!”",
     "choice": "A",
     "likelihood_a": 3.0,
@@ -132,7 +132,7 @@
   {
     "agent_id": 14,
     "member": "neo_baloyi_953",
-    "segment": "budget beauty",
+    "segment": "Skincare enthusiast",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 6  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The 10‑day processing delay means I might miss my planned use timeline.  \nWHY: I want a quick, affordable boost for my skin and the single serum at R89.40 fits my budget better than buying two.  \nHEADLINE: “Brighten Skin Instantly – 15% Vitamin C at 40% Off!”",
     "choice": "A",
     "likelihood_a": 6.0,
@@ -145,7 +145,7 @@
   {
     "agent_id": 15,
     "member": "riaan_ismail_214",
-    "segment": "Product reviews",
+    "segment": "Tight-budget shopper",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The long processing time of up to 10 working days might delay my projects’ timelines.  \nWHY: I’m budget‑conscious and need the serum quickly for a project deadline; the single‑unit price is cheaper and I can still pay by EFT.  \nHEADLINE: “Save 40% on Vitamin C Serum – Fast Delivery, Easy EFT”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -158,7 +158,7 @@
   {
     "agent_id": 16,
     "member": "liezl_mokoena_793",
-    "segment": "credit card rewards",
+    "segment": "Deal hunter",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 8  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The long 10‑day processing time could delay my projects and I’d risk having to use the serum before I can test it safely.  \nWHY: I’m a budget‑conscious artist who needs quick, reliable supplies, and the single serum at R89.40 fits my budget and timeline better than a bulk offer.  \nHEADLINE: “Brighten Your Skin Fast—15% Vitamin C Serum, R89 Only!”",
     "choice": "A",
     "likelihood_a": 8.0,
@@ -171,7 +171,7 @@
   {
     "agent_id": 17,
     "member": "pamela_venter_393",
-    "segment": "budget-friendly skincare",
+    "segment": "Sensitive-skin worrier",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: I’m worried the 15% vitamin C will still sting my sensitive skin.  \nWHY: The single‑serum deal is cheaper and I’m not ready to risk a breakout, so I’ll take the one at R89.40.  \nHEADLINE: “Gentle 15% Vitamin C – 40% Off, Safe for Sensitive Skin”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -184,7 +184,7 @@
   {
     "agent_id": 18,
     "member": "mpho_modise_651",
-    "segment": "project management",
+    "segment": "Sensitive-skin worrier",
     "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The long 10‑day processing time and risk of irritation with a 15% active.  \nWHY: I’m cautious about a high‑strength vitamin C after past breakouts, and the delayed delivery means I might miss Christmas.  \nHEADLINE: “Gentle, Patch‑Test Friendly Vitamin C – Safe for Sensitive Skin”",
     "choice": "NEITHER",
     "likelihood_a": 3.0,
@@ -197,7 +197,7 @@
   {
     "agent_id": 19,
     "member": "mbali_essop_902",
-    "segment": "sustainable beauty",
+    "segment": "Skincare enthusiast",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The long 10‑day processing time worries me about needing the serum soon.  \nWHY: The single‑unit price is a great deal, and I’m willing to wait a bit for a product that’s scientifically backed; I’ll skip the second bottle for now.  \nHEADLINE: “Brighten Skin, Save Big – 15% Vitamin C Serum at R89.40!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -210,7 +210,7 @@
   {
     "agent_id": 20,
     "member": "bianca_baloyi_671",
-    "segment": "budget-friendly beauty",
+    "segment": "Skincare enthusiast",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The 10‑day processing time could delay my winter skincare routine.  \nWHY: I’m looking for a quick, affordable boost and the single bottle price is best for my budget; the extra bottle in B is unnecessary.  \nHEADLINE: “Brighten Skin Fast – 15% Vitamin C Serum, 40% Off!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -223,7 +223,7 @@
   {
     "agent_id": 21,
     "member": "nomvula_dlamini_410",
-    "segment": "Vitamin C stability",
+    "segment": "Skincare enthusiast",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 6  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The 10‑day processing time feels risky for a product I’m nervous about.  \nWHY: I’m willing to try the 15% serum at a discount, but I don’t want to tie up my budget on a second bottle I might not use, and I’m wary of the long shipping window.  \nHEADLINE: “Lighten, Brighten, Budget‑Smart – Try 15% Vitamin C Today!”",
     "choice": "A",
     "likelihood_a": 6.0,
@@ -236,7 +236,7 @@
   {
     "agent_id": 22,
     "member": "tasneem_nel_683",
-    "segment": "Health & wellness",
+    "segment": "Deal hunter",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 6  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The long 10‑day processing time might delay my project timelines and I risk wasting money.  \nWHY: The discount is significant, and I only need one serum for my routine; the second one is unnecessary for now.  \nHEADLINE: “Brighten Your Skin—15% Vitamin C, 40% Off, Free Delivery!”",
     "choice": "A",
     "likelihood_a": 6.0,
@@ -249,7 +249,7 @@
   {
     "agent_id": 23,
     "member": "nolwazi_pillay_582",
-    "segment": "budget shopping",
+    "segment": "Festive gift buyer",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: I’m worried the 15% Vitamin C might irritate my sensitive skin.  \nWHY: The single serum at R89.40 is cheaper and I can test it before buying a second.  \nHEADLINE: “Brighten Your Skin Safely – 15% Vitamin C at a Steal!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -262,7 +262,7 @@
   {
     "agent_id": 24,
     "member": "sinazo_maseko_576",
-    "segment": "community health",
+    "segment": "Deal hunter",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 5  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The 10‑day processing time could delay my skin routine and I fear it might arrive after Christmas.  \nWHY: I’m a deal hunter and the price is right, but I need a quick delivery and a lower‑risk option for my sensitive skin.  \nHEADLINE: “Brighten Skin Fast—Save 40% Today, No Code Needed!”",
     "choice": "A",
     "likelihood_a": 5.0,
@@ -275,7 +275,7 @@
   {
     "agent_id": 25,
     "member": "masego_smith_763",
-    "segment": "Clicks retailer",
+    "segment": "Festive gift buyer",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The 10‑day processing time might delay my gift wrapping plans.  \nWHY: I need the serum soon for a Secret Santa gift, and the single‑unit price is cheaper than the gift bundle.  \nHEADLINE: “Brighten Your Skin, Not Your Wallet – 40% Off Vitamin C!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -288,7 +288,7 @@
   {
     "agent_id": 26,
     "member": "busisiwe_ntuli_501",
-    "segment": "financial services",
+    "segment": "Convenience-first professional",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The 10‑day processing delay worries me; I need my skincare promptly.  \nWHY: I’m willing to pay the higher delivery fee for the discounted serum and hope it suits my sensitive skin; buying two seems unnecessary and the delivery fee would push the price higher than my budget allows.  \nHEADLINE: “Brighten Your Skin—Save 40% on Vitamin C, Fast Delivery!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -301,7 +301,7 @@
   {
     "agent_id": 27,
     "member": "tasneem_cele_346",
-    "segment": "Health & Wellness",
+    "segment": "Tight-budget shopper",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The long 10‑day processing time might delay my holiday budgeting.  \nWHY: I need a quick, affordable boost for my sensitive skin before school fees rise; the single serum is cheaper and I can wait for delivery.  \nHEADLINE: “Brighten Your Skin, Not Your Wallet – 40% Off Vitamin C!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -314,7 +314,7 @@
   {
     "agent_id": 28,
     "member": "zodwa_ismail_555",
-    "segment": "financial technology",
+    "segment": "Convenience-first professional",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The long 10‑day processing time could delay my program budgets.  \nWHY: I need the serum quickly for a client workshop, and the single‑unit price is cheaper.  \nHEADLINE: “Brighten Skin, Save Time – 15% Vitamin C at R89!”",
     "choice": "A",
     "likelihood_a": 7.0,
@@ -327,7 +327,7 @@
   {
     "agent_id": 29,
     "member": "nicole_mabaso_249",
-    "segment": "Debit card payments",
+    "segment": "Deal hunter",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 8  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The long 10‑day processing time risks missing my holiday schedule.  \nWHY: The single serum at R89.40 plus R99 delivery keeps the total below my budget, and I only need one.  \nHEADLINE: “Brighten Skin, Save Big – 15% Vitamin C at R89!”",
     "choice": "A",
     "likelihood_a": 8.0,
@@ -340,7 +340,7 @@
   {
     "agent_id": 31,
     "member": "anisha_fourie_798",
-    "segment": "Holiday deals",
+    "segment": "Festive gift buyer",
     "answer": "CHOICE: NEITHER\nLIKELIHOOD_A: 2\nLIKELIHOOD_B: 1\nBIGGEST_HESITATION: The 10‑day processing time worries me about needing the product before the holiday rush.\nWHY: I’m cautious about spending on something that could irritate my sensitive skin, and the long wait makes it impractical.\nHEADLINE: Gentle Vitamin C Serum: Safe for Sensitive Skin, No Irritation.",
     "choice": "NEITHER",
     "likelihood_a": 2.0,
@@ -366,7 +366,7 @@
   {
     "agent_id": 33,
     "member": "xolani_smith_109",
-    "segment": "e‑commerce logistics",
+    "segment": "Sceptical first-timer",
     "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not comfortable buying from an unfamiliar online brand with unverified reviews and uncertain delivery reliability.  \nWHY: The price is tempting, but my past experience with breakouts from active ingredients and the lack of trust in the seller’s logistics make me hesitant to risk my sensitive skin.  \nHEADLINE: “Safe, Tested Skincare—Feel Confident, Not Risky!”",
     "choice": "NEITHER",
     "likelihood_a": 2.0,
@@ -392,7 +392,7 @@
   {
     "agent_id": 35,
     "member": "courtney_hendricks_418",
-    "segment": "hand health",
+    "segment": "Sceptical first-timer",
     "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m worried the vitamin C might irritate my already dry hands and I prefer in‑store checks for authenticity.  \nWHY: I’ve already bought a niacinamide serum in‑store and trust physical retail; online deals feel risky for skin that’s prone to breakouts.  \nHEADLINE: “Safe, Tested Skincare – Shop In‑Store, No Surprises!”",
     "choice": "NEITHER",
     "likelihood_a": 2.0,
@@ -665,7 +665,7 @@
   {
     "agent_id": 66,
     "member": "mandisa_gumede_155",
-    "segment": "Local Community",
+    "segment": "Skincare enthusiast",
     "answer": "CHOICE: B  \nLIKELIHOOD_A: 4  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: The long 10‑day processing time might delay my holiday plans.  \nWHY: I want a second bottle for gifting and the 50% off on the second is a better value, plus I’ll have a backup if the first causes irritation.  \nHEADLINE: “Double‑Dose Vitamin C – Buy One, Get One Half‑Price!”",
     "choice": "B",
     "likelihood_a": 4.0,
@@ -821,7 +821,7 @@
   {
     "agent_id": 81,
     "member": "sibusiso_petersen_174",
-    "segment": "time management",
+    "segment": "Convenience-first professional",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 6  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The 10‑day processing delay worries me more than the price.  \nWHY: I need a quick fix for my sensitive skin and the single serum at R89.40 is affordable and fits my budget, but I’m hesitant about the long delivery time.  \nHEADLINE: “Sensitive Skin? Quick, Affordable Vitamin C – 40% Off Today!”",
     "choice": "A",
     "likelihood_a": 6.0,
@@ -1003,7 +1003,7 @@
   {
     "agent_id": 97,
     "member": "kayla_kruger_148",
-    "segment": "gift ideas",
+    "segment": "Festive gift buyer",
     "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: Delivery times of up to 10 working days risk missing Christmas.  \nWHY: The single serum at R89.40 is cheaper and I only need one; I’ll use Ozow for instant payment.  \nHEADLINE: “Brighten Skin Fast—15% Vitamin C Serum, R89 Only!”",
     "choice": "A",
     "likelihood_a": 7.0,
