@@ -4,26 +4,26 @@ STATUS
 - Version 2 (directly below) uses the post-Black Friday angle. It is NOT SENT. Don't send it to support@ again (that
   would be a second unsolicited contact). Use it if you find a named marketing contact, or as your reply if the
   support inbox answers. Attach the updated client_audits/audit_report.pdf.
+- Version 2 is saved as a Gmail draft with the updated PDF attached (1 December 2026), addressed to your own
+  account as a placeholder because Gmail needs a recipient to attach files; swap in the real
+  recipient and send from Gmail. It has no sign-off; your Gmail signature is appended.
 
 ============================================================
 VERSION 2: post-Black Friday / Christmas gifting angle (not sent)
 ============================================================
-Subject: After tonight, one line on your site could cost you December gift sales
+Subject: One line on your site could cost you December gift sales
 
 Hi Fundamentals marketing team,
 
-Your Black Friday sale ends at 10pm tonight, and from tomorrow your shoppers are buying Christmas gifts. That's when the "order processing may take up to 10 working days" notice starts doing real damage.
+With Black Friday over, your shoppers are now buying Christmas gifts, and that's when the "order processing may take up to 10 working days" notice starts doing real damage.
 
-I ran your 15% Vitamin C Serum offer through a simulated test with 100 South African online shoppers. 55% named that notice as the thing most likely to stop them paying, because they can't tell if it will arrive before Christmas. The single serum still beat a "buy one, get 50% off a second to gift" bundle 67% to 3%; even the gift buyers wanted one serum they could trust to arrive.
+I ran your 15% Vitamin C Serum offer through a simulated test with 100 South African online shoppers. 55% named that notice as the thing most likely to stop them paying, because they can't tell if it will arrive before Christmas. The single serum still beat a "buy one, get 50% off a second to gift" bundle 67% to 3%; even most gift buyers chose the single serum.
 
 The attached 1-page audit shows the fix: a clear Christmas delivery cut-off date, a nudge to your Clicks stockists for first-time buyers who'd rather buy in-store, and a rewritten headline for the rest of December. It's yours to keep, no strings. (It's a rehearsal of likely shopper reactions, not a sales forecast.)
 
 If it's useful, I also run a full 500-shopper stress test on January launch campaigns for R3,500, so you know what works before you spend on ads.
 
 Would a 10-minute call this week be useful?
-
-Kind regards,
-TenderFind SA
 
 If you'd rather not hear from us again, just reply "no thanks" and we won't contact you further.
 
