@@ -6,7 +6,9 @@ STATUS
   support inbox answers. Attach the updated client_audits/audit_report.pdf.
 - Version 2 is saved as a Gmail draft with the updated PDF attached (1 December 2026), addressed to your own
   account as a placeholder because Gmail needs a recipient to attach files; swap in the real
-  recipient and send from Gmail. It has no sign-off; your Gmail signature is appended.
+  recipient and send from Gmail. Signed as Job Kgope, Founder, Rehearsal Lab (replaced the earlier unsigned draft).
+- Version 1 was signed "TenderFind SA". If Fundamentals replies, answer as Rehearsal Lab and add one line:
+  "Rehearsal Lab is our new name for this service, so you'll see it from me from now on."
 
 ============================================================
 VERSION 2: post-Black Friday / Christmas gifting angle (not sent)
@@ -24,6 +26,12 @@ The attached 1-page audit shows the fix: a clear Christmas delivery cut-off date
 If it's useful, I also run a full 500-shopper stress test on January launch campaigns for R3,500, so you know what works before you spend on ads.
 
 Would a 10-minute call this week be useful?
+
+Thanks,
+Job Kgope
+Founder, Rehearsal Lab
+We test offers and ads on simulated South African shoppers before you spend.
+069 289 8507
 
 If you'd rather not hear from us again, just reply "no thanks" and we won't contact you further.
 

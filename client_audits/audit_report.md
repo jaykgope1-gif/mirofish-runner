@@ -4,7 +4,7 @@ title: "Fundamentals Skincare: December Checkout Audit"
 
 # December Checkout Audit: 15% Vitamin C Serum
 
-Prepared for the Fundamentals Skincare marketing team · 1 December 2026 · Buyer-reaction test with 100 South African online shoppers
+**Rehearsal Lab** · Prepared for the Fundamentals Skincare marketing team · 1 December 2026
 
 ## The Revenue Leak
 
@@ -40,6 +40,6 @@ Price (7%), the R99 delivery fee (4%) and payment issues (2%) were minor. Even a
 
 ## Next Step
 
-Before you spend on your January launch, let us run the **full 500-buyer campaign stress test**: your launch offer, ad copy and price tested against 500 South African shoppers, with a ranked fix list. **R3,500, fixed fee.** Reply to book your slot.
+Before you spend on your January launch, let us run the **full 500-buyer campaign stress test**: your launch offer, ad copy and price tested against 500 South African shoppers, with a ranked fix list. **R3,500, fixed fee.** To book: Job Kgope, 069 289 8507.
 
 <p class="fine">How we tested: 100 simulated South African online shoppers across seven buyer types (deal hunters, gift buyers, first-timers, tight budgets, sensitive skin, skincare enthusiasts, time-poor professionals), built from your public offer, reviews and SA e-commerce research, saw both offers in a shopping-forum setting, then each answered the same checkout questions. A rehearsal of likely reactions, not a sales forecast. Offers as published on fundamentals-skincare.co.za, 1 December 2026.</p>
