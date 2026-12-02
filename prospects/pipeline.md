@@ -16,9 +16,9 @@ without Job's "send"; no reply 5 working days after sending → `Closed`, no cha
 | Jenam Online | Researched | find on jenamonline.co.za | — | — | — | Gift sets; basket-to-free-delivery angle. |
 | Live Smart Nutrition | Researched | find on site | — | — | — | Tiered spend discount ended 30 Nov. |
 | NUTRITECH | Researched | find on site | — | — | — | Thin public detail; lowest priority. |
-| Suki Suki Naturals | Researched (batch 2) | hello@sukisukinaturals.com (official contact page) · founder Linda Gieskes-Mwamba | — | — | — | Suggested audit Mon 7 Dec. |
-| Laud Beauty | Researched (batch 2) | sales@laudbeauty.com (official site) · founder Jeri Mookana | — | — | — | Trial kits; free delivery over R850. Suggested Tue 8 Dec. |
-| Naturals Beauty | Researched (batch 2) | tanya@naturalsbeauty.co.za (Tanya du Bois, key contact; directory listings, verify) · info@naturalsbeauty.co.za | — | — | — | Gift boxes; free shipping over R800 (some pages R750). Suggested Wed 9 Dec. |
+| Suki Suki Naturals | Researched (batch 2) | hello@sukisukinaturals.com (official contact page) · founder Linda Gieskes-Mwamba | Mon 7 Dec, 15:00 (scheduled) | — | — | |
+| Laud Beauty | Researched (batch 2) | sales@laudbeauty.com (official site) · founder Jeri Mookana | Tue 8 Dec, 15:00 (scheduled) | — | — | Trial kits; free delivery over R850. |
+| Naturals Beauty | Researched (batch 2) | tanya@naturalsbeauty.co.za (Tanya du Bois, key contact; directory listings, verify) · info@naturalsbeauty.co.za | Wed 9 Dec, 15:00 (scheduled) | — | — | Gift boxes; free shipping over R800 (some pages R750). |
 | Nilotiqa | Researched (batch 2) | info@nilotiqa.com (official contact page) · founder Thokozile Mangwiro | — | — | — | Clicks/Dis-Chem/PnP; distributed by Sunpac, may have an agency. |
 | iNtombi | Researched (batch 2) | Instagram @intombi_sa (no website or email found) · founder Mmakgabo Dlomo | — | — | — | Young haircare brand (2022). DM only. |
 | Yanda Cosmetics | Researched (batch 2) | yanda.jola@gmail.com (2023 profile, verify) · Instagram @yandacosmetics · founder Ayanda Majola | — | — | — | Sold on Makro, Zando, Takealot; website offline. |
