@@ -6,3 +6,5 @@ __pycache__/
 *.env
 # Backend logs from run_fast_audit.py
 client_audits/**/backend.log
+# Live run logs from run_fast_audit.py
+client_audits/**/run.log
