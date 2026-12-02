@@ -23,6 +23,19 @@ Leads I looked at and **dropped**: Dermalogica, L'Occitane, Clinique (global bra
 Local Is Lekker ZA (mohair décor: hard to tie to the offer-test pitch), Swaza Naturals and Ruya Naturals
 (no trace found online).
 
+## Contacts found (2 Dec 2026, second search)
+
+| Brand | Best contact | Where it came from |
+|---|---|---|
+| Masodi Organics | info@masodiorganics.com (also sales@masodiorganics.com) | Official contact page ([link](https://masodiorganics.com/pages/contact-us)) |
+| Suki Suki Naturals | hello@sukisukinaturals.com | Official contact page ([link](https://sukisukinaturals.com/pages/contact)) |
+| Laud Beauty | sales@laudbeauty.com | Official site, homepage and stockist page ([link](https://laudbeauty.com/pages/wholesale)) |
+| Nilotiqa | info@nilotiqa.com | Official contact page ([link](https://www.nilotiqa.com/contact-us/)) |
+| Naturals Beauty | tanya@naturalsbeauty.co.za (Tanya du Bois); info@naturalsbeauty.co.za | Business directories, not the brand's site: verify ([Cape Trade Portal](https://capetradeportal.com/exporters/naturals-beauty/company_overview/), [EcoHubMap](https://www.ecohubmap.com/company/business/naturals-beauty/83q4m1e0rl1xyegea)) |
+| Yanda Cosmetics | yanda.jola@gmail.com; Instagram @yandacosmetics | 2023 profile ([Lionesses of Africa](https://www.lionessesofafrica.com/blog/2023/3/5/ayanda-majola-a-south-african-entrepreneur-building-a-niche-beauty-brand-for-sensitive-skin)), [Instagram](https://www.instagram.com/yandacosmetics/) |
+| iNtombi | Instagram @intombi_sa only | [Instagram](https://www.instagram.com/intombi_sa/) |
+| Hluma Kids | Instagram @hlumakids only (no email anywhere indexed) | [hlumakids.co.za](https://hlumakids.co.za/) footer links |
+
 ## What Job needs to do
 
 1. For leads 1–3, open the brand's site and Instagram, confirm the hero product, price and delivery terms,

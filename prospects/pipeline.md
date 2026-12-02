@@ -10,18 +10,18 @@ without Job's "send"; no reply 5 working days after sending → `Closed`, no cha
 |---|---|---|---|---|---|---|
 | Fundamentals Skincare | **Sent** | support@fundamentals-skincare.co.za (email) | 1 Dec: single serum 67% vs bundle 3%; 55% put off by "up to 10 working days" | 1 Dec, signed "TenderFind SA" (v1) | **Tue 8 Dec** | Reply check Fri 4 Dec. If they reply, answer as Rehearsal Lab (v2 draft ready) and mention the new name. Instagram DM held unless the email bounced. |
 | Silki | **Sent** | hey@feelsilki.com (email) · @feelsilki | 2 Dec: tracked delivery / store collect 91% vs current offer 5%; top worry "arrive before Christmas?" 36% | 2 Dec, signed Rehearsal Lab (Gmail thread 1a236cd8ff7692a2) | **Wed 9 Dec** | Reply check Fri 4 Dec. Instagram DM held (one approach only). |
-| Hluma Kids | **Audit scheduled** | find on hlumakids.co.za | Thu 3 Dec, 15:00 | — | — | Testing 1 jar vs 3 jars for R690 (free delivery). |
-| Masodi Organics | **Audit scheduled** | find on masodiorganics.com | Fri 4 Dec, 18:00 | — | — | Testing online-only vs "buy today at Clicks / Pick n Pay". |
+| Hluma Kids | **Audit scheduled** | Instagram @hlumakids (no email published; DM is the channel) | Thu 3 Dec, 15:00 | — | — | Testing 1 jar vs 3 jars for R690 (free delivery). Site now says free delivery over R650, order by 16 Dec. |
+| Masodi Organics | **Audit scheduled** | info@masodiorganics.com (official contact page; sales@ also listed) · founder Liz Letsoalo | Fri 4 Dec, 18:00 | — | — | Testing online-only vs "buy today at Clicks / Pick n Pay". |
 | TITAN Nutrition | Researched | carmen@titanworld.co.za (named person) | — | — | — | Supplements; post-Black Friday angle. |
 | Jenam Online | Researched | find on jenamonline.co.za | — | — | — | Gift sets; basket-to-free-delivery angle. |
 | Live Smart Nutrition | Researched | find on site | — | — | — | Tiered spend discount ended 30 Nov. |
 | NUTRITECH | Researched | find on site | — | — | — | Thin public detail; lowest priority. |
-| Suki Suki Naturals | Researched (batch 2) | Linda Gieskes-Mwamba, founder · info@sukisukinaturals.co.za (verify) · @sukisukinaturals | — | — | — | Suggested audit Mon 7 Dec. |
-| Laud Beauty | Researched (batch 2) | Jeri Mookana, founder · find on laudbeauty.com | — | — | — | Trial kits; free delivery over R850. Suggested Tue 8 Dec. |
-| Naturals Beauty | Researched (batch 2) | Tanya du Bois (directory) · find on naturalsbeauty.co.za | — | — | — | Gift boxes; free shipping over R750. Suggested Wed 9 Dec. |
-| Nilotiqa | Researched (batch 2) | Thokozile Mangwiro, founder · find on nilotiqa.com | — | — | — | Clicks/Dis-Chem/PnP; may have an agency. |
-| iNtombi | Researched (batch 2) | Mmakgabo Dlomo, founder · find on Instagram | — | — | — | Young haircare brand (2022). |
-| Yanda Cosmetics | Researched (batch 2) | Ayanda Majola, founder · find on Instagram | — | — | — | Sensitive-skin care; small. |
+| Suki Suki Naturals | Researched (batch 2) | hello@sukisukinaturals.com (official contact page) · founder Linda Gieskes-Mwamba | — | — | — | Suggested audit Mon 7 Dec. |
+| Laud Beauty | Researched (batch 2) | sales@laudbeauty.com (official site) · founder Jeri Mookana | — | — | — | Trial kits; free delivery over R850. Suggested Tue 8 Dec. |
+| Naturals Beauty | Researched (batch 2) | tanya@naturalsbeauty.co.za (Tanya du Bois, key contact; directory listings, verify) · info@naturalsbeauty.co.za | — | — | — | Gift boxes; free shipping over R800 (some pages R750). Suggested Wed 9 Dec. |
+| Nilotiqa | Researched (batch 2) | info@nilotiqa.com (official contact page) · founder Thokozile Mangwiro | — | — | — | Clicks/Dis-Chem/PnP; distributed by Sunpac, may have an agency. |
+| iNtombi | Researched (batch 2) | Instagram @intombi_sa (no website or email found) · founder Mmakgabo Dlomo | — | — | — | Young haircare brand (2022). DM only. |
+| Yanda Cosmetics | Researched (batch 2) | yanda.jola@gmail.com (2023 profile, verify) · Instagram @yandacosmetics · founder Ayanda Majola | — | — | — | Sold on Makro, Zando, Takealot; website offline. |
 
 ## Log
 
@@ -30,3 +30,4 @@ without Job's "send"; no reply 5 working days after sending → `Closed`, no cha
 - **2 Dec 2026:** Silki audit run (100 simulated shoppers; 47 profiles used the simpler fallback after the daily model limit; summary step skipped, not needed). Audit PDF + email draft to hey@feelsilki.com saved, not sent.
 - **2 Dec 2026:** Silki email sent by Job from Gmail to hey@feelsilki.com with the audit PDF.
 - **2 Dec 2026:** 6 new leads researched (prospects/2026-12_leads_batch2.md); sales kit (business/sales_kit.md) and social post drafts (business/social_posts.md) written.
+- **2 Dec 2026:** contact search: emails found for Masodi, Suki Suki, Laud, Nilotiqa, Naturals Beauty, Yanda; Hluma Kids and iNtombi have no published email (Instagram DM only).
