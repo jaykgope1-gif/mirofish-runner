@@ -16,6 +16,12 @@ without Job's "send"; no reply 5 working days after sending → `Closed`, no cha
 | Jenam Online | Researched | find on jenamonline.co.za | — | — | — | Gift sets; basket-to-free-delivery angle. |
 | Live Smart Nutrition | Researched | find on site | — | — | — | Tiered spend discount ended 30 Nov. |
 | NUTRITECH | Researched | find on site | — | — | — | Thin public detail; lowest priority. |
+| Suki Suki Naturals | Researched (batch 2) | Linda Gieskes-Mwamba, founder · info@sukisukinaturals.co.za (verify) · @sukisukinaturals | — | — | — | Suggested audit Mon 7 Dec. |
+| Laud Beauty | Researched (batch 2) | Jeri Mookana, founder · find on laudbeauty.com | — | — | — | Trial kits; free delivery over R850. Suggested Tue 8 Dec. |
+| Naturals Beauty | Researched (batch 2) | Tanya du Bois (directory) · find on naturalsbeauty.co.za | — | — | — | Gift boxes; free shipping over R750. Suggested Wed 9 Dec. |
+| Nilotiqa | Researched (batch 2) | Thokozile Mangwiro, founder · find on nilotiqa.com | — | — | — | Clicks/Dis-Chem/PnP; may have an agency. |
+| iNtombi | Researched (batch 2) | Mmakgabo Dlomo, founder · find on Instagram | — | — | — | Young haircare brand (2022). |
+| Yanda Cosmetics | Researched (batch 2) | Ayanda Majola, founder · find on Instagram | — | — | — | Sensitive-skin care; small. |
 
 ## Log
 
@@ -23,3 +29,4 @@ without Job's "send"; no reply 5 working days after sending → `Closed`, no cha
 - **1 Dec 2026:** input packs prepared for Silki, Hluma Kids and Masodi; audits scheduled 2–4 Dec.
 - **2 Dec 2026:** Silki audit run (100 simulated shoppers; 47 profiles used the simpler fallback after the daily model limit; summary step skipped, not needed). Audit PDF + email draft to hey@feelsilki.com saved, not sent.
 - **2 Dec 2026:** Silki email sent by Job from Gmail to hey@feelsilki.com with the audit PDF.
+- **2 Dec 2026:** 6 new leads researched (prospects/2026-12_leads_batch2.md); sales kit (business/sales_kit.md) and social post drafts (business/social_posts.md) written.
