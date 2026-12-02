@@ -10,8 +10,8 @@ without Job's "send"; no reply 5 working days after sending → `Closed`, no cha
 |---|---|---|---|---|---|---|
 | Fundamentals Skincare | **Sent** | support@fundamentals-skincare.co.za (email) | 1 Dec: single serum 67% vs bundle 3%; 55% put off by "up to 10 working days" | 1 Dec, signed "TenderFind SA" (v1) | **Tue 8 Dec** | Reply check Fri 4 Dec. If they reply, answer as Rehearsal Lab (v2 draft ready) and mention the new name. Instagram DM held unless the email bounced. |
 | Silki | **Sent** | hey@feelsilki.com (email) · @feelsilki | 2 Dec: tracked delivery / store collect 91% vs current offer 5%; top worry "arrive before Christmas?" 36% | 2 Dec, signed Rehearsal Lab (Gmail thread 1a236cd8ff7692a2) | **Wed 9 Dec** | Reply check Fri 4 Dec. Instagram DM held (one approach only). |
-| Hluma Kids | **Audit scheduled** | find on hlumakids.co.za | Thu 3 Dec, 12:30 | — | — | Testing 1 jar vs 3 jars for R690 (free delivery). |
-| Masodi Organics | **Audit scheduled** | find on masodiorganics.com | Fri 4 Dec, 12:30 | — | — | Testing online-only vs "buy today at Clicks / Pick n Pay". |
+| Hluma Kids | **Audit scheduled** | find on hlumakids.co.za | Thu 3 Dec, 15:00 | — | — | Testing 1 jar vs 3 jars for R690 (free delivery). |
+| Masodi Organics | **Audit scheduled** | find on masodiorganics.com | Fri 4 Dec, 18:00 | — | — | Testing online-only vs "buy today at Clicks / Pick n Pay". |
 | TITAN Nutrition | Researched | carmen@titanworld.co.za (named person) | — | — | — | Supplements; post-Black Friday angle. |
 | Jenam Online | Researched | find on jenamonline.co.za | — | — | — | Gift sets; basket-to-free-delivery angle. |
 | Live Smart Nutrition | Researched | find on site | — | — | — | Tiered spend discount ended 30 Nov. |
