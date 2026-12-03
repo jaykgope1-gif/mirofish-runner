@@ -1,0 +1,79 @@
+{
+  "panel_size": 100,
+  "valid_answers": 100,
+  "choice_pct": {
+    "A": 9.0,
+    "B": 56.0,
+    "NEITHER": 35.0
+  },
+  "choice_counts": {
+    "B": 56,
+    "NEITHER": 35,
+    "A": 9
+  },
+  "mean_likelihood": {
+    "A": 3.1,
+    "B": 5.19
+  },
+  "objection_pct": {
+    "Product doubts (mess, safety, age fit)": 73.0,
+    "Delivery fee / free-delivery threshold": 9.0,
+    "Price / budget": 5.0,
+    "Trust in brand or website": 5.0,
+    "Payment / card issues": 3.0,
+    "Delivery time / arrival before Christmas": 3.0,
+    "Other": 1.0,
+    "Don't need more than one / gift fit": 1.0
+  },
+  "objection_counts": {
+    "Product doubts (mess, safety, age fit)": 73,
+    "Delivery fee / free-delivery threshold": 9,
+    "Price / budget": 5,
+    "Trust in brand or website": 5,
+    "Payment / card issues": 3,
+    "Delivery time / arrival before Christmas": 3,
+    "Other": 1,
+    "Don't need more than one / gift fit": 1
+  },
+  "buyers_of_A_objections": {
+    "Product doubts (mess, safety, age fit)": 7,
+    "Delivery time / arrival before Christmas": 1,
+    "Delivery fee / free-delivery threshold": 1
+  },
+  "choice_by_segment": {
+    "Convenience-first professional": {
+      "B": 8,
+      "NEITHER": 5,
+      "A": 1
+    },
+    "Deal hunter": {
+      "NEITHER": 4,
+      "B": 13,
+      "A": 1
+    },
+    "Festive gift buyer": {
+      "B": 9,
+      "NEITHER": 4,
+      "A": 3
+    },
+    "Kids' toys and gifts enthusiast": {
+      "NEITHER": 1,
+      "B": 12,
+      "A": 1
+    },
+    "Product-risk worrier": {
+      "B": 4,
+      "A": 1,
+      "NEITHER": 5
+    },
+    "Sceptical first-timer": {
+      "NEITHER": 8,
+      "B": 6
+    },
+    "Tight-budget shopper": {
+      "NEITHER": 8,
+      "A": 2,
+      "B": 4
+    }
+  }
+}
