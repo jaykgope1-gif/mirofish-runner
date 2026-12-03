@@ -1,0 +1,107 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  :root{--bg:#12101f;--card:#1d1a30;--ink:#f6f3ff;--muted:#a59fc4;--win:#7cf2a4;--lose:#6b6688;--accent:#c7b8ff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:"Inter","Inter Display",sans-serif;color:var(--ink)}
+  .glow{position:absolute;inset:0;background:radial-gradient(900px 700px at 80% 15%,#3a2a7a55,transparent 70%),radial-gradient(800px 800px at 10% 90%,#1f6b4a40,transparent 70%)}
+  .scene{position:absolute;left:90px;right:90px;top:300px;bottom:380px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+  .kicker{font-size:34px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:36px}
+  h1{font-size:112px;line-height:1.02;font-weight:800;letter-spacing:-.02em}
+  h2{font-size:76px;line-height:1.08;font-weight:800;letter-spacing:-.01em}
+  .sub{font-size:44px;line-height:1.3;color:var(--muted);margin-top:40px;font-weight:500}
+  .card{background:var(--card);border-radius:36px;padding:44px 48px;margin:18px 0;border:3px solid transparent}
+  .card .tag{font-size:30px;font-weight:800;letter-spacing:.12em;color:var(--muted);margin-bottom:14px}
+  .card .price{font-size:64px;font-weight:800}
+  .card .line{font-size:38px;line-height:1.35;color:#d9d4f2;margin-top:12px}
+  .card.b{border-color:var(--win)} .card.b .tag{color:var(--win)}
+  .bars{display:flex;gap:70px;align-items:flex-end;height:900px;margin-top:30px;justify-content:center}
+  .bar{width:330px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+  .bar .num{font-size:120px;font-weight:800;margin-bottom:18px;font-variant-numeric:tabular-nums}
+  .bar .fill{width:100%;border-radius:28px 28px 10px 10px}
+  .bar .lbl{font-size:36px;font-weight:700;margin-top:26px;color:var(--muted);text-align:center;line-height:1.25}
+  .barA .fill{background:var(--lose)} .barB .fill{background:var(--win)} .barB .num{color:var(--win)}
+  .quote{font-size:84px;font-weight:800;line-height:1.1}
+  .big{font-size:230px;font-weight:800;color:var(--win);line-height:1;margin-top:40px;font-variant-numeric:tabular-nums}
+  .step{font-size:50px;line-height:1.3;font-weight:600;margin-top:34px;padding-left:70px;position:relative}
+  .step b{color:var(--win)}
+  .step:before{content:"✓";position:absolute;left:0;color:var(--win);font-weight:800}
+  .brand{position:absolute;left:90px;right:90px;bottom:400px;opacity:0}
+  .brand .n{font-size:60px;font-weight:800}
+  .brand .t{font-size:36px;color:var(--muted);margin-top:12px;line-height:1.35}
+  .brand .cta{display:inline-block;margin-top:34px;background:var(--win);color:#0d2a18;font-weight:800;font-size:40px;padding:22px 38px;border-radius:999px}
+  .fine{position:absolute;left:90px;right:90px;bottom:300px;font-size:28px;color:#8a84aa;text-align:center}
+</style></head>
+<body>
+<div class="glow"></div>
+
+<section class="scene" id="s1">
+  <div class="kicker">December offer test</div>
+  <h1>Same serum.<br>Same price.<br><span style="color:var(--win)">Different promise.</span></h1>
+  <div class="sub">100 simulated South African shoppers. Two offers. Which one would they buy?</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="kicker">The two offers</div>
+  <div class="card a"><div class="tag">OFFER A</div><div class="price">R249</div>
+    <div class="line">Free shipping over R550.<br>No delivery date.</div></div>
+  <div class="card b"><div class="tag">OFFER B</div><div class="price">R249</div>
+    <div class="line">Order by 15 Dec for tracked delivery before Christmas, with SMS updates.<br>Or collect in-store.</div></div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="kicker">Would buy this week</div>
+  <div class="bars">
+    <div class="bar barA"><div class="num" id="nA">0%</div><div class="fill" id="fA"></div><div class="lbl">Offer A<br>no date</div></div>
+    <div class="bar barB"><div class="num" id="nB">0%</div><div class="fill" id="fB"></div><div class="lbl">Offer B<br>clear date</div></div>
+  </div>
+</section>
+
+<section class="scene" id="s4">
+  <div class="kicker">The #1 worry at checkout</div>
+  <div class="quote">“Will it arrive before Christmas?”</div>
+  <div class="big" id="n36">0%</div>
+  <div class="sub" style="margin-top:20px">of shoppers named it. Price? Only 8%.</div>
+</section>
+
+<section class="scene" id="s5">
+  <div class="kicker">Selling online this December?</div>
+  <h2>Show your Christmas cut-off date.</h2>
+  <div class="step">On your <b>banner</b></div>
+  <div class="step">On every <b>product page</b></div>
+  <div class="step">At <b>checkout</b></div>
+</section>
+
+<div class="brand" id="brand">
+  <div class="n">Rehearsal Lab</div>
+  <div class="t">We test offers and ads on simulated South African shoppers before you spend.</div>
+  <div class="cta">DM “TEST” to try yours</div>
+</div>
+<div class="fine">Simulated shoppers: a rehearsal of likely reactions, not a sales forecast.</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+// scene windows [start,end] in seconds
+const W={s1:[0,3.2],s2:[3.2,7.2],s3:[7.2,11.4],s4:[11.4,14.6],s5:[14.6,18.5]};
+function vis(id,t){const [a,b]=W[id];const i=ease((t-a)/0.45), o=id==='s5'?1:1-ease((t-(b-0.35))/0.35);
+  return (t<a||t>b)?0:Math.min(i,o);}
+window.render=function(t){
+  for(const id in W){const v=vis(id,t),el=$(id);el.style.opacity=v;el.style.transform=`translateY(${(1-v)*40}px)`;}
+  // offers: card B pops slightly later
+  const cb=document.querySelector('.card.b');const pb=ease((t-4.4)/0.5);cb.style.opacity=t<3.2?0:Math.max(0.0,pb);cb.style.transform=`scale(${0.96+0.04*pb})`;
+  // bars
+  const p=ease((t-7.8)/1.8), maxH=640;
+  $('fA').style.height=(maxH*0.05*p+8)+'px'; $('fB').style.height=(maxH*0.91*p+8)+'px';
+  $('nA').textContent=Math.round(5*p)+'%'; $('nB').textContent=Math.round(91*p)+'%';
+  // 36%
+  $('n36').textContent=Math.round(36*ease((t-12.1)/1.2))+'%';
+  // brand footer in final scene
+  const bv=ease((t-16.0)/0.6);$('brand').style.opacity=bv;$('brand').style.transform=`translateY(${(1-bv)*30}px)`;
+  // during brand, nudge steps up a bit
+  $('s5').style.top=(300-140*bv)+'px';
+};
+render(0);
+</script>
+</body></html>
