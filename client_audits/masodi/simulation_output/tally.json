@@ -1,0 +1,71 @@
+{
+  "panel_size": 100,
+  "valid_answers": 100,
+  "choice_pct": {
+    "A": 4.0,
+    "B": 86.0,
+    "NEITHER": 10.0
+  },
+  "choice_counts": {
+    "B": 86,
+    "A": 4,
+    "NEITHER": 10
+  },
+  "mean_likelihood": {
+    "A": 2.81,
+    "B": 6.85
+  },
+  "objection_pct": {
+    "Delivery fee / free-delivery threshold": 43.0,
+    "Price / budget": 28.0,
+    "Delivery time / arrival before Christmas": 13.0,
+    "Payment / card issues": 7.0,
+    "Trust in brand or website": 5.0,
+    "Other": 2.0,
+    "Product doubts (hair/skin fit)": 2.0
+  },
+  "objection_counts": {
+    "Delivery fee / free-delivery threshold": 43,
+    "Price / budget": 28,
+    "Delivery time / arrival before Christmas": 13,
+    "Payment / card issues": 7,
+    "Trust in brand or website": 5,
+    "Other": 2,
+    "Product doubts (hair/skin fit)": 2
+  },
+  "buyers_of_A_objections": {
+    "Delivery fee / free-delivery threshold": 4
+  },
+  "choice_by_segment": {
+    "Convenience-first professional": {
+      "B": 13,
+      "NEITHER": 1
+    },
+    "Deal hunter": {
+      "B": 17,
+      "NEITHER": 1
+    },
+    "Festive gift buyer": {
+      "B": 15,
+      "A": 1
+    },
+    "Hair and body care enthusiast": {
+      "A": 1,
+      "B": 12,
+      "NEITHER": 1
+    },
+    "Product-risk worrier": {
+      "B": 10
+    },
+    "Sceptical first-timer": {
+      "B": 9,
+      "NEITHER": 4,
+      "A": 1
+    },
+    "Tight-budget shopper": {
+      "B": 10,
+      "NEITHER": 3,
+      "A": 1
+    }
+  }
+}
