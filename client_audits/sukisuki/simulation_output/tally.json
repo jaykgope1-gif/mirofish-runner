@@ -1,0 +1,74 @@
+{
+  "panel_size": 100,
+  "valid_answers": 100,
+  "choice_pct": {
+    "A": 13.0,
+    "B": 22.0,
+    "NEITHER": 65.0
+  },
+  "choice_counts": {
+    "B": 22,
+    "NEITHER": 65,
+    "A": 13
+  },
+  "mean_likelihood": {
+    "A": 2.81,
+    "B": 2.65
+  },
+  "objection_pct": {
+    "Price / budget": 60.0,
+    "Trust in brand or website": 15.0,
+    "Skin reaction / product doubts": 8.0,
+    "Payment / card issues": 7.0,
+    "Delivery time / arrival before Christmas": 6.0,
+    "Delivery fee / free-delivery threshold": 4.0
+  },
+  "objection_counts": {
+    "Price / budget": 60,
+    "Trust in brand or website": 15,
+    "Skin reaction / product doubts": 8,
+    "Payment / card issues": 7,
+    "Delivery time / arrival before Christmas": 6,
+    "Delivery fee / free-delivery threshold": 4
+  },
+  "buyers_of_A_objections": {
+    "Price / budget": 9,
+    "Delivery fee / free-delivery threshold": 2,
+    "Delivery time / arrival before Christmas": 1,
+    "Skin reaction / product doubts": 1
+  },
+  "choice_by_segment": {
+    "Convenience-first professional": {
+      "NEITHER": 9,
+      "B": 4,
+      "A": 1
+    },
+    "Deal hunter": {
+      "B": 5,
+      "A": 4,
+      "NEITHER": 9
+    },
+    "Festive gift buyer": {
+      "B": 7,
+      "NEITHER": 5,
+      "A": 4
+    },
+    "Natural hair and skin care enthusiast": {
+      "NEITHER": 9,
+      "B": 3,
+      "A": 2
+    },
+    "Product-risk worrier": {
+      "A": 2,
+      "B": 2,
+      "NEITHER": 6
+    },
+    "Sceptical first-timer": {
+      "NEITHER": 13,
+      "B": 1
+    },
+    "Tight-budget shopper": {
+      "NEITHER": 14
+    }
+  }
+}
