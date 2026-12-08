@@ -1,17 +1,17 @@
 {
-  "requirement": "Simulate how ordinary South African online shoppers (the fictional shopper panel in the seed) react on a social forum to two December offers from Laud Beauty, a Cape Town online clean-beauty store selling Korean and Swiss skincare: Offer A (Whamisa Mini Trial Kit R320 plus R100 delivery, free over R650, no Christmas date) and Offer B (same kit R320 with free delivery and order by 15 December for Christmas). Find the number one checkout objection, which offer wins on purchase intent and why, and the headline that converts hesitant buyers. Laud Beauty is the brand account that publishes both offers.",
-  "brand_hint": "Laud Beauty",
+  "requirement": "Simulate how ordinary South African online shoppers (the fictional shopper panel in the seed) react on a social forum to two December offers from the Cape Town skincare retailer Laud Beauty: Offer A (Urang Hello Kit Korean skincare travel set, R750 online, R100 delivery, free delivery over R850, R100 off your first order, no Christmas cut-off shown) and Offer B (the same Urang Hello Kit, R750, free delivery, gift-wrapped, order by 16 December for delivery anywhere in South Africa before Christmas). Find the number one checkout objection, which offer wins on purchase intent and why, and the headline that converts hesitant buyers. Laud Beauty is the brand account that publishes both offers.",
+  "brand_hint": "Laud",
   "posts": [
-    "LAUD BEAUTY - OFFER A. Whamisa Mini Trial Kit (3 x 16ml), R320 (was R410). Free delivery on orders over R650; R100 delivery below that.",
-    "LAUD BEAUTY - OFFER B. Whamisa Mini Trial Kit (3 x 16ml), R320 (was R410), with free delivery on this kit. Order by 15 December for delivery before Christmas."
+    "LAUD BEAUTY - OFFER A. Urang Hello Kit, Korean clean skincare travel set, R750 online. R100 delivery; free delivery on orders over R850. R100 off your first order.",
+    "LAUD BEAUTY - OFFER B. Urang Hello Kit, Korean clean skincare travel set, R750, free delivery, gift-wrapped. Order by 16 December for delivery anywhere in South Africa before Christmas."
   ],
-  "question": "Laud Beauty, a Cape Town online clean-beauty store selling Korean and Swiss skincare, posted two December offers.\nOFFER A: Whamisa Mini Trial Kit R320 (was R410) + R100 delivery (free only over R650); no Christmas date shown.\nOFFER B: the same kit, R320, with free delivery included; order by 15 December for delivery before Christmas.\nAnswer as yourself, honestly, in English, using exactly these six labels, each on its own line:\nCHOICE: A, B or NEITHER (which offer you would actually buy this week)\nLIKELIHOOD_A: 0-10 (how likely you are to complete checkout on offer A)\nLIKELIHOOD_B: 0-10 (how likely you are to complete checkout on offer B)\nBIGGEST_HESITATION: the single biggest thing that could stop you completing checkout (one sentence)\nWHY: one or two sentences explaining your choice\nHEADLINE: one ad headline of at most 12 words that would get someone like you to buy",
+  "question": "Laud Beauty, a Cape Town online skincare store selling Korean and Swiss clean skincare, posted two offers.\nOFFER A: Urang Hello Kit (Korean skincare travel set), R750 online, plus R100 delivery (free delivery only over R850), R100 off your first order; no Christmas delivery date shown.\nOFFER B: the same Urang Hello Kit, R750, free delivery, gift-wrapped; order by 16 December for delivery anywhere in South Africa before Christmas.\nAnswer as yourself, honestly, in English, using exactly these six labels, each on its own line:\nCHOICE: A, B or NEITHER (which offer you would actually buy this week)\nLIKELIHOOD_A: 0-10 (how likely you are to complete checkout on offer A)\nLIKELIHOOD_B: 0-10 (how likely you are to complete checkout on offer B)\nBIGGEST_HESITATION: the single biggest thing that could stop you completing checkout (one sentence)\nWHY: one or two sentences explaining your choice\nHEADLINE: one ad headline of at most 12 words that would get someone like you to buy",
   "objection_categories": [
     "Delivery fee / free-delivery threshold",
     "Delivery time / arrival before Christmas",
     "Price / budget",
     "Trust in brand or website",
-    "Skin or hair reaction / product doubts",
+    "Skin reaction / product doubts",
     "Don't need it / gift fit",
     "Payment / card issues",
     "Other"

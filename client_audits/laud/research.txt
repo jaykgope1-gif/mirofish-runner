@@ -1,11 +1,17 @@
-LAUD BEAUTY: DECEMBER OFFER TEST (research 3 December 2026, from search-indexed pages; prices and thresholds conflict across pages, so verify on laudbeauty.com before outreach)
-BRAND: Laud Beauty (laudbeauty.com), a Cape Town clean-beauty online store founded by Jeri Mookana, selling Korean and Swiss skincare (Whamisa, Benton, COSRX, InLight) plus curated trial kits and gift sets. Contact: sales@laudbeauty.com.
-HERO PRODUCT: Whamisa Organic Flowers Mini Trial Kit (3 x 16ml), R320 on sale (regular R410; one collection page shows a different price). Sale collection advertises bestsellers up to 40% off.
-DELIVERY: delivery policy says free delivery from R650, R100 below that (other pages say R450, R750 or R850). No Christmas cut-off found.
-REVIEWS: no independent service reviews found in search.
+LAUD BEAUTY: DECEMBER OFFER TEST (research 8 December 2026, from search-indexed pages; verify prices, stock and delivery terms on laudbeauty.com before outreach)
+
+BRAND: Laud Beauty (laudbeauty.com), a Cape Town online retailer of clean, conscious skincare founded by Jeri Mookana. It curates Korean brands (Urang, Whamisa, THESERA) and Swiss skincare technology, sells curated trial kits and gift sets, and recently launched a curated Summer Edit (prices R360 to R1,100). Vegan-friendly and cruelty-free positioning. Contact: sales@laudbeauty.com (official site).
+
+HERO PRODUCT: Urang Hello Kit, a luxury clean Korean skincare travel set, R750 (shown as saving R510 on the curated trial kits page). Urang is described as a luxurious Korean skincare brand, known for sensitive skin and eczema. Other trial kits: Whamisa Organic Flowers Discovery Set 3x16ml (R320 to R500 depending on page; stock unclear), InLight Beauty Skincare Essential Set R880.
+
+DELIVERY: Site banners say free delivery over R850 and R100 off your first order. The delivery policy page says R100 delivery below the free-delivery line, 2-4 working days standard by City Sprint couriers, same-day in the Cape Town metro if ordered before 10am on weekdays. A single R750 Hello Kit pays the R100 delivery fee.
+
+CURRENT PROMO: R100 off a first order. No December promotion or Christmas order cut-off date found on indexed pages.
+
+REVIEWS: no Hellopeter listing and no Facebook reviews found (Facebook page: not yet rated). No public product review counts found.
 
 SOUTH AFRICAN MARKET CONTEXT
-The 2026 Online Retail in South Africa report (World Wide Worx with Peach Payments, survey of 201 retailers) found retailers name card declines (61.2%) and high shipping fees (51.7%) as the top causes of abandoned carts. Common hesitations: delivery fees on small orders, slow or uncertain courier delivery in December, trust in smaller online brands, price sensitivity before January, and fear that a product won't suit them.
+The 2026 Online Retail in South Africa report (World Wide Worx with Peach Payments, survey of 201 retailers) found retailers name card declines (61.2%) and high shipping fees (51.7%) as the top causes of abandoned carts. Common hesitations: delivery fees, slow or uncertain courier delivery in December, trust in smaller online stores and imported brands, price sensitivity before January, and fear that a product won't suit their skin.
 
-OFFER A (control): Whamisa Mini Trial Kit (3 x 16ml), R320 (was R410). Free delivery on orders over R650; R100 delivery below that.
-OFFER B (challenger, our tested idea): Whamisa Mini Trial Kit (3 x 16ml), R320 (was R410), with free delivery on this kit. Order by 15 December for delivery before Christmas.
+OFFER A (control): Urang Hello Kit (Korean skincare travel set), R750 online. R100 delivery; free delivery on orders over R850. R100 off your first order.
+OFFER B (challenger): Urang Hello Kit, R750, free delivery, gift-wrapped. Order by 16 December for delivery anywhere in South Africa before Christmas.
