@@ -297,7 +297,7 @@ def main():
     a.add_argument("--rounds", type=int, default=3); a.add_argument("--agents-per-hour", type=int, default=12)
     a.add_argument("--chunk-size", type=int, default=900); a.add_argument("--interview-pause", type=int, default=8)
     a.add_argument("--rule-profiles", action="store_true",
-                   help="build profiles from the roster text without a model (when the profile model's daily quota is spent)")
+                   help="build profiles from the roster text without a model. Test/debug only: on 8 Dec these two-line profiles made 99 of 100 shoppers name card worries (the last detail in each profile), so do not use them for client audits")
     a.add_argument("--profile-parallel", type=int, default=1, help="personas generated at once (1 avoids per-minute rate limits)")
     a.add_argument("--country", default="South Africa", help="country of the shopper panel")
     a.add_argument("--classify-model", default="openai/gpt-oss-20b")

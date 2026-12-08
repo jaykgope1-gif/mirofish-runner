@@ -175,7 +175,7 @@ def main():
     a.add_argument("--skip-report", action="store_true")
     a.add_argument("--project", help="reuse a MiroFish project whose knowledge graph is already built (same seed)")
     a.add_argument("--rule-profiles", action="store_true",
-                   help="write shopper profiles from the roster without a model (use when the profile model's daily quota is spent)")
+                   help="write shopper profiles from the roster without a model; test/debug only (skews interview answers, see ab_offer_test.py)")
     o = a.parse_args()
 
     mf, out = os.path.abspath(o.mirofish), os.path.abspath(o.out)
