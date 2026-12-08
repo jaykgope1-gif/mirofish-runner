@@ -173,6 +173,9 @@ def main():
     a.add_argument("--rounds", type=int, default=3)
     a.add_argument("--agents-per-hour", type=int, default=12)
     a.add_argument("--skip-report", action="store_true")
+    a.add_argument("--project", help="reuse a MiroFish project whose knowledge graph is already built (same seed)")
+    a.add_argument("--rule-profiles", action="store_true",
+                   help="write shopper profiles from the roster without a model (use when the profile model's daily quota is spent)")
     o = a.parse_args()
 
     mf, out = os.path.abspath(o.mirofish), os.path.abspath(o.out)
@@ -216,6 +219,10 @@ def main():
            "--classify-model", o.interview_model, "--country", o.country]
     if o.skip_report:
         cmd.append("--skip-report")
+    if o.project:
+        cmd += ["--project", o.project]
+    if o.rule_profiles:
+        cmd.append("--rule-profiles")
     try:
         run(cmd, cwd=mf, env={**os.environ, "MIROFISH_DIR": mf})
     finally:

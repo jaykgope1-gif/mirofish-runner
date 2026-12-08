@@ -58,7 +58,7 @@ def restore_fallbacks(sid, seed, country):
     return fixed
 
 
-def build_and_prepare(seed, requirement, name, chunk_size, pid=None, parallel=1):
+def build_and_prepare(seed, requirement, name, chunk_size, pid=None, parallel=1, use_llm=True):
     if not pid:  # with --project, reuse a project whose knowledge graph is already built
         print("1 world definition (ontology)", flush=True)
         pid = upload(seed, requirement, name)
@@ -69,7 +69,7 @@ def build_and_prepare(seed, requirement, name, chunk_size, pid=None, parallel=1)
             raise RuntimeError(f"graph build failed: {st}")
     print("3 shopper profiles", flush=True)
     sid = call("POST", "/simulation/create", {"project_id": pid, "enable_twitter": False, "enable_reddit": True})["simulation_id"]
-    call("POST", "/simulation/prepare", {"simulation_id": sid, "use_llm_for_profiles": True,
+    call("POST", "/simulation/prepare", {"simulation_id": sid, "use_llm_for_profiles": use_llm,
                                          "parallel_profile_count": parallel})
     st = wait("prepare", lambda: call("GET", f"/simulation/{sid}")["status"], lambda s: s in ("ready", "failed"), every=30, limit=7200)
     if st == "failed":
@@ -296,6 +296,8 @@ def main():
     a.add_argument("seed"); a.add_argument("out"); a.add_argument("--offers", required=True)
     a.add_argument("--rounds", type=int, default=3); a.add_argument("--agents-per-hour", type=int, default=12)
     a.add_argument("--chunk-size", type=int, default=900); a.add_argument("--interview-pause", type=int, default=8)
+    a.add_argument("--rule-profiles", action="store_true",
+                   help="build profiles from the roster text without a model (when the profile model's daily quota is spent)")
     a.add_argument("--profile-parallel", type=int, default=1, help="personas generated at once (1 avoids per-minute rate limits)")
     a.add_argument("--country", default="South Africa", help="country of the shopper panel")
     a.add_argument("--classify-model", default="openai/gpt-oss-20b")
@@ -310,7 +312,7 @@ def main():
     sid, pid = o.sim, None
     if not sid:
         pid, sid = build_and_prepare(o.seed, offers["requirement"], os.path.basename(os.path.abspath(o.out)), o.chunk_size, o.project,
-                                     o.profile_parallel)
+                                     o.profile_parallel, not o.rule_profiles)
         restore_fallbacks(sid, o.seed, o.country)
         print(f"PREPARED simulation_id={sid} project_id={pid}", flush=True)
         if o.stop_after_prepare:
