@@ -71,7 +71,7 @@ def build_and_prepare(seed, requirement, name, chunk_size, pid=None, parallel=1,
     sid = call("POST", "/simulation/create", {"project_id": pid, "enable_twitter": False, "enable_reddit": True})["simulation_id"]
     call("POST", "/simulation/prepare", {"simulation_id": sid, "use_llm_for_profiles": use_llm,
                                          "parallel_profile_count": parallel})
-    st = wait("prepare", lambda: call("GET", f"/simulation/{sid}")["status"], lambda s: s in ("ready", "failed"), every=30, limit=7200)
+    st = wait("prepare", lambda: call("GET", f"/simulation/{sid}")["status"], lambda s: s in ("ready", "failed"), every=30, limit=14400)
     if st == "failed":
         raise RuntimeError("prepare failed")
     return pid, sid
