@@ -54,9 +54,14 @@ has its own model:
 | Forum rounds | `qwen/qwen3.8-27b` | `SIM_LLM_MODEL_NAME` |
 | ReportAgent | `qwen/qwen3.8-27b` | `REPORT_LLM_MODEL_NAME` |
 | Interviews and objection labels | `openai/gpt-oss-20b` | `--interview-model` |
+| Personas once `gpt-oss-120b`'s daily quota runs out | `openai/gpt-oss-safeguard-20b` | `PROFILE_FALLBACK_MODELS` |
 
 Keep the ontology on `gpt-oss-120b`: `qwen` truncates the ontology JSON, and `gpt-oss-20b` fails Groq's JSON mode on it.
 `--profile-model`, `--sim-model` and `--report-model` override a stage for one run only.
+
+124 personas need about 370k tokens, more than one model's daily quota: on 9 Dec, 54 of 124 fell back to
+two-line rule-based profiles after `gpt-oss-120b` ran out. Fix 9 in `apply_fixes.py` moves persona writing to the
+models in `PROFILE_FALLBACK_MODELS` (comma-separated) when a daily limit is hit, before falling back to rules.
 
 A 100-shopper audit uses roughly a full day of `gpt-oss-120b` (personas), about half a day of `qwen` and two
 thirds of a day of `gpt-oss-20b`. That is one audit per day on the free tier; a 500-shopper audit needs a paid tier.

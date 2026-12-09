@@ -30,6 +30,10 @@ Fixes (safe to run more than once):
 8. MiroFish's prompt templates are written in Chinese and models often answer in Chinese despite a
    one-line "Please respond in English". For non-Chinese locales, make the language instruction say
    that every heading, sentence and JSON value must be in that language.
+9. 124 personas need about 370k tokens, but a free-tier model allows 200k a day, so on 9 Dec 54 of 124
+   profiles fell back to the two-line rule-based profile. When the persona model reports its daily
+   (tokens per day) limit, move persona writing to the next model in PROFILE_FALLBACK_MODELS (.env,
+   comma-separated, e.g. openai/gpt-oss-safeguard-20b) before falling back to rules.
 """
 import glob, os, sys
 
@@ -213,6 +217,55 @@ def fix_stage_models(root):
     return "stage models: " + ", ".join(msgs)
 
 
+
+def fix_profile_fallback_models(root):
+    p = os.path.join(root, "backend", "app", "services", "oasis_profile_generator.py")
+    s = open(p, encoding="utf-8").read()
+    if "local patch: daily quota" in s:
+        return "profile fallback models: already patched"
+    call_old = ("                response = create_chat_completion(\n"
+                "                    self.client,\n"
+                "                    model=self.model_name,\n")
+    call_new = ("                used_model = self.model_name  # local patch: daily quota fallback\n"
+                "                response = create_chat_completion(\n"
+                "                    self.client,\n"
+                "                    model=used_model,\n")
+    exc_old = ("                last_error = e\n"
+               "                import time\n"
+               "                time.sleep(15 * (attempt + 1))  # local patch: wait out per-minute rate limits\n")
+    exc_new = ("                last_error = e\n"
+               "                # local patch: daily quota used up -> next model in PROFILE_FALLBACK_MODELS\n"
+               "                if \"tokens per day\" in str(e) and self._next_profile_model(used_model):\n"
+               "                    continue\n"
+               "                import time\n"
+               "                time.sleep(15 * (attempt + 1))  # local patch: wait out per-minute rate limits\n")
+    meth_anchor = "    def _fix_truncated_json(self, content: str) -> str:\n"
+    meth = ('    def _next_profile_model(self, failed_model) -> bool:\n'
+            '        """local patch: after a daily-quota error, write the remaining personas on the next model\n'
+            '        listed in PROFILE_FALLBACK_MODELS. Returns False when no model is left."""\n'
+            '        import threading\n'
+            '        lock = self.__dict__.setdefault("_profile_model_lock", threading.Lock())\n'
+            '        with lock:\n'
+            '            if self.model_name != failed_model:\n'
+            '                return True  # another thread already switched\n'
+            '            if not hasattr(self, "_profile_chain"):\n'
+            '                self._profile_chain = [m.strip() for m in os.environ.get("PROFILE_FALLBACK_MODELS", "").split(",")\n'
+            '                                       if m.strip() and m.strip() != self.model_name]\n'
+            '            if not self._profile_chain:\n'
+            '                return False\n'
+            '            self.model_name = self._profile_chain.pop(0)\n'
+            '            logger.warning(f"{failed_model} daily quota used up; personas now use {self.model_name}")\n'
+            '            return True\n\n')
+    for old in (call_old, exc_old, meth_anchor):
+        if s.count(old) != 1:
+            return "profile fallback models: code not found (run fix 4 first, or changed upstream?)"
+    s = s.replace(call_old, call_new).replace(exc_old, exc_new).replace(meth_anchor, meth + meth_anchor)
+    if "\nimport os\n" not in s:
+        s = s.replace("\nimport json\n", "\nimport json\nimport os\n", 1)
+    open(p, "w", encoding="utf-8").write(s)
+    return "profile fallback models: personas switch model on daily-quota errors"
+
+
 def fix_language(root):
     p = os.path.join(root, "backend", "app", "utils", "locale.py")
     s = open(p, encoding="utf-8").read()
@@ -243,3 +296,4 @@ if __name__ == "__main__":
     print(fix_report_context(root))
     print(fix_stage_models(root))
     print(fix_language(root))
+    print(fix_profile_fallback_models(root))
