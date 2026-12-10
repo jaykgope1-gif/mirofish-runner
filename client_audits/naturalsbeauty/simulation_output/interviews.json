@@ -8,7 +8,9 @@
     "likelihood_b": 8.0,
     "biggest_hesitation": "The delivery deadline feels too tight and I’m not sure the stock is guaranteed.",
     "why": "The free gift‑wrap and guaranteed delivery before Christmas align with my budget and the need for a present, plus the price is within my monthly skincare budget.",
-    "headline": "“Gift‑Ready Skincare Box—Delivered Before Christmas, Free Wrap!”"
+    "headline": "“Gift‑Ready Skincare Box—Delivered Before Christmas, Free Wrap!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Delivery time / arrival before Christmas"
   },
   {
     "agent_id": 1,
@@ -19,7 +21,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "I don’t know if the brand is genuine and if the product will arrive on time.",
     "why": "I’m cautious about new online brands and past delivery issues make me hesitant.",
-    "headline": "“Trustworthy, Natural Skincare – Buy In-Store First, Then Online”"
+    "headline": "“Trustworthy, Natural Skincare – Buy In-Store First, Then Online”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
   },
   {
     "agent_id": 2,
@@ -30,7 +34,9 @@
     "likelihood_b": 7.0,
     "biggest_hesitation": "I’m still not convinced the ingredient list is fully transparent.",
     "why": "The free delivery and gift‑wrapping make it convenient, and the 18 Dec deadline ensures it arrives before Christmas. I need to confirm the serum’s carrier oils and that there are no hidden allergens.",
-    "headline": "“Gift‑Ready Skin Care, Delivered Before Christmas – No Surprises.”"
+    "headline": "“Gift‑Ready Skin Care, Delivered Before Christmas – No Surprises.”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
   },
   {
     "agent_id": 3,
@@ -41,7 +47,9 @@
     "likelihood_b": 7.0,
     "biggest_hesitation": "I’m unsure if the products are truly fragrance‑free and allergen‑tested, given my past reaction to cheap moisturisers.",
     "why": "The gift‑wrapping and guaranteed pre‑Christmas delivery are useful, but I still need more transparency on ingredients before I commit.",
-    "headline": "“Safe, Fragrance‑Free Skincare Delivered Before Christmas – Your Skin Deserves It”"
+    "headline": "“Safe, Fragrance‑Free Skincare Delivered Before Christmas – Your Skin Deserves It”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
   },
   {
     "agent_id": 4,
@@ -52,7 +60,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "The lack of a clear return policy and ingredient transparency makes me wary.",
     "why": "I’ve had a bad skin reaction before and I need full ingredient lists, paraben-free assurance, and an easy return before committing.",
-    "headline": "“Safe, Natural Skincare—Try It, Love It, Return Free”"
+    "headline": "“Safe, Natural Skincare—Try It, Love It, Return Free”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
   },
   {
     "agent_id": 5,
@@ -63,7 +73,9 @@
     "likelihood_b": 7.0,
     "biggest_hesitation": "I’m unsure if the serum’s carrier oils are truly suitable for my sensitive skin.",
     "why": "The gift‑wrapping and free delivery make it a convenient present, and I’m willing to pay a bit more for a product that promises to be gentle.",
-    "headline": "“Gift‑Ready Skincare: Fresh, Gentle, Delivered Before Christmas”"
+    "headline": "“Gift‑Ready Skincare: Fresh, Gentle, Delivered Before Christmas”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Skin or hair reaction / product doubts"
   },
   {
     "agent_id": 6,
@@ -74,7 +86,9 @@
     "likelihood_b": 8.0,
     "biggest_hesitation": "The extra delivery fee on Offer A would push me over my usual monthly skincare budget.",
     "why": "I like the gift‑wrapping and free delivery on Offer B, and 710 fits comfortably within my R900 monthly spend.",
-    "headline": "“Gift‑Ready Skincare, Free Delivery – Treat Yourself Before Christmas!”"
+    "headline": "“Gift‑Ready Skincare, Free Delivery – Treat Yourself Before Christmas!”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery fee / free-delivery threshold"
   },
   {
     "agent_id": 7,
@@ -85,7 +99,9 @@
     "likelihood_b": 7.0,
     "biggest_hesitation": "The short delivery window feels rushed for a holiday gift.",
     "why": "I’m willing to pay a bit more for free delivery and a pre‑wrapped present, but the 1‑3 day promise seems tight for Christmas.",
-    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas—No Extra Cost!”"
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas—No Extra Cost!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Delivery time / arrival before Christmas"
   },
   {
     "agent_id": 8,
@@ -96,7 +112,9 @@
     "likelihood_b": 8.0,
     "biggest_hesitation": "The risk of the product being out of stock before Christmas.",
     "why": "I need a gift that arrives before Christmas and the gift‑wrapping plus free delivery on offer B fits my schedule, but I’m wary of stock issues.",
-    "headline": "“Christmas‑Ready Skincare, Delivered Fast – Gift‑Wrapped, No Hassle”"
+    "headline": "“Christmas‑Ready Skincare, Delivered Fast – Gift‑Wrapped, No Hassle”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery time / arrival before Christmas"
   },
   {
     "agent_id": 9,
@@ -107,7 +125,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "The price still feels high given my tight monthly budget and upcoming school fees.",
     "why": "I need to keep my monthly skincare spend under R900, and even with free delivery, R710 for a single box feels too steep when I have other priorities.",
-    "headline": "“Affordable Radiance – Your Skin Deserves a Budget‑Friendly Glow”"
+    "headline": "“Affordable Radiance – Your Skin Deserves a Budget‑Friendly Glow”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
   },
   {
     "agent_id": 10,
@@ -118,7 +138,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "I have no proof that the products are free from allergens or have been third‑party tested, and a rash last year makes me wary.",
     "why": "I need clear ingredient disclosures and lab test certificates before spending money; without that assurance I’ll skip both offers.",
-    "headline": "“Safe, Tested Skincare—No Hidden Ingredients, No Risk.”"
+    "headline": "“Safe, Tested Skincare—No Hidden Ingredients, No Risk.”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
   },
   {
     "agent_id": 11,
@@ -129,7 +151,9 @@
     "likelihood_b": 3.0,
     "biggest_hesitation": "I’m not convinced the brand is legitimate and fear my parcel might get lost.",
     "why": "I’ve seen mixed reviews and I prefer buying in physical stores where I can see the product before committing.",
-    "headline": "“Trustworthy, Natural Skincare—Buy In-Store for Guaranteed Quality”"
+    "headline": "“Trustworthy, Natural Skincare—Buy In-Store for Guaranteed Quality”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
   },
   {
     "agent_id": 12,
@@ -140,7 +164,9 @@
     "likelihood_b": 3.0,
     "biggest_hesitation": "I’m worried the price and shipping cost will push my monthly skincare budget over the limit I’ve set for myself.",
     "why": "With school fees and tax coming up, I can’t stretch my R400 skincare budget to R710 plus delivery, even if it’s a gift‑ready box.",
-    "headline": "“Pamper Yourself, Not Your Wallet – Smart Skincare Savings”"
+    "headline": "“Pamper Yourself, Not Your Wallet – Smart Skincare Savings”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
   },
   {
     "agent_id": 13,
@@ -151,7 +177,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "I’m not convinced the products meet my strict no‑paraben, no‑sulfate policy and the price is too high for my tight budget.",
     "why": "I’ve never tried Naturals Beauty and I’m wary of unknown ingredients; plus the cost pushes me beyond my usual monthly skincare spend.",
-    "headline": "“Safe, Natural Skincare Delivered in 24 Hours – Feel Fresh, Pay Less”"
+    "headline": "“Safe, Natural Skincare Delivered in 24 Hours – Feel Fresh, Pay Less”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Skin or hair reaction / product doubts"
   },
   {
     "agent_id": 15,
@@ -162,7 +190,9 @@
     "likelihood_b": 2.0,
     "biggest_hesitation": "I’m unsure the 1‑3 day delivery will actually arrive before Christmas.",
     "why": "The price is close to my monthly skincare budget, and the tight delivery deadline makes me hesitant to risk missing the holiday.",
-    "headline": "“Get Your Gift‑Ready Skincare Box—Delivered Before Christmas!”"
+    "headline": "“Get Your Gift‑Ready Skincare Box—Delivered Before Christmas!”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery time / arrival before Christmas"
   },
   {
     "agent_id": 18,
@@ -173,7 +203,9 @@
     "likelihood_b": 2.0,
     "biggest_hesitation": "I’m unsure about the safety and transparency of the ingredients.",
     "why": "My previous allergic reaction makes me cautious, and I need verified, non‑fragrance ingredients before spending R710.",
-    "headline": "“Safe, Transparent Skincare—No Hidden Fragrances, No Surprises.”"
+    "headline": "“Safe, Transparent Skincare—No Hidden Fragrances, No Surprises.”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
   },
   {
     "agent_id": 19,
@@ -184,7 +216,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "The price exceeds my usual monthly budget and I’m not sure the ingredients fully meet my sensitivity criteria.",
     "why": "I’m on a tight budget (R900/month) and prefer products with transparent, hypo‑allergenic labels; the box feels too pricey for a single purchase.",
-    "headline": "“Budget‑Friendly Skincare, No Surprises – Try It Risk‑Free!”"
+    "headline": "“Budget‑Friendly Skincare, No Surprises – Try It Risk‑Free!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Price / budget"
   },
   {
     "agent_id": 21,
@@ -195,7 +229,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "The price is too high for my monthly skincare budget.",
     "why": "I need to save for school fees and other essentials, so I can't justify spending R710 on a box.",
-    "headline": "“Skincare Essentials, Affordable Prices – Shop Smart, Save More!”"
+    "headline": "“Skincare Essentials, Affordable Prices – Shop Smart, Save More!”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
   },
   {
     "agent_id": 22,
@@ -206,7 +242,9 @@
     "likelihood_b": 8.0,
     "biggest_hesitation": "If the delivery date slips past Christmas, I’ll miss the gift.",
     "why": "I need a quick, gift‑ready option for a friend’s birthday and the free delivery plus pre‑wrapping on Offer B fits my tight schedule and budget.",
-    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”"
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery time / arrival before Christmas"
   },
   {
     "agent_id": 23,
@@ -217,7 +255,9 @@
     "likelihood_b": 8.0,
     "biggest_hesitation": "The tight December deadline worries me – I fear the stock might run out before the 18th.",
     "why": "I love the gift‑wrapping and free delivery, and it would arrive in time for Christmas.",
-    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”"
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
   },
   {
     "agent_id": 24,
@@ -228,7 +268,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "I’m not convinced the price is worth it for a first‑time purchase without full ingredient disclosure.",
     "why": "With school fees looming and a tight monthly skincare budget, I’d rather stick to familiar, affordable products.",
-    "headline": "“Practical Skincare, No Surprise Costs – Feel Fresh, Stay Budget‑Smart”"
+    "headline": "“Practical Skincare, No Surprise Costs – Feel Fresh, Stay Budget‑Smart”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
   },
   {
     "agent_id": 25,
@@ -239,7 +281,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "The price is above my usual monthly skincare budget and I’m not sure I’ll receive enough value for the extra R710.",
     "why": "I love thoughtful gifts but my budget is tight this month, and I’d rather wait until I can afford a larger set or find a more economical option.",
-    "headline": "“Treat yourself—natural glow, budget‑friendly, delivered before Christmas.”"
+    "headline": "“Treat yourself—natural glow, budget‑friendly, delivered before Christmas.”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Price / budget"
   },
   {
     "agent_id": 26,
@@ -250,7 +294,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "The cost of the box exceeds my monthly skincare budget and I have school fees to pay.",
     "why": "I’m tight on cash this month, and the R710 price is too high for my budget.",
-    "headline": "“Affordable, Natural Skincare—Save on Your First Box Today!”"
+    "headline": "“Affordable, Natural Skincare—Save on Your First Box Today!”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
   },
   {
     "agent_id": 27,
@@ -261,7 +307,9 @@
     "likelihood_b": 1.0,
     "biggest_hesitation": "I’m not convinced a small online brand is trustworthy enough for my budget and I prefer seeing the products first‑hand in a physical store.",
     "why": "I’ve never bought from Naturals Beauty before and I’m wary of fake reviews, delivery issues and product authenticity; with my tight budget I’d rather try a sample locally before committing.",
-    "headline": "“Try it in-store first – your skin deserves verified care.”"
+    "headline": "“Try it in-store first – your skin deserves verified care.”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
   },
   {
     "agent_id": 28,
@@ -272,6 +320,983 @@
     "likelihood_b": 4.0,
     "biggest_hesitation": "The delivery fee on orders under R800 and the tight December deadline.",
     "why": "I want the box but can’t justify paying R120 for shipping, and the 18‑Dec cutoff feels rushed.",
-    "headline": "“Get 3‑Day Skincare Box – Free Delivery, No Extra Fees!”"
+    "headline": "“Get 3‑Day Skincare Box – Free Delivery, No Extra Fees!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery fee / free-delivery threshold"
+  },
+  {
+    "agent_id": 29,
+    "member": "nabeela_chauke_650",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 7  \nBIGGEST_HESITATION: The delivery deadline feels too tight for my busy schedule.  \nWHY: I value the gift‑wrapping and the promise of on‑time delivery before Christmas, which is important for a present, but the free shipping threshold on Offer A is a hassle.  \nHEADLINE: “Gift‑Ready Skincare Delivered Before Christmas – No Extra Shipping Fees”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 7.0,
+    "biggest_hesitation": "The delivery deadline feels too tight for my busy schedule.",
+    "why": "I value the gift‑wrapping and the promise of on‑time delivery before Christmas, which is important for a present, but the free shipping threshold on Offer A is a hassle.",
+    "headline": "“Gift‑Ready Skincare Delivered Before Christmas – No Extra Shipping Fees”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 30,
+    "member": "pamela_modise_189",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not sure the brand is genuine and I’m wary of online delivery.  \nWHY: I’ve only spent about R300 on skincare monthly and prefer buying in-store where I can see the products. The online offers feel too risky for my budget and trust level.  \nHEADLINE: “Trusted Local Skincare – Feel Safe, Look Beautiful, Shop In‑Store”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not sure the brand is genuine and I’m wary of online delivery.",
+    "why": "I’ve only spent about R300 on skincare monthly and prefer buying in-store where I can see the products. The online offers feel too risky for my budget and trust level.",
+    "headline": "“Trusted Local Skincare – Feel Safe, Look Beautiful, Shop In‑Store”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 31,
+    "member": "tshepo_coetzee_529",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is high for my budget and I’m not familiar with the brand, so I’ll hold off until I can compare prices elsewhere.  \nWHY: I’m cautious about spending R710 on an unknown brand when I normally spend about R200 a month on skincare, and I’d rather wait for a clearer value proposition or a better deal.  \nHEADLINE: “Trusted Skincare, Proven Results – Get Your Glow for Less”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is high for my budget and I’m not familiar with the brand, so I’ll hold off until I can compare prices elsewhere.",
+    "why": "I’m cautious about spending R710 on an unknown brand when I normally spend about R200 a month on skincare, and I’d rather wait for a clearer value proposition or a better deal.",
+    "headline": "“Trusted Skincare, Proven Results – Get Your Glow for Less”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 32,
+    "member": "sinazo_pillay_230",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 4  \nLIKELIHOOD_B: 7  \nBIGGEST_HESITATION: The 18‑December deadline feels rushed; I worry the stock might run out.  \nWHY: The gift‑wrapping and guaranteed delivery before Christmas match my need for a ready‑to‑give present, and the free delivery is a bonus.  \nHEADLINE: “Gift‑Ready Skincare: Delivered Before Christmas, No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 4.0,
+    "likelihood_b": 7.0,
+    "biggest_hesitation": "The 18‑December deadline feels rushed; I worry the stock might run out.",
+    "why": "The gift‑wrapping and guaranteed delivery before Christmas match my need for a ready‑to‑give present, and the free delivery is a bonus.",
+    "headline": "“Gift‑Ready Skincare: Delivered Before Christmas, No Extra Cost!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 35,
+    "member": "nabeela_govender_631",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not convinced the brand is genuine and I’ve never seen their products before.  \nWHY: I’m risk‑averse as a bank teller and would rather buy from a trusted retailer or a brand with proven reviews.  \nHEADLINE: “Trusted Skincare, No Risk – Try Our Certified Products Today”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not convinced the brand is genuine and I’ve never seen their products before.",
+    "why": "I’m risk‑averse as a bank teller and would rather buy from a trusted retailer or a brand with proven reviews.",
+    "headline": "“Trusted Skincare, No Risk – Try Our Certified Products Today”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 36,
+    "member": "kayla_mabuza_245",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The price is still too high for my tight monthly budget.  \nWHY: I need to save for my siblings’ school fees and January expenses, so R710 feels expensive even with free delivery.  \nHEADLINE: “Affordable Glow: Get 3‑Day Delivery, No Extra Cost!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "The price is still too high for my tight monthly budget.",
+    "why": "I need to save for my siblings’ school fees and January expenses, so R710 feels expensive even with free delivery.",
+    "headline": "“Affordable Glow: Get 3‑Day Delivery, No Extra Cost!”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 38,
+    "member": "priya_mthembu_188",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 4  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not 100% sure the serum’s carrier oils are suitable for sensitive skin.  \nWHY: I love the gift‑wrapping and the free delivery, plus it’s a quick, reliable option for a last‑minute present.  \nHEADLINE: “Gift‑Wrapped Skincare: Delivered Before Christmas, No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 4.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not 100% sure the serum’s carrier oils are suitable for sensitive skin.",
+    "why": "I love the gift‑wrapping and the free delivery, plus it’s a quick, reliable option for a last‑minute present.",
+    "headline": "“Gift‑Wrapped Skincare: Delivered Before Christmas, No Extra Cost!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 39,
+    "member": "rorisang_nel_440",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 4  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m worried the stock might run out before the 18 Dec deadline.  \nWHY: The gift‑wrapping and guaranteed pre‑Christmas delivery make it perfect for gifting, and the price is within my R900/month budget.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – Shop Now!”",
+    "choice": "B",
+    "likelihood_a": 4.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m worried the stock might run out before the 18 Dec deadline.",
+    "why": "The gift‑wrapping and guaranteed pre‑Christmas delivery make it perfect for gifting, and the price is within my R900/month budget.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – Shop Now!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 40,
+    "member": "anele_gumede_122",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 7  \nBIGGEST_HESITATION: The delivery deadline feels rushed and I worry about stock availability.  \nWHY: I’m a tight‑budget shopper, so free delivery and a gift‑wrap are big pluses, and the Christmas window matters to me.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Shipping Fees!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 7.0,
+    "biggest_hesitation": "The delivery deadline feels rushed and I worry about stock availability.",
+    "why": "I’m a tight‑budget shopper, so free delivery and a gift‑wrap are big pluses, and the Christmas window matters to me.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Shipping Fees!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 42,
+    "member": "khanyisile_van_der_merwe_360",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not sure the delivery will arrive before 24 December.  \nWHY: I need the gift‑wrap and the guaranteed Christmas delivery. I can afford it and it fits my budget.  \nHEADLINE: “Gift‑Wrapped Skincare, Delivered Before Christmas – Order Now!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not sure the delivery will arrive before 24 December.",
+    "why": "I need the gift‑wrap and the guaranteed Christmas delivery. I can afford it and it fits my budget.",
+    "headline": "“Gift‑Wrapped Skincare, Delivered Before Christmas – Order Now!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 44,
+    "member": "sipho_baloyi_357",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not convinced the brand is legitimate and I’d rather see the products in person before spending money.  \nWHY: I’ve never heard of Naturals Beauty and trust my cash‑in‑store habit; online reviews and shipping claims feel risky to me.  \nHEADLINE: “Try before you buy – feel the difference, no risk.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not convinced the brand is legitimate and I’d rather see the products in person before spending money.",
+    "why": "I’ve never heard of Naturals Beauty and trust my cash‑in‑store habit; online reviews and shipping claims feel risky to me.",
+    "headline": "“Try before you buy – feel the difference, no risk.”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 45,
+    "member": "zanele_pillay_862",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not sure the products are authentic or safe; past online orders have been damaged or counterfeit.  \nWHY: I have a tight budget and have had bad experiences with online skincare orders, so I’m hesitant to spend R710 on something I can’t verify in person.  \nHEADLINE: “Try it in-store first—only trusted products, no risk!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not sure the products are authentic or safe; past online orders have been damaged or counterfeit.",
+    "why": "I have a tight budget and have had bad experiences with online skincare orders, so I’m hesitant to spend R710 on something I can’t verify in person.",
+    "headline": "“Try it in-store first—only trusted products, no risk!”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 46,
+    "member": "siyabonga_essop_542",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not sure the ingredients are fully free of parabens or sulfates, so I might hesitate if I can’t confirm that.  \nWHY: The gift‑wrapping and free delivery make it a convenient, budget‑friendly present, and the 1‑3 day delivery fits my need to get it before Christmas.  \nHEADLINE: “Get a Gift‑Ready Skincare Box—Free Delivery, Delivered Before Christmas!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not sure the ingredients are fully free of parabens or sulfates, so I might hesitate if I can’t confirm that.",
+    "why": "The gift‑wrapping and free delivery make it a convenient, budget‑friendly present, and the 1‑3 day delivery fits my need to get it before Christmas.",
+    "headline": "“Get a Gift‑Ready Skincare Box—Free Delivery, Delivered Before Christmas!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 47,
+    "member": "nolwazi_zulu_975",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is still too high for my monthly skincare budget, especially with delivery costs and no clear savings.  \nWHY: I’m used to spending around R700 a month on skin care, and the extra R120 delivery fee plus the R710 box pushes me over my limit; I’d rather wait for a better deal or a discount.  \nHEADLINE: “Save on Skincare—Grab a Gift‑Ready Box Before It’s Gone!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is still too high for my monthly skincare budget, especially with delivery costs and no clear savings.",
+    "why": "I’m used to spending around R700 a month on skin care, and the extra R120 delivery fee plus the R710 box pushes me over my limit; I’d rather wait for a better deal or a discount.",
+    "headline": "“Save on Skincare—Grab a Gift‑Ready Box Before It’s Gone!”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 48,
+    "member": "bianca_radebe_389",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 1  \nLIKELIHOOD_B: 0  \nBIGGEST_HESITATION: The price is too high for my limited monthly skincare budget.  \nWHY: I can’t spare R710 when I only set aside R250 a month, so I’ll pass.  \nHEADLINE: “Affordable Glow: 3‑Day Delivery, No Extra Cost”",
+    "choice": "NEITHER",
+    "likelihood_a": 1.0,
+    "likelihood_b": 0.0,
+    "biggest_hesitation": "The price is too high for my limited monthly skincare budget.",
+    "why": "I can’t spare R710 when I only set aside R250 a month, so I’ll pass.",
+    "headline": "“Affordable Glow: 3‑Day Delivery, No Extra Cost”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 49,
+    "member": "liezl_khumalo_937",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price feels too high for my monthly budget, especially with school fees coming up.  \nWHY: I’m cautious about spending R710 on a skincare box when I have other essential expenses.  \nHEADLINE: “Refresh Your Skin—Affordable Care, No Extra Delivery Fees!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price feels too high for my monthly budget, especially with school fees coming up.",
+    "why": "I’m cautious about spending R710 on a skincare box when I have other essential expenses.",
+    "headline": "“Refresh Your Skin—Affordable Care, No Extra Delivery Fees!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 50,
+    "member": "andile_jacobs_158",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: I don’t have enough budget left for skincare after the December school fee hikes.  \nWHY: The price is close to my monthly cap, and I’d rather save for my siblings’ tuition than splurge on a skincare box.  \nHEADLINE: “Affordable Glow: Natural Skincare, No Extra Fees”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "I don’t have enough budget left for skincare after the December school fee hikes.",
+    "why": "The price is close to my monthly cap, and I’d rather save for my siblings’ tuition than splurge on a skincare box.",
+    "headline": "“Affordable Glow: Natural Skincare, No Extra Fees”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 52,
+    "member": "sinazo_mabuza_865",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is too high for a single box, even with free shipping, and I don’t have extra budget for a luxury gift this month.  \nWHY: I’m tight on cash with school fees and my nail tech studio expenses; I’ll wait for a better deal or a cheaper bundle.  \nHEADLINE: “Treat Your Skin, Not Your Wallet – Affordable Luxury Awaits!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is too high for a single box, even with free shipping, and I don’t have extra budget for a luxury gift this month.",
+    "why": "I’m tight on cash with school fees and my nail tech studio expenses; I’ll wait for a better deal or a cheaper bundle.",
+    "headline": "“Treat Your Skin, Not Your Wallet – Affordable Luxury Awaits!”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 54,
+    "member": "tumi_pretorius_446",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: I’m not convinced the products are truly natural or free of parabens/sulfates, and I’m on a tight budget right now.  \nWHY: My skincare budget is already stretched by school fees, and I need more transparency on ingredients before investing in a full box.  \nHEADLINE: “Natural, Paraben‑Free Skincare—Try One, Love the Glow!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "I’m not convinced the products are truly natural or free of parabens/sulfates, and I’m on a tight budget right now.",
+    "why": "My skincare budget is already stretched by school fees, and I need more transparency on ingredients before investing in a full box.",
+    "headline": "“Natural, Paraben‑Free Skincare—Try One, Love the Glow!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 55,
+    "member": "shalini_modise_320",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 5  \nBIGGEST_HESITATION: The $70 price point feels a bit steep for my student budget.  \nWHY: I want something gift‑ready and delivered before Christmas, and the free delivery on Offer B fits my timeline.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Shipping!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 5.0,
+    "biggest_hesitation": "The $70 price point feels a bit steep for my student budget.",
+    "why": "I want something gift‑ready and delivered before Christmas, and the free delivery on Offer B fits my timeline.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Shipping!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 56,
+    "member": "tasneem_ismail_833",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not 100% sure the delivery will arrive before Christmas even if I order by the 18th.  \nWHY: The free delivery, gift‑wrapping and guaranteed pre‑Christmas arrival fit my holiday shopping needs and I’m willing to pay a little extra for peace of mind.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not 100% sure the delivery will arrive before Christmas even if I order by the 18th.",
+    "why": "The free delivery, gift‑wrapping and guaranteed pre‑Christmas arrival fit my holiday shopping needs and I’m willing to pay a little extra for peace of mind.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 58,
+    "member": "sibusiso_molefe_776",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 4  \nLIKELIHOOD_B: 7  \nBIGGEST_HESITATION: If the delivery slips past Christmas, I’ll miss the gift‑wrap deadline.  \nWHY: The free delivery and gift‑wrapping make it a convenient, timely present for a friend, and the price fits my budget.  \nHEADLINE: “Gift‑Wrapped Skincare Ready Before Christmas—Free Delivery!”",
+    "choice": "B",
+    "likelihood_a": 4.0,
+    "likelihood_b": 7.0,
+    "biggest_hesitation": "If the delivery slips past Christmas, I’ll miss the gift‑wrap deadline.",
+    "why": "The free delivery and gift‑wrapping make it a convenient, timely present for a friend, and the price fits my budget.",
+    "headline": "“Gift‑Wrapped Skincare Ready Before Christmas—Free Delivery!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 59,
+    "member": "nosipho_adams_158",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is too high for my R900 monthly skincare budget, and I’m not convinced the ingredients are fully transparent.  \nWHY: I’m on a tight monthly budget and need to compare prices on Clicks, Takealot, and Dis‑Chem first; I’ll wait for a clearer breakdown of ingredients before committing.  \nHEADLINE: “Get Your Glow, Not Your Wallet—Shop Smart Skincare Deals!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is too high for my R900 monthly skincare budget, and I’m not convinced the ingredients are fully transparent.",
+    "why": "I’m on a tight monthly budget and need to compare prices on Clicks, Takealot, and Dis‑Chem first; I’ll wait for a clearer breakdown of ingredients before committing.",
+    "headline": "“Get Your Glow, Not Your Wallet—Shop Smart Skincare Deals!”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 60,
+    "member": "xolani_pillay_121",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: The delivery deadline feels rushed and could miss school deadlines.  \nWHY: I need the product before Christmas for a friend, and free delivery plus gift‑wrapping is worth the extra cost.  \nHEADLINE: “Gift‑Ready Skincare, Free Delivery – Order Before 18 Dec!”",
+    "choice": "B",
+    "likelihood_a": 2.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "The delivery deadline feels rushed and could miss school deadlines.",
+    "why": "I need the product before Christmas for a friend, and free delivery plus gift‑wrapping is worth the extra cost.",
+    "headline": "“Gift‑Ready Skincare, Free Delivery – Order Before 18 Dec!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 62,
+    "member": "tebogo_molefe_243",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: The 18‑December deadline feels tight and I’m unsure if the stock will be available in time for Christmas.  \nWHY: I want a gift‑ready box that arrives before the holidays, and the free delivery plus guaranteed timing makes B the clear win despite the risk.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas—No Wrapping Needed!”",
+    "choice": "B",
+    "likelihood_a": 2.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "The 18‑December deadline feels tight and I’m unsure if the stock will be available in time for Christmas.",
+    "why": "I want a gift‑ready box that arrives before the holidays, and the free delivery plus guaranteed timing makes B the clear win despite the risk.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas—No Wrapping Needed!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 64,
+    "member": "courtney_ngcobo_988",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 7  \nBIGGEST_HESITATION: The limited‑time order deadline feels rushed for a budget‑conscious buyer.  \nWHY: I like the free delivery and gift‑wrapping, but I’m wary of the December deadline and would prefer a more flexible purchase window.  \nHEADLINE: “Free Gift‑Wrap, No Delivery Fees—Order Before 18 Dec for Xmas”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 7.0,
+    "biggest_hesitation": "The limited‑time order deadline feels rushed for a budget‑conscious buyer.",
+    "why": "I like the free delivery and gift‑wrapping, but I’m wary of the December deadline and would prefer a more flexible purchase window.",
+    "headline": "“Free Gift‑Wrap, No Delivery Fees—Order Before 18 Dec for Xmas”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 65,
+    "member": "nolwazi_pillay_975",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: I’m not familiar with the brand, and the price is above my usual monthly skincare budget.  \nWHY: I’d rather invest in trusted products I already use, and I’m cautious about spending R710 plus delivery without knowing the ingredients.  \nHEADLINE: “Trusted, Transparent Skincare—Try a Sample First!”",
+    "choice": "NEITHER",
+    "likelihood_a": 3.0,
+    "likelihood_b": 2.0,
+    "biggest_hesitation": "I’m not familiar with the brand, and the price is above my usual monthly skincare budget.",
+    "why": "I’d rather invest in trusted products I already use, and I’m cautious about spending R710 plus delivery without knowing the ingredients.",
+    "headline": "“Trusted, Transparent Skincare—Try a Sample First!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 66,
+    "member": "zaheera_chauke_748",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m unsure about the brand’s reputation and ingredient transparency.  \nWHY: I normally stick to trusted, locally‑available brands and prefer in‑store purchases for skincare, especially when I’m cautious about new products and their safety.  \nHEADLINE: “Trusted, natural skincare – shop locally, feel confident.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m unsure about the brand’s reputation and ingredient transparency.",
+    "why": "I normally stick to trusted, locally‑available brands and prefer in‑store purchases for skincare, especially when I’m cautious about new products and their safety.",
+    "headline": "“Trusted, natural skincare – shop locally, feel confident.”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 70,
+    "member": "lusanda_mathebula_862",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The ingredients are not fully disclosed; I need a verified, allergen‑free list before spending R710 on a new skincare set.  \nWHY: My past allergic reaction makes me cautious; without transparent labeling I would skip both offers despite the gift‑wrap and free delivery.  \nHEADLINE: “Safe, Proven Skincare – No Hidden Allergens, Guaranteed Return.”",
+    "choice": "NEITHER",
+    "likelihood_a": 3.0,
+    "likelihood_b": 2.0,
+    "biggest_hesitation": "The ingredients are not fully disclosed; I need a verified, allergen‑free list before spending R710 on a new skincare set.",
+    "why": "My past allergic reaction makes me cautious; without transparent labeling I would skip both offers despite the gift‑wrap and free delivery.",
+    "headline": "“Safe, Proven Skincare – No Hidden Allergens, Guaranteed Return.”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 72,
+    "member": "liezl_ndlovu_725",
+    "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The extra R120 delivery fee on offer A makes it feel too pricey for my monthly skincare budget.  \nWHY: I want the box but I’m cautious about extra costs; offer A keeps shipping within my budget, and I can still get it in time for a gift.  \nHEADLINE: “Get Your Skin Revived—Free Shipping Over R800!”",
+    "choice": "A",
+    "likelihood_a": 7.0,
+    "likelihood_b": 4.0,
+    "biggest_hesitation": "The extra R120 delivery fee on offer A makes it feel too pricey for my monthly skincare budget.",
+    "why": "I want the box but I’m cautious about extra costs; offer A keeps shipping within my budget, and I can still get it in time for a gift.",
+    "headline": "“Get Your Skin Revived—Free Shipping Over R800!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery fee / free-delivery threshold"
+  },
+  {
+    "agent_id": 73,
+    "member": "unathi_essop_530",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m unsure if the delivery date before Christmas is guaranteed, especially with the 18 Dec deadline.  \nWHY: The free delivery and gift‑wrapping make it a convenient, ready‑to‑give option for a holiday present, and I can budget for R710 without extra shipping costs.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Fees!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m unsure if the delivery date before Christmas is guaranteed, especially with the 18 Dec deadline.",
+    "why": "The free delivery and gift‑wrapping make it a convenient, ready‑to‑give option for a holiday present, and I can budget for R710 without extra shipping costs.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Fees!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 74,
+    "member": "nicole_nel_908",
+    "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 5  \nBIGGEST_HESITATION: The risk of running out of stock before the 18 Dec deadline.  \nWHY: I’m on a tight budget and prefer a reliable delivery window; the free shipping on orders over R800 also saves me a bit of cash.  \nHEADLINE: “Revitalize Your Skin—Free Shipping, Quick Delivery, Gift‑Ready!”",
+    "choice": "A",
+    "likelihood_a": 7.0,
+    "likelihood_b": 5.0,
+    "biggest_hesitation": "The risk of running out of stock before the 18 Dec deadline.",
+    "why": "I’m on a tight budget and prefer a reliable delivery window; the free shipping on orders over R800 also saves me a bit of cash.",
+    "headline": "“Revitalize Your Skin—Free Shipping, Quick Delivery, Gift‑Ready!”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 75,
+    "member": "yolanda_essop_255",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The price is too high for my tight budget, especially with school fees coming up.  \nWHY: I need to keep spending below R250 on skincare and can’t justify R710 for a single box.  \nHEADLINE: “Budget‑Friendly Skincare, No Hidden Costs—Try It Today!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "The price is too high for my tight budget, especially with school fees coming up.",
+    "why": "I need to keep spending below R250 on skincare and can’t justify R710 for a single box.",
+    "headline": "“Budget‑Friendly Skincare, No Hidden Costs—Try It Today!”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 76,
+    "member": "riaan_van_der_merwe_585",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: The short delivery window and risk of stock running out before Christmas.  \nWHY: I value reliable delivery and a ready‑to‑give package; the gift‑wrapping and free delivery on offer B make it more convenient, despite the tighter deadline.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas—No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 2.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "The short delivery window and risk of stock running out before Christmas.",
+    "why": "I value reliable delivery and a ready‑to‑give package; the gift‑wrapping and free delivery on offer B make it more convenient, despite the tighter deadline.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas—No Extra Cost!”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 77,
+    "member": "shalini_mathebula_651",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The price is too high for my monthly skincare budget.  \nWHY: I already have a routine that fits within R250 a month, and this box feels like a splurge.  \nHEADLINE: “Affordable, Natural Care—Your Skin Deserves It Without the Premium Price.”",
+    "choice": "NEITHER",
+    "likelihood_a": 3.0,
+    "likelihood_b": 2.0,
+    "biggest_hesitation": "The price is too high for my monthly skincare budget.",
+    "why": "I already have a routine that fits within R250 a month, and this box feels like a splurge.",
+    "headline": "“Affordable, Natural Care—Your Skin Deserves It Without the Premium Price.”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 78,
+    "member": "busisiwe_mahlangu_618",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: I have no way of verifying ingredient authenticity online.  \nWHY: I’m cautious about unverified claims and would prefer to inspect products in person before buying.  \nHEADLINE: “Trustworthy, Paraben‑Free Skincare – Try It in Store Today!”",
+    "choice": "NEITHER",
+    "likelihood_a": 3.0,
+    "likelihood_b": 2.0,
+    "biggest_hesitation": "I have no way of verifying ingredient authenticity online.",
+    "why": "I’m cautious about unverified claims and would prefer to inspect products in person before buying.",
+    "headline": "“Trustworthy, Paraben‑Free Skincare – Try It in Store Today!”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 79,
+    "member": "shireen_moodley_741",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not sure the 18‑Dec deadline will keep the gift‑wrap fresh enough for my client’s holiday shoot.  \nWHY: The free delivery and gift‑wrapping fit my budget and timeline, and I love a ready‑to‑give present for clients.  \nHEADLINE: “Gift‑Ready Skincare: Fresh, Free Shipping, Delivered Before Christmas!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not sure the 18‑Dec deadline will keep the gift‑wrap fresh enough for my client’s holiday shoot.",
+    "why": "The free delivery and gift‑wrapping fit my budget and timeline, and I love a ready‑to‑give present for clients.",
+    "headline": "“Gift‑Ready Skincare: Fresh, Free Shipping, Delivered Before Christmas!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 80,
+    "member": "refilwe_mbatha_314",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not sure the products are truly free of allergens I’m sensitive to.  \nWHY: My past allergic reaction makes me cautious; I’d need full ingredient transparency and independent testing before buying.  \nHEADLINE: “All‑Natural Skincare, Proven Safe for Sensitive Skin”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not sure the products are truly free of allergens I’m sensitive to.",
+    "why": "My past allergic reaction makes me cautious; I’d need full ingredient transparency and independent testing before buying.",
+    "headline": "“All‑Natural Skincare, Proven Safe for Sensitive Skin”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 82,
+    "member": "raeesa_mabaso_597",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not 100% sure the product’s ingredients are clinically proven for post-workout skin recovery.  \nWHY: The gift‑wrapped option with free delivery before Christmas fits my clients’ needs for quick, skin‑friendly gifts, and the free shipping threshold makes it a better value.  \nHEADLINE: “Quick, Gift‑Ready Skin Boost—Free Delivery Before Christmas!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not 100% sure the product’s ingredients are clinically proven for post-workout skin recovery.",
+    "why": "The gift‑wrapped option with free delivery before Christmas fits my clients’ needs for quick, skin‑friendly gifts, and the free shipping threshold makes it a better value.",
+    "headline": "“Quick, Gift‑Ready Skin Boost—Free Delivery Before Christmas!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 83,
+    "member": "olwethu_majola_586",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 5  \nBIGGEST_HESITATION: The 1‑3 day delivery window could be too short for my busy schedule and I might miss the Christmas deadline.  \nWHY: I’m looking for a gift‑ready pack with free delivery before Christmas, and the gift‑wrap option on Offer B is a clear win over the standard delivery fee on Offer A.  \nHEADLINE: “Gift‑Ready Skincare, Free Delivery Before Christmas – Grab It Now!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 5.0,
+    "biggest_hesitation": "The 1‑3 day delivery window could be too short for my busy schedule and I might miss the Christmas deadline.",
+    "why": "I’m looking for a gift‑ready pack with free delivery before Christmas, and the gift‑wrap option on Offer B is a clear win over the standard delivery fee on Offer A.",
+    "headline": "“Gift‑Ready Skincare, Free Delivery Before Christmas – Grab It Now!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 84,
+    "member": "busisiwe_naidoo_155",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 4  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not sure the delivery will arrive before Christmas, so I might miss the gift deadline.  \nWHY: I need a gift‑ready present for my sister and the free gift‑wrap is a big plus, and the deadline is acceptable if it’s reliable.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 4.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not sure the delivery will arrive before Christmas, so I might miss the gift deadline.",
+    "why": "I need a gift‑ready present for my sister and the free gift‑wrap is a big plus, and the deadline is acceptable if it’s reliable.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 85,
+    "member": "noluthando_ngcobo_527",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m worried the cost will dent my tight monthly budget with school fees coming up.  \nWHY: The price is close to my entire skincare budget for the month, and I need to be extra careful with cash before January.  \nHEADLINE: “Affordable Glow: Skin Care That Fits Your Budget”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m worried the cost will dent my tight monthly budget with school fees coming up.",
+    "why": "The price is close to my entire skincare budget for the month, and I need to be extra careful with cash before January.",
+    "headline": "“Affordable Glow: Skin Care That Fits Your Budget”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 86,
+    "member": "shalini_mahlangu_506",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not convinced the brand is authentic and worry about my card being declined again.  \nWHY: The price is well above my monthly skincare budget, and I’ve never bought online from a small brand; I’d rather buy in-store where I can see the products and talk to staff.  \nHEADLINE: “Try local skincare—see it, feel it, buy it today!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not convinced the brand is authentic and worry about my card being declined again.",
+    "why": "The price is well above my monthly skincare budget, and I’ve never bought online from a small brand; I’d rather buy in-store where I can see the products and talk to staff.",
+    "headline": "“Try local skincare—see it, feel it, buy it today!”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Payment / card issues"
+  },
+  {
+    "agent_id": 87,
+    "member": "nokuthula_venter_588",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not sure the delivery window will be reliable if I order close to Christmas.  \nWHY: The gift‑wrapping and free delivery are a win for a quick, hassle‑free gift, and the 1‑3 day window fits my “fast‑delivery” mindset.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Fees!”",
+    "choice": "B",
+    "likelihood_a": 2.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not sure the delivery window will be reliable if I order close to Christmas.",
+    "why": "The gift‑wrapping and free delivery are a win for a quick, hassle‑free gift, and the 1‑3 day window fits my “fast‑delivery” mindset.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Fees!”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 88,
+    "member": "sindisiwe_daniels_533",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I cannot find a full ingredient list and a clear return policy.  \nWHY: My previous allergic reaction makes me wary of unknown ingredients, and I need a transparent recipe and easy return before committing.  \nHEADLINE: “Safe, Proven Skincare—No Hidden Allergens, Easy Returns.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I cannot find a full ingredient list and a clear return policy.",
+    "why": "My previous allergic reaction makes me wary of unknown ingredients, and I need a transparent recipe and easy return before committing.",
+    "headline": "“Safe, Proven Skincare—No Hidden Allergens, Easy Returns.”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 89,
+    "member": "lebo_mokoena_435",
+    "answer": "CHOICE: A  \nLIKELIHOOD_A: 6  \nLIKELIHOOD_B: 4  \nBIGGEST_HESITATION: The delivery deadline feels rushed and I’m not sure stock will be available.  \nWHY: I need reliable shipping and I’m wary of last‑minute orders; offer A gives a clear delivery window and I can plan my budget.  \nHEADLINE: “Revitalize Your Skin—Fast Delivery, No Extra Fees.”",
+    "choice": "A",
+    "likelihood_a": 6.0,
+    "likelihood_b": 4.0,
+    "biggest_hesitation": "The delivery deadline feels rushed and I’m not sure stock will be available.",
+    "why": "I need reliable shipping and I’m wary of last‑minute orders; offer A gives a clear delivery window and I can plan my budget.",
+    "headline": "“Revitalize Your Skin—Fast Delivery, No Extra Fees.”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 90,
+    "member": "carla_steyn_362",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: Uncertainty about carrier oils and potential delays beyond 3 days.  \nWHY: The gift‑wrapping and free delivery on offer B, plus the promise of delivery before Christmas, align with my need for speed and convenience; I’m willing to pay a premium for certainty.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Fees”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "Uncertainty about carrier oils and potential delays beyond 3 days.",
+    "why": "The gift‑wrapping and free delivery on offer B, plus the promise of delivery before Christmas, align with my need for speed and convenience; I’m willing to pay a premium for certainty.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Fees”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 91,
+    "member": "grace_khumalo_227",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m worried about hidden delivery costs and past card declines.  \nWHY: I usually wait for Black Friday or payday deals and compare prices; these boxes are pricey for my monthly skincare budget and the shipping fees look dodgy.  \nHEADLINE: “Unlock Premium Skincare—Free Delivery, Zero Hidden Fees!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m worried about hidden delivery costs and past card declines.",
+    "why": "I usually wait for Black Friday or payday deals and compare prices; these boxes are pricey for my monthly skincare budget and the shipping fees look dodgy.",
+    "headline": "“Unlock Premium Skincare—Free Delivery, Zero Hidden Fees!”",
+    "segment": "Deal hunter",
+    "objection_category": "Payment / card issues"
+  },
+  {
+    "agent_id": 92,
+    "member": "tshepo_nel_441",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The price plus delivery fee (R120) makes it too expensive for my R700 monthly budget.  \nWHY: I’m already stretching my skincare spend to R700 a month, and the extra delivery cost pushes it beyond what I can afford right now.  \nHEADLINE: “Free Gift‑Wrap & Fast Delivery – Treat Yourself, Not Your Wallet!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "The price plus delivery fee (R120) makes it too expensive for my R700 monthly budget.",
+    "why": "I’m already stretching my skincare spend to R700 a month, and the extra delivery cost pushes it beyond what I can afford right now.",
+    "headline": "“Free Gift‑Wrap & Fast Delivery – Treat Yourself, Not Your Wallet!”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 93,
+    "member": "shalini_daniels_139",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: I don’t trust the ingredient transparency from a brand I’ve never vetted.  \nWHY: The price is high for my budget, and I need clear, verified labelling before spending.  \nHEADLINE: “Pure Skincare, Proven Ingredients—Shop with Confidence.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "I don’t trust the ingredient transparency from a brand I’ve never vetted.",
+    "why": "The price is high for my budget, and I need clear, verified labelling before spending.",
+    "headline": "“Pure Skincare, Proven Ingredients—Shop with Confidence.”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 94,
+    "member": "tamryn_sithole_921",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 7  \nBIGGEST_HESITATION: The delivery deadline feels rushed and I’m not sure it will arrive before Christmas.  \nWHY: The free gift‑wrapping and promised delivery before Christmas make it a better gift option, though I’m still wary about timing.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas—No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 7.0,
+    "biggest_hesitation": "The delivery deadline feels rushed and I’m not sure it will arrive before Christmas.",
+    "why": "The free gift‑wrapping and promised delivery before Christmas make it a better gift option, though I’m still wary about timing.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas—No Extra Cost!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 95,
+    "member": "zaheera_mahlangu_270",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: The tight delivery deadline feels rushed and I worry about stock availability.  \nWHY: I need a quick, gift‑ready option for a friend, and the free delivery plus gift‑wrap makes it convenient.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Shipping!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "The tight delivery deadline feels rushed and I worry about stock availability.",
+    "why": "I need a quick, gift‑ready option for a friend, and the free delivery plus gift‑wrap makes it convenient.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Shipping!”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 96,
+    "member": "naledi_baloyi_528",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price exceeds my monthly skincare budget and I’m already stretched with school fees.  \nWHY: I’m on a tight budget and need to prioritize essential expenses; this gift‑ready box feels like a luxury I can’t justify right now.  \nHEADLINE: “Pamper Yourself, Not Your Wallet – Smart Skincare, Smart Spend”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price exceeds my monthly skincare budget and I’m already stretched with school fees.",
+    "why": "I’m on a tight budget and need to prioritize essential expenses; this gift‑ready box feels like a luxury I can’t justify right now.",
+    "headline": "“Pamper Yourself, Not Your Wallet – Smart Skincare, Smart Spend”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 97,
+    "member": "joy_govender_635",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The price is too high for my monthly skincare budget.  \nWHY: I’m on a tight budget with school fees and can’t justify spending R710 now.  \nHEADLINE: “Skincare Essentials, Budget‑Friendly, Delivered Fast—Get Yours Today!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "The price is too high for my monthly skincare budget.",
+    "why": "I’m on a tight budget with school fees and can’t justify spending R710 now.",
+    "headline": "“Skincare Essentials, Budget‑Friendly, Delivered Fast—Get Yours Today!”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 99,
+    "member": "jessica_hendricks_437",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I have no tangible proof of the brand’s quality and no chance to test the products before buying.  \nWHY: I’m cautious with new skincare brands, prefer seeing and touching items first, and my budget is tight this month.  \nHEADLINE: “Try Naturals Beauty—Risk‑Free, Gift‑Ready, Delivered Before Christmas”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I have no tangible proof of the brand’s quality and no chance to test the products before buying.",
+    "why": "I’m cautious with new skincare brands, prefer seeing and touching items first, and my budget is tight this month.",
+    "headline": "“Try Naturals Beauty—Risk‑Free, Gift‑Ready, Delivered Before Christmas”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 100,
+    "member": "nosipho_tshabalala_744",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is far above what I can afford right now.  \nWHY: I only set aside about R200 a month for basic skincare, so R710 is out of reach, even with free delivery.  \nHEADLINE: “Affordable Glow: Natural Skincare Without Breaking the Bank”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is far above what I can afford right now.",
+    "why": "I only set aside about R200 a month for basic skincare, so R710 is out of reach, even with free delivery.",
+    "headline": "“Affordable Glow: Natural Skincare Without Breaking the Bank”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 101,
+    "member": "ziyanda_maseko_436",
+    "answer": "CHOICE: B\nLIKELIHOOD_A: 3\nLIKELIHOOD_B: 8\nBIGGEST_HESITATION: The price feels a bit steep for my monthly skincare budget, even with the free delivery and gift‑wrap.\nWHY: I want something ready for Christmas, and the free delivery plus gift‑wrap is worth the extra spend, but I still need to watch my budget.\nHEADLINE: \"Gift‑Ready Skincare, Delivered Before Christmas – No Waiting!\"",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "The price feels a bit steep for my monthly skincare budget, even with the free delivery and gift‑wrap.",
+    "why": "I want something ready for Christmas, and the free delivery plus gift‑wrap is worth the extra spend, but I still need to watch my budget.",
+    "headline": "\"Gift‑Ready Skincare, Delivered Before Christmas – No Waiting!\"",
+    "segment": "Convenience-first professional",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 102,
+    "member": "lindo_pretorius_860",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I can’t find a full ingredient list and third‑party safety certificates.  \nWHY: I’m wary of unknown allergens; without transparency I won’t risk another reaction.  \nHEADLINE: “Safe, Tested Skincare—Ingredients You Can Trust.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I can’t find a full ingredient list and third‑party safety certificates.",
+    "why": "I’m wary of unknown allergens; without transparency I won’t risk another reaction.",
+    "headline": "“Safe, Tested Skincare—Ingredients You Can Trust.”",
+    "segment": "Product-risk worrier",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 104,
+    "member": "raeesa_molefe_747",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: Uncertainty about ingredient transparency and potential hidden allergens.  \nWHY: The free delivery and gift‑wrapping with a guaranteed Christmas delivery fit my tight deadline; the price is reasonable for a quality box.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost.”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "Uncertainty about ingredient transparency and potential hidden allergens.",
+    "why": "The free delivery and gift‑wrapping with a guaranteed Christmas delivery fit my tight deadline; the price is reasonable for a quality box.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost.”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 105,
+    "member": "onalenna_mathebula_914",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is too high for my tight budget, and I’ve never heard of the brand.  \nWHY: I’m spending about R200 a month on skincare and have had card issues online; I need a trustworthy, affordable option.  \nHEADLINE: “Affordable, Trusted Skincare – Get Your Glow Without Breaking the Bank!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is too high for my tight budget, and I’ve never heard of the brand.",
+    "why": "I’m spending about R200 a month on skincare and have had card issues online; I need a trustworthy, affordable option.",
+    "headline": "“Affordable, Trusted Skincare – Get Your Glow Without Breaking the Bank!”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 106,
+    "member": "joy_daniels_816",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is close to my monthly skincare budget, and I’m already paying school fees.  \nWHY: I’m not ready to stretch my finances this month; I prefer to save for my children’s education.  \nHEADLINE: “Gentle Skincare, Trusted Ingredients – Affordable Care for Everyday Life.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is close to my monthly skincare budget, and I’m already paying school fees.",
+    "why": "I’m not ready to stretch my finances this month; I prefer to save for my children’s education.",
+    "headline": "“Gentle Skincare, Trusted Ingredients – Affordable Care for Everyday Life.”",
+    "segment": "Tight-budget shopper",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 107,
+    "member": "boitumelo_tshabalala_361",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The price is too high for my monthly budget, and I’m unsure about the ingredient transparency.  \nWHY: I’d rather invest in products I already trust that fit my R250/month budget, and I need more ingredient details before committing.  \nHEADLINE: “Pure, Affordable Skincare—Your Skin’s New Best Friend”",
+    "choice": "NEITHER",
+    "likelihood_a": 3.0,
+    "likelihood_b": 2.0,
+    "biggest_hesitation": "The price is too high for my monthly budget, and I’m unsure about the ingredient transparency.",
+    "why": "I’d rather invest in products I already trust that fit my R250/month budget, and I need more ingredient details before committing.",
+    "headline": "“Pure, Affordable Skincare—Your Skin’s New Best Friend”",
+    "segment": "Skincare enthusiast",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 108,
+    "member": "liezl_mokoena_108",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: I’m not familiar with the brand and it’s beyond my usual R250 monthly budget.  \nWHY: I’ve never heard of Naturals Beauty and the box costs R710, which is well above what I normally spend on skincare.  \nHEADLINE: “Affordable Skin Care That Fits Your Budget—Try It Today!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 2.0,
+    "biggest_hesitation": "I’m not familiar with the brand and it’s beyond my usual R250 monthly budget.",
+    "why": "I’ve never heard of Naturals Beauty and the box costs R710, which is well above what I normally spend on skincare.",
+    "headline": "“Affordable Skin Care That Fits Your Budget—Try It Today!”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 109,
+    "member": "priya_gumede_996",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 4  \nLIKELIHOOD_B: 7  \nBIGGEST_HESITATION: I’m not 100% sure the 18‑December deadline will guarantee delivery before Christmas.  \nWHY: The free delivery and gift‑wrapping on Offer B are valuable for a present, and the price is the same as Offer A, so I’d lean toward B if the timing works out.  \nHEADLINE: “Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 4.0,
+    "likelihood_b": 7.0,
+    "biggest_hesitation": "I’m not 100% sure the 18‑December deadline will guarantee delivery before Christmas.",
+    "why": "The free delivery and gift‑wrapping on Offer B are valuable for a present, and the price is the same as Offer A, so I’d lean toward B if the timing works out.",
+    "headline": "“Gift‑Ready Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 110,
+    "member": "lwazi_mthembu_355",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 2  \nBIGGEST_HESITATION: The delivery fee of R120 when the total is under R800, plus the lack of clear ingredient transparency.  \nWHY: I’m on a tight budget, I already spend R120 a month on skincare, and I’m wary of extra charges and need more ingredient info before committing.  \nHEADLINE: “Instant Skincare Boost – No Delivery Fees, Just Pure Glow!”",
+    "choice": "NEITHER",
+    "likelihood_a": 3.0,
+    "likelihood_b": 2.0,
+    "biggest_hesitation": "The delivery fee of R120 when the total is under R800, plus the lack of clear ingredient transparency.",
+    "why": "I’m on a tight budget, I already spend R120 a month on skincare, and I’m wary of extra charges and need more ingredient info before committing.",
+    "headline": "“Instant Skincare Boost – No Delivery Fees, Just Pure Glow!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery fee / free-delivery threshold"
+  },
+  {
+    "agent_id": 112,
+    "member": "aaliyah_pretorius_616",
+    "answer": "CHOICE: A  \nLIKELIHOOD_A: 8  \nLIKELIHOOD_B: 6  \nBIGGEST_HESITATION: The risk of not receiving the gift‑wrapped set before Christmas.  \nWHY: I’m keen on the product and the price is good, but I need to be sure the free delivery and quick turnaround will work for a holiday gift.  \nHEADLINE: “Gift‑Ready Skincare in 3 Days – Grab Your Revitalize Box Now!”",
+    "choice": "A",
+    "likelihood_a": 8.0,
+    "likelihood_b": 6.0,
+    "biggest_hesitation": "The risk of not receiving the gift‑wrapped set before Christmas.",
+    "why": "I’m keen on the product and the price is good, but I need to be sure the free delivery and quick turnaround will work for a holiday gift.",
+    "headline": "“Gift‑Ready Skincare in 3 Days – Grab Your Revitalize Box Now!”",
+    "segment": "Deal hunter",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 113,
+    "member": "ntombi_ngcobo_128",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: The deadline feels rushed and I’m not sure stock will last.  \nWHY: I need the box quickly for a gift and the free delivery with gift‑wrap is worth the extra cost.  \nHEADLINE: “Gift‑Wrapped Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "choice": "B",
+    "likelihood_a": 2.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "The deadline feels rushed and I’m not sure stock will last.",
+    "why": "I need the box quickly for a gift and the free delivery with gift‑wrap is worth the extra cost.",
+    "headline": "“Gift‑Wrapped Skincare, Delivered Before Christmas – No Extra Cost!”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 114,
+    "member": "nandi_govender_636",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 3  \nBIGGEST_HESITATION: The lack of a detailed ingredient list and uncertain shipping reliability on a tight budget.  \nWHY: I need transparent product information and a clear price that fits my monthly skincare budget; the offers don’t provide enough detail for me to feel confident.  \nHEADLINE: “Pure, Proven Skincare—No Surprises, Just Results.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 3.0,
+    "biggest_hesitation": "The lack of a detailed ingredient list and uncertain shipping reliability on a tight budget.",
+    "why": "I need transparent product information and a clear price that fits my monthly skincare budget; the offers don’t provide enough detail for me to feel confident.",
+    "headline": "“Pure, Proven Skincare—No Surprises, Just Results.”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Skin or hair reaction / product doubts"
+  },
+  {
+    "agent_id": 115,
+    "member": "priya_mathebula_445",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not convinced a small local brand can guarantee safe, genuine products and reliable delivery.  \nWHY: Past card declines and doubts about authenticity make me hesitant to buy online from a brand I’ve only seen in-store.  \nHEADLINE: “Trustworthy, Local Skincare—Try It In-Store First!”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not convinced a small local brand can guarantee safe, genuine products and reliable delivery.",
+    "why": "Past card declines and doubts about authenticity make me hesitant to buy online from a brand I’ve only seen in-store.",
+    "headline": "“Trustworthy, Local Skincare—Try It In-Store First!”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 116,
+    "member": "ashleigh_van_der_merwe_722",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m worried about online card declines and can’t afford a R710 spend right now.  \nWHY: I love natural skincare but my budget is tight, and I’ve had bad experiences with card rejections online.  \nHEADLINE: “Gift‑Ready Skincare, No Shipping Fees, Delivered Before Christmas”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m worried about online card declines and can’t afford a R710 spend right now.",
+    "why": "I love natural skincare but my budget is tight, and I’ve had bad experiences with card rejections online.",
+    "headline": "“Gift‑Ready Skincare, No Shipping Fees, Delivered Before Christmas”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Payment / card issues"
+  },
+  {
+    "agent_id": 117,
+    "member": "mbali_govender_427",
+    "answer": "CHOICE: A  \nLIKELIHOOD_A: 7  \nLIKELIHOOD_B: 6  \nBIGGEST_HESITATION: The 18 December deadline feels rushed and I’m not sure the stock will arrive on time.  \nWHY: I want quick delivery and can afford it, but the Christmas cut‑off makes me uneasy about timing.  \nHEADLINE: “Get Your Glow in 2 Days – No Waiting for Christmas!”",
+    "choice": "A",
+    "likelihood_a": 7.0,
+    "likelihood_b": 6.0,
+    "biggest_hesitation": "The 18 December deadline feels rushed and I’m not sure the stock will arrive on time.",
+    "why": "I want quick delivery and can afford it, but the Christmas cut‑off makes me uneasy about timing.",
+    "headline": "“Get Your Glow in 2 Days – No Waiting for Christmas!”",
+    "segment": "Convenience-first professional",
+    "objection_category": "Delivery time / arrival before Christmas"
+  },
+  {
+    "agent_id": 118,
+    "member": "kagiso_mathebula_263",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: The price is too high for my monthly skincare budget, and I’m not convinced the quality justifies it.  \nWHY: I only have about R500 a month for skincare, and these boxes cost R710 plus delivery; I need to stick to my tight budget for rent and transport.  \nHEADLINE: “Affordable Glow: Skincare Deals That Fit Your Wallet”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "The price is too high for my monthly skincare budget, and I’m not convinced the quality justifies it.",
+    "why": "I only have about R500 a month for skincare, and these boxes cost R710 plus delivery; I need to stick to my tight budget for rent and transport.",
+    "headline": "“Affordable Glow: Skincare Deals That Fit Your Wallet”",
+    "segment": "Deal hunter",
+    "objection_category": "Price / budget"
+  },
+  {
+    "agent_id": 119,
+    "member": "tshepo_molefe_863",
+    "answer": "CHOICE: NEITHER  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 1  \nBIGGEST_HESITATION: I’m not sure the brand is genuine and worry about delivery delays.  \nWHY: I’ve never bought online from a small local brand, and the price is a bit steep for my R300/month budget.  \nHEADLINE: “Try our natural skincare—free delivery, 1‑3 days, no hidden fees.”",
+    "choice": "NEITHER",
+    "likelihood_a": 2.0,
+    "likelihood_b": 1.0,
+    "biggest_hesitation": "I’m not sure the brand is genuine and worry about delivery delays.",
+    "why": "I’ve never bought online from a small local brand, and the price is a bit steep for my R300/month budget.",
+    "headline": "“Try our natural skincare—free delivery, 1‑3 days, no hidden fees.”",
+    "segment": "Sceptical first-timer",
+    "objection_category": "Trust in brand or website"
+  },
+  {
+    "agent_id": 121,
+    "member": "mpho_ismail_647",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 3  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m not 100% sure the free delivery will hit before Christmas.  \nWHY: The gift‑wrapping and guaranteed pre‑Christmas delivery fit my “gift‑ready” strategy, and the price is still under my budget.  \nHEADLINE: “Gift‑Ready Skincare Box – Delivered Before Christmas, Free Wrap!”",
+    "choice": "B",
+    "likelihood_a": 3.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m not 100% sure the free delivery will hit before Christmas.",
+    "why": "The gift‑wrapping and guaranteed pre‑Christmas delivery fit my “gift‑ready” strategy, and the price is still under my budget.",
+    "headline": "“Gift‑Ready Skincare Box – Delivered Before Christmas, Free Wrap!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery fee / free-delivery threshold"
+  },
+  {
+    "agent_id": 122,
+    "member": "yolanda_chauke_358",
+    "answer": "CHOICE: B  \nLIKELIHOOD_A: 2  \nLIKELIHOOD_B: 8  \nBIGGEST_HESITATION: I’m worried the 18 Dec deadline might miss delivery if there’s any delay.  \nWHY: I need a gift‑ready package that arrives before Christmas, and the free, pre‑wrapped option gives me peace of mind about timing and presentation.  \nHEADLINE: “Gift‑Ready Skincare Box, Delivered Before Christmas – Order Now!”",
+    "choice": "B",
+    "likelihood_a": 2.0,
+    "likelihood_b": 8.0,
+    "biggest_hesitation": "I’m worried the 18 Dec deadline might miss delivery if there’s any delay.",
+    "why": "I need a gift‑ready package that arrives before Christmas, and the free, pre‑wrapped option gives me peace of mind about timing and presentation.",
+    "headline": "“Gift‑Ready Skincare Box, Delivered Before Christmas – Order Now!”",
+    "segment": "Festive gift buyer",
+    "objection_category": "Delivery time / arrival before Christmas"
   }
 ]

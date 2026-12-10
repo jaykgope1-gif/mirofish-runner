@@ -1,0 +1,72 @@
+{
+  "panel_size": 100,
+  "valid_answers": 100,
+  "choice_pct": {
+    "A": 7.0,
+    "B": 37.0,
+    "NEITHER": 56.0
+  },
+  "choice_counts": {
+    "B": 37,
+    "NEITHER": 56,
+    "A": 7
+  },
+  "mean_likelihood": {
+    "A": 2.8,
+    "B": 4.0
+  },
+  "objection_pct": {
+    "Delivery time / arrival before Christmas": 31.0,
+    "Price / budget": 29.0,
+    "Skin or hair reaction / product doubts": 18.0,
+    "Trust in brand or website": 14.0,
+    "Delivery fee / free-delivery threshold": 5.0,
+    "Payment / card issues": 3.0
+  },
+  "objection_counts": {
+    "Delivery time / arrival before Christmas": 31,
+    "Price / budget": 29,
+    "Skin or hair reaction / product doubts": 18,
+    "Trust in brand or website": 14,
+    "Delivery fee / free-delivery threshold": 5,
+    "Payment / card issues": 3
+  },
+  "buyers_of_A_objections": {
+    "Delivery time / arrival before Christmas": 5,
+    "Delivery fee / free-delivery threshold": 2
+  },
+  "choice_by_segment": {
+    "Convenience-first professional": {
+      "B": 9,
+      "NEITHER": 4,
+      "A": 1
+    },
+    "Deal hunter": {
+      "NEITHER": 11,
+      "A": 3,
+      "B": 4
+    },
+    "Festive gift buyer": {
+      "B": 12,
+      "NEITHER": 4
+    },
+    "Product-risk worrier": {
+      "B": 2,
+      "NEITHER": 7,
+      "A": 1
+    },
+    "Sceptical first-timer": {
+      "NEITHER": 14
+    },
+    "Skincare enthusiast": {
+      "B": 8,
+      "A": 1,
+      "NEITHER": 5
+    },
+    "Tight-budget shopper": {
+      "NEITHER": 11,
+      "B": 2,
+      "A": 1
+    }
+  }
+}
