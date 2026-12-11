@@ -114,17 +114,17 @@ LEADS = [
          opener="I read the Business Report piece on building Elegânté into a house of African luxury.",
          src=[("Business Report, Sep 2025", "https://iol.co.za/business-report/entrepreneurs/2025-09-14-from-architecture-dreams-to-african-luxury-the-journey-of-elegnts-noxolo-mseleku/")]),
     dict(name="BeachCult", cat="Swimwear (Cape Town)", person="Joanna Hedley, founder", site="beachcult.co.za",
-         contact="Phone +27 78 430 7929 (export directory listing, unverified); site beachcult.co.za", wa="27784307929", fit=4, sig=4, reach=4,
+         contact="hello@beachcult.co.za (listed on their own FAQ page)", email="hello@beachcult.co.za", fit=4, sig=4, reach=4,
          signal="Swim season now; own online shop plus a V&A Waterfront boutique.",
          opener="Swim season's here, which is when a good BeachCult ad earns the most.",
          src=[("SA Fashion Week", "https://www.safashionweek.co.za/beachcult"),
-              ("Directory listing with phone", "https://wandering-armadillo-ceai32qsxj.ploi.online/store/beachcult/company_overview")]),
+              ("BeachCult FAQ (email)", "https://beachcult.co.za/pages/faqs")]),
     dict(name="Swimma", cat="Swim caps for big hair", person="Nomvuyo Treffers, founder", site="swimma.co.za",
-         contact="Instagram @swimma_caps (2017 article, check it's current); site swimma.co.za", ig="swimma_caps", fit=5, sig=4, reach=4,
+         contact="orders@swimma.co.za (listed on their own contact page)", email="orders@swimma.co.za", fit=5, sig=4, reach=4,
          signal="Swim season now; a product that solves a very visual problem (great for short video ads).",
          opener="Swim caps that actually fit big hair is one of the clearest 'show, don't tell' products for a short video ad.",
          src=[("How We Made It In Africa", "https://www.howwemadeitinafrica.com/p/swimming-caps-for-big-hair-entrepreneur-identifies-untapped-opportunit"),
-              ("AFROPUNK 2017 (Instagram link)", "https://afropunk.com/2017/05/capetonian-mother-launches-swimma-cap-line-aimed-at-protecting-high-volume-black-hairstyles/")]),
+              ("Swimma contact page (email)", "https://swimma.co.za/wp3/contact-us-2/")]),
     dict(name="Cosmos and Co", cat="Swimwear & lingerie", person="Stefani Mouskides, founder", site="cosmosandco.co.za",
          contact="find on cosmosandco.co.za", fit=4, sig=3, reach=3,
          signal="Launched online; swim season now.",
@@ -296,7 +296,7 @@ def numbers_line(l):
 
 
 def message(l):
-    return (f"Hi, {l['opener']}\n\n"
+    return (f"Hi,\n\n{l['opener']}\n\n"
             "I'm Job from AdMathPro. I help South African brands work out whether an ad will make money before they spend on it.\n\n"
             f"{numbers_line(l)}\n\n"
             "Want me to run your real numbers for one product? Send me the price, what it costs you and roughly what you pay per click, "
@@ -315,6 +315,10 @@ def links(l):
         out["wa"] = f"https://wa.me/{l['wa']}?text=" + urllib.parse.quote(l["msg"].replace("\u00a0", " "))
     if l.get("ig"):
         out["ig"] = f"https://ig.me/m/{l['ig']}"
+    if l.get("email"):
+        body = l["msg"].replace("\u00a0", " ").replace("\nJob Kgope", "\n\nJob Kgope")
+        out["email"] = (f"mailto:{l['email']}?subject=" + urllib.parse.quote(f"Your break-even numbers, {l['name']}")
+                        + "&body=" + urllib.parse.quote(body))
     return out
 
 
@@ -372,13 +376,14 @@ for l in rows:
   <dl>
     <dt>Person</dt><dd>{e(l['person'])}</dd>
     <dt>Website</dt><dd>{site}</dd>
-    <dt>Contact</dt><dd>{e(l['contact'])} <span class="muted">(not verified)</span></dd>
+    <dt>Contact</dt><dd>{e(l['contact'])} <span class="muted">{'(from their own website)' if l.get('email') else '(not verified)'}</span></dd>
     <dt>Scores</dt><dd>Fit {l['fit']} · Signal {l['sig']} · Reach {l['reach']}</dd>
     <dt>Source</dt><dd>{srcs}</dd>
   </dl>
   <div class="acts">
     {f'<a class="send" href="{e(lk["wa"])}" target="_blank" rel="noopener">Send on WhatsApp</a>' if "wa" in lk else ""}
     {f'<a class="send" href="{e(lk["ig"])}" target="_blank" rel="noopener">Open Instagram DM</a>' if "ig" in lk else ""}
+    {f'<a class="send" href="{e(lk["email"])}">Send email</a>' if "email" in lk else ""}
     <a href="{e(lk['adlib'])}" target="_blank" rel="noopener">Check their ads</a>
     <a href="{e(lk['insta'])}" target="_blank" rel="noopener">Find Instagram</a>
   </div>
