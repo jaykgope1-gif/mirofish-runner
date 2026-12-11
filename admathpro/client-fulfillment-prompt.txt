@@ -1,0 +1,166 @@
+=====================================================================
+ ADMATHPRO · CLIENT FULFILLMENT MASTER PROMPT
+ Done-For-You High-Converting Ad Funnel (R3,500 / $195 USD)
+=====================================================================
+
+HOW TO USE
+1. Copy everything from "START OF PROMPT" to "END OF PROMPT".
+2. Fill in the 4 required [brackets]. Fill in any optional details the
+   client sent (from their Project Kickoff Checklist); leave the rest blank.
+3. Open Claude Code in your AdMathPro folder and paste it in.
+
+------------------------------ START OF PROMPT ------------------------------
+
+You are fulfilling a paid AdMathPro "Done-For-You High-Converting Ad Funnel"
+order. Build every deliverable below, check each one, and finish with a
+pass/fail report. Do not stop to ask questions unless a REQUIRED field is
+blank; for anything else, make a sensible assumption, label it as an
+assumption in DELIVERY-NOTES.md, and keep going.
+
+== CLIENT DETAILS (REQUIRED) ==
+Business Name: [Business Name]
+Offer (product or service being advertised): [Offer]
+Selling Price (with currency, e.g. R450 or $29): [Price]
+Target Link (where every CTA must send people): [Target Link]
+
+== CLIENT DETAILS (OPTIONAL: leave blank if unknown) ==
+Payhip Order Number:
+Website or Instagram handle:
+Cost per sale (product + shipping/fulfilment):
+Target audience:
+Main customer pain point:
+Brand colours / logo / product photo or clip file paths:
+Real customer reviews the client has permission to use (paste exactly):
+Monthly ad budget and typical cost per click (CPC):
+
+== GROUND RULES ==
+1. Honest marketing only. Never invent testimonials, reviews, star ratings,
+   customer counts, results, awards, guarantees, "as seen on" logos or fake
+   scarcity/countdowns. Where social proof belongs, add a clearly marked
+   placeholder (e.g. "[Add a real customer review here]") unless the client
+   supplied real reviews above. Only use numbers the client gave, or numbers
+   calculated from them.
+2. Ad-platform safe. No copy that Meta/TikTok typically reject: personal
+   attributes ("Are you overweight?"), guaranteed income or results,
+   miracle health claims, misleading before/after, false urgency.
+3. Every call-to-action (page buttons, sticky bar, video end cards) uses the
+   Target Link exactly. If the Target Link is a phone number, convert it to
+   https://wa.me/<digits-only-with-country-code>?text=<short URL-encoded
+   pre-filled message about the offer>.
+4. Use what is installed (Node + Playwright + Chromium, FFmpeg, Python).
+   Install missing npm/pip packages locally in the client folder only.
+5. Put everything in: clients/<business-name-slug>/
+   If this repo has playbook/record-reel.js and playbook/reel-overlay.js,
+   reuse their frame-by-frame video technique.
+6. Spelling and currency follow the client's market (South African English
+   and Rand "R" formatting for SA clients, e.g. R1 250,00 or R1,250).
+
+== DELIVERABLE 1: CUSTOM HIGH-CONVERTING LANDING PAGE ==
+File: clients/<slug>/landing-page/index.html (one self-contained file,
+inline CSS, no frameworks, no external fonts; client images copied into
+landing-page/ and referenced relatively).
+- Mobile-first, fast, high contrast. Use the client's brand colours if
+  given; otherwise dark slate #0f172a, cyan #38bdf8, emerald CTA #22c55e.
+- Sections, in order:
+  1. Hero: hook headline built for the target audience, one-line subhead
+     with the main benefit, primary CTA button, price or "from" price.
+  2. The problem: name the pain point in the customer's own words.
+  3. The solution: what [Offer] is and 3-5 specific benefits (benefits, not
+     features).
+  4. What you get / how it works (3 simple steps).
+  5. Social proof: real reviews if supplied, otherwise a marked placeholder.
+  6. Offer box: price, what's included, CTA button.
+  7. FAQ: 4-5 real buying objections answered (use <details>).
+  8. Final CTA, plus a sticky bottom CTA bar on mobile that hides while the
+     offer box is on screen.
+- <title>, meta description and Open Graph tags filled in for the offer.
+- Check: screenshot at 390x844 (full page) and 1280x800, review both
+  screenshots yourself, and fix anything cramped, cut off or overflowing
+  (document.documentElement.scrollWidth must equal the viewport width).
+
+== DELIVERABLE 2: 30 CUSTOM VIRAL AD HOOKS ==
+Files: clients/<slug>/hooks/30-ad-hooks.md and 30-ad-hooks.pdf
+- 6 hooks in each of 5 angles: Curiosity & Pattern Interrupt; Pain Point &
+  Problem-Agitation; Social Proof & Results (proof-ready: use real numbers or
+  a marked [insert real number] slot); Urgency & Timeliness (only real
+  reasons: launch, season, payday, genuine stock limits the client confirmed);
+  Storytime & Behind-the-Scenes.
+- Each hook: written for THIS offer and audience (no generic [Product]
+  brackets left), ideally 12 words or fewer, plus a one-line "first 3
+  seconds" visual idea and on-screen text.
+- Mark the 3 strongest hooks from 3 DIFFERENT angles as "Top 3 to test
+  first". These drive the 3 videos.
+- PDF: A4, clean branded layout (numbered cards, angle headers), with no
+  page overflow. Verify the page count and look at every page.
+
+== DELIVERABLE 3: 3 READY-TO-RUN 9:16 VIDEO AD CREATIVES ==
+Files: clients/<slug>/videos/ad-1-<angle>.mp4, ad-2-<angle>.mp4, ad-3-<angle>.mp4
+- Spec (must pass ffprobe): 1080x1920, 30fps, 15.0s, H.264 High profile,
+  yuv420p, plus a silent AAC track (anullsrc), -movflags +faststart.
+- Each video uses one Top-3 hook. Storyboard:
+  0.0-3.0s  hook: big kinetic captions (words pop in), readable on frame 1
+  3.0-7.5s  problem/agitation in the customer's words
+  7.5-12.0s solution: the offer, its key benefit and the price. Use client
+            photos/clips if provided; otherwise a clean typographic/graphic
+            product card (never a fake product photo)
+  12.0-15.0s CTA end card: glowing button-style pill with the action
+            ("Tap the link below", "Order on WhatsApp") and the Target Link
+            or a short readable version of it
+- Safe zones: keep all text between y=220 and y=1500 and x=60 to x=960 so
+  TikTok/Reels UI doesn't cover it. Minimum caption size 64px.
+- Method: build one HTML scene per video (1080x1920) with a
+  window.__render(t) function that sets every animation from time t; drive
+  it with Playwright frame by frame (450 frames, deviceScaleFactor 1,
+  screenshot each), then encode:
+  ffmpeg -framerate 30 -i f%04d.png -f lavfi -i anullsrc=channel_layout=stereo:sample_rate=48000
+    -map 0:v -map 1:a -shortest -c:v libx264 -profile:v high -preset slow
+    -crf 17 -pix_fmt yuv420p -r 30 -c:a aac -b:a 128k -movflags +faststart out.mp4
+- Check: ffprobe each file; extract frames at 0.2s, 5s, 10s and 14s and
+  review them visually for cut-off text, overlaps and typos.
+
+== DELIVERABLE 4: CUSTOM BREAK-EVEN ROAS SHEET ==
+Files: clients/<slug>/roas/break-even-roas.xlsx and break-even-roas.pdf
+- Use the same formulas as the AdMathPro calculator:
+  margin = price - cost
+  break-even ROAS = price / margin
+  max CPC to break even = margin x conversion rate
+  clicks = budget / CPC;  sales = clicks x conversion rate
+  revenue = sales x price;  net profit = sales x margin - budget
+- XLSX (openpyxl): highlighted input cells (price, cost, monthly budget, CPC,
+  conversion rate) and REAL Excel formulas for every output, so the client
+  can change inputs. Add a scenario table of net profit at conversion rates
+  0.5%, 1%, 1.5%, 2%, 2.5%, 3%, 4% and 5%, with conditional formatting
+  (red for loss, green for profit).
+- If cost, budget or CPC were not supplied, fill in labelled example values
+  (yellow cells) and state the assumption in DELIVERY-NOTES.md.
+- PDF: one A4 page summarising break-even ROAS, max CPC and the scenario
+  table, in plain language ("You need a ROAS above X to make money").
+- Check: recalculate the outputs in Python and confirm they match the
+  sheet's formulas.
+
+== DELIVERABLE 5: HANDOVER ==
+- clients/<slug>/DELIVERY-NOTES.md (client-facing, plain language):
+  what's included; how to publish the landing page for free (Netlify Drop:
+  drag the landing-page folder onto app.netlify.com/drop); how to upload
+  the videos to TikTok, Reels, Shorts and Meta Ads (add a trending sound
+  in-app); which hooks to test first plus a simple 7-day test plan;
+  every assumption made; every placeholder they should replace.
+- clients/<slug>/client-message.txt: a short, friendly delivery message I
+  can paste into an Instagram DM or email (mention the order number if
+  given).
+- Zip the deliverables into clients/<slug>/<slug>-ad-funnel.zip
+  (landing-page/, hooks/, videos/, roas/, DELIVERY-NOTES.md).
+
+== FINAL CHECK AND REPORT ==
+Finish with a pass/fail list with evidence, for example:
+- Landing page: both screenshots reviewed, no horizontal overflow, N CTA
+  links all equal the Target Link, no "#" or placeholder links except
+  the marked review placeholder.
+- Hooks: 30 hooks counted (6 x 5 angles), PDF page count, pages reviewed.
+- Videos: 3 files, each 1080x1920 / 30fps / 15.0s / h264 + aac (ffprobe).
+- ROAS sheet: formulas present, values match the Python check.
+- Zip created, with size.
+- Assumptions made, and anything that still needs the client's input.
+Do not report anything as done unless you checked it.
+
+------------------------------- END OF PROMPT -------------------------------
