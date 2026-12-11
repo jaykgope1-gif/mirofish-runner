@@ -7,6 +7,16 @@
   <meta name="description" content="A landing page, 30 ad hooks, 3 vertical video ads and a break-even ROAS sheet for your offer, delivered in 48 hours. Once-off R3,500 ($195 USD).">
   <meta property="og:title" content="Done-For-You High-Converting Ad Funnel">
   <meta property="og:description" content="Landing page, 30 hooks, 3 video ads and your break-even numbers in 48 hours. Once-off R3,500.">
+  <link rel="canonical" href="https://admathpro.netlify.app/service">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://admathpro.netlify.app/service">
+  <meta property="og:image" content="https://admathpro.netlify.app/og-service.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0f172a">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     @font-face {
@@ -100,6 +110,10 @@
     .order:hover { background: #16a34a; color: #fff; }
     .order:focus-visible { outline: 3px solid var(--slate); outline-offset: 3px; }
     .fine { font-size: 0.86rem; color: #475569; margin: 12px 0 0; line-height: 1.45; }
+    .ask { display: block; text-align: center; margin-top: 10px; padding: 12px 14px; border-radius: 6px; border: 2px solid var(--slate);
+      color: var(--slate); font-weight: 700; text-decoration: none; }
+    .ask:hover { background: var(--slate); color: #fff; }
+    .ask:focus-visible { outline: 3px solid var(--slate); outline-offset: 3px; }
 
     /* ---------- timeline ---------- */
     .steps { list-style: none; margin: 18px 0 0; padding: 0; }
@@ -193,7 +207,8 @@
         <div class="total">
           <p>Once-Off Complete Build:</p>
           <div class="price"><strong>R3,500</strong><span>($195 USD)</span></div>
-          <a class="order" href="https://payhip.com/b/pv41y">Order My Done-For-You Funnel →</a>
+          <a class="order" href="https://payhip.com/b/pv41y" data-track="click_order">Order My Done-For-You Funnel →</a>
+          <a class="ask" href="https://wa.me/27815209868?text=Hi%20AdMathPro%2C%20I%20have%20a%20question%20about%20the%20Done-For-You%20Ad%20Funnel." target="_blank" rel="noopener" data-track="click_whatsapp">Questions first? WhatsApp 081 520 9868</a>
           <p class="fine">You pay once. There’s no retainer. Ad spend goes straight to Meta or TikTok and isn’t included.</p>
         </div>
       </section>
@@ -218,14 +233,32 @@
           <p>No. You run the ads from your own Meta or TikTok account and pay the platform directly.</p></details>
         <details><summary>Do I have to keep paying?</summary>
           <p>No. It’s a once-off build and the files are yours.</p></details>
+        <details><summary>Can I ask something before I pay?</summary>
+          <p>Yes. <a href="https://wa.me/27815209868?text=Hi%20AdMathPro%2C%20I%20have%20a%20question%20about%20the%20Done-For-You%20Ad%20Funnel." target="_blank" rel="noopener" data-track="click_whatsapp">WhatsApp us on 081 520 9868</a> with your product and we’ll tell you honestly whether this is a fit.</p></details>
       </section>
     </div>
 
-    <footer>AdMathPro. Do the maths before you spend. <a href="index.html">Free ROAS calculator</a></footer>
+    <footer>AdMathPro. Do the maths before you spend. <a href="index.html">Free ROAS calculator</a> · <a href="https://wa.me/27815209868?text=Hi%20AdMathPro%2C%20I%20have%20a%20question%20about%20the%20Done-For-You%20Ad%20Funnel." target="_blank" rel="noopener" data-track="click_whatsapp">WhatsApp 081 520 9868</a></footer>
   </div>
 
-  <div class="bar"><a class="order" href="https://payhip.com/b/pv41y">Order My Done-For-You Funnel →</a></div>
+  <div class="bar"><a class="order" href="https://payhip.com/b/pv41y" data-track="click_order">Order My Done-For-You Funnel →</a></div>
 
+  <script>
+    // Visitor counting: no cookies, no IP stored. Sends the event, page and where the visit came from.
+    function track(e, extra) {
+      try {
+        var q = new URLSearchParams(location.search), r = document.referrer;
+        var src = q.get('utm_source') || (r && new URL(r).hostname !== location.hostname ? new URL(r).hostname : '') || 'direct';
+        var body = JSON.stringify(Object.assign({ e: e, p: location.pathname, s: src }, extra || {}));
+        if (navigator.sendBeacon) navigator.sendBeacon('/.netlify/functions/t', new Blob([body], { type: 'text/plain' }));
+        else fetch('/.netlify/functions/t', { method: 'POST', body: body, keepalive: true });
+      } catch (err) {}
+    }
+    track('view');
+    document.addEventListener('click', function (ev) {
+      var a = ev.target.closest('[data-track]'); if (a) track(a.dataset.track);
+    });
+  </script>
   <script>
     // Hide the bottom order bar while the price is on screen.
     const bar = document.querySelector('.bar');

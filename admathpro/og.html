@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: "Archivo AMP"; src: url("fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; background: #0f172a; color: #e2e8f0;
+    font-family: "Archivo AMP", sans-serif; font-variant-numeric: tabular-nums; }
+  .card { width: 1200px; height: 630px; padding: 56px 64px; position: relative; display: none; }
+  body.calc #calc, body.service #service { display: block; }
+  .mark { font-stretch: 112%; font-weight: 850; font-size: 34px; color: #fff; letter-spacing: -0.01em; }
+  .mark span { color: #38bdf8; }
+  h1 { font-stretch: 118%; font-weight: 850; color: #fff; letter-spacing: -0.025em; line-height: 0.94; }
+  .url { position: absolute; left: 64px; bottom: 52px; font-size: 26px; color: #94a3b8; font-weight: 600; }
+  .url b { color: #fff; }
+  .paper { position: absolute; right: 64px; top: 50%; transform: translateY(-50%); width: 440px; background: #e9eef4; color: #0f172a;
+    border-radius: 4px; padding: 30px 30px 26px; }
+  .paper h2 { font-stretch: 110%; font-weight: 800; font-size: 26px; border-bottom: 3px solid #0f172a; padding-bottom: 12px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0; border-bottom: 1px solid #c5ced9; font-size: 23px; }
+  .row span { color: #475569; }
+  .row b { font-weight: 700; }
+  /* calculator card */
+  #calc h1 { font-size: 104px; margin-top: 56px; width: 600px; }
+  .res { display: flex; justify-content: space-between; align-items: flex-end; padding: 16px 0 6px; }
+  .res span { font-size: 23px; font-weight: 600; }
+  .res strong { font-stretch: 68%; font-weight: 900; font-size: 84px; line-height: 0.9; }
+  .loss { color: #dc2626; } .gain { color: #15803d; }
+  .res + .res { border-top: 2px dashed #94a3b8; }
+  /* service card */
+  .launch { display: inline-block; margin-top: 44px; background: #e9b949; color: #2a1d00; font-weight: 800; font-size: 21px;
+    letter-spacing: 0.04em; padding: 8px 14px; border-radius: 3px; }
+  #service h1 { font-size: 74px; margin-top: 22px; width: 620px; }
+  .sub { margin-top: 22px; font-size: 27px; color: #cbd5e1; width: 600px; line-height: 1.35; }
+  .item { display: grid; grid-template-columns: 58px 1fr; padding: 11px 0; border-bottom: 1px solid #c5ced9; font-size: 23px; font-weight: 700; align-items: baseline; }
+  .item i { font-style: normal; font-stretch: 75%; font-weight: 850; font-size: 34px; line-height: 1; }
+  .total { margin-top: 18px; border-top: 3px dashed #94a3b8; padding-top: 14px; }
+  .total span { display: block; font-size: 21px; font-weight: 600; color: #475569; }
+  .total strong { font-stretch: 72%; font-weight: 900; font-size: 76px; line-height: 1; }
+  .total em { font-style: normal; font-size: 22px; color: #475569; font-weight: 600; margin-left: 8px; }
+</style>
+</head>
+<body>
+  <section class="card" id="calc">
+    <div class="mark">AdMath<span>Pro</span></div>
+    <h1>Will your ad make money?</h1>
+    <div class="url">Free calculator · <b>admathpro.netlify.app</b></div>
+    <div class="paper">
+      <h2>Same R1,000 budget</h2>
+      <div class="row"><span>Clicks at R1.00</span><b>1,000</b></div>
+      <div class="row"><span>R50 product, R20 cost</span><b>R30 margin</b></div>
+      <div class="res"><span>1.5% buy</span><strong class="loss">−R550</strong></div>
+      <div class="res"><span>4.0% buy</span><strong class="gain">+R200</strong></div>
+    </div>
+  </section>
+  <section class="card" id="service">
+    <div class="mark">AdMath<span>Pro</span></div>
+    <div class="launch">FIRST 3 CLIENTS · 48-HOUR DELIVERY</div>
+    <h1>Done‑For‑You Ad Funnel</h1>
+    <p class="sub">Your landing page, hooks and video ads, built around the numbers your ads have to hit.</p>
+    <div class="url">Ready in 48 hours · <b>admathpro.netlify.app</b></div>
+    <div class="paper">
+      <h2>What you get</h2>
+      <div class="item"><i>1</i>Landing page</div>
+      <div class="item"><i>30</i>Ad hooks for your product</div>
+      <div class="item"><i>3</i>9:16 video ads</div>
+      <div class="item"><i>1</i>Break-even ROAS sheet</div>
+      <div class="total"><span>Once-off, no retainer</span><strong>R3,500</strong><em>($195)</em></div>
+    </div>
+  </section>
+  <script>document.body.className = new URLSearchParams(location.search).get('v') || 'calc';</script>
+</body>
+</html>

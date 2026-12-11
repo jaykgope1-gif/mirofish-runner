@@ -3,100 +3,332 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ad Profit & Break-Even ROAS Calculator</title>
+  <title>Ad Profit & Break-Even ROAS Calculator | AdMathPro</title>
+  <meta name="description" content="Free ad profit calculator in rand or dollars. Put in your price, cost, budget, conversion rate and cost per click, and see your profit, break-even ROAS and the conversion rate you need before you spend.">
+  <link rel="canonical" href="https://admathpro.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://admathpro.netlify.app/">
+  <meta property="og:title" content="Will your ad make money? Free ROAS calculator">
+  <meta property="og:description" content="Five numbers in, your profit out. Break-even ROAS, max cost per click and the conversion rate you need. Rand or dollars.">
+  <meta property="og:image" content="https://admathpro.netlify.app/og-calculator.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: #0f172a; color: #f8fafc; margin: 0; padding: 20px; display: flex; justify-content: center; }
-    .container { width: 100%; max-width: 440px; background: #1e293b; padding: 24px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }
-    h1 { font-size: 1.4rem; margin: 0 0 6px; text-align: center; color: #38bdf8; }
-    p.sub { font-size: 0.85rem; color: #94a3b8; text-align: center; margin: 0 0 20px; }
-    label { display: block; font-size: 0.85rem; color: #cbd5e1; margin-bottom: 12px; font-weight: 500; }
-    input { width: 100%; padding: 12px; margin-top: 5px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #fff; font-size: 1rem; }
-    input:focus { outline: none; border-color: #38bdf8; }
-    button.calc-btn { width: 100%; padding: 14px; background: #38bdf8; color: #0f172a; font-weight: 700; font-size: 1rem; border: none; border-radius: 8px; cursor: pointer; margin-top: 8px; }
-    button.calc-btn:hover { background: #7dd3fc; }
-    .results { display: none; margin-top: 22px; background: #0f172a; padding: 16px; border-radius: 12px; border: 1px solid #334155; }
-    .res-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #1e293b; font-size: 0.95rem; }
-    .res-row:last-child { border-bottom: none; }
-    .res-val { font-weight: 700; color: #4ade80; }
-    .loss { color: #f87171; }
-    .callout { margin-top: 20px; background: linear-gradient(135deg, #1d4ed8, #0f172a); padding: 18px; border-radius: 12px; border: 1px solid #3b82f6; text-align: center; }
-    .callout h3 { margin: 0 0 6px; font-size: 1.05rem; color: #fff; }
-    .callout p { margin: 0 0 14px; font-size: 0.85rem; color: #cbd5e1; }
-    .cta-btn { display: block; width: 100%; padding: 13px; margin-bottom: 10px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.92rem; }
-    .cta-primary { background: #22c55e; color: #052e16; }
-    .cta-primary:hover { background: #4ade80; }
-    .cta-agency { background: #f59e0b; color: #0f172a; margin-bottom: 0; }
-    .cta-agency:hover { background: #fbbf24; }
+    @font-face {
+      font-family: "Archivo AMP";
+      src: url("fonts/archivo.woff2") format("woff2");
+      font-weight: 100 900;
+      font-stretch: 62% 125%;
+      font-display: swap;
+    }
+    :root {
+      --slate: #0f172a; --slate-2: #1e293b; --rule: #334155; --text: #e2e8f0; --muted: #94a3b8;
+      --cyan: #38bdf8; --green: #22c55e; --red: #f87171; --paper: #e9eef4; --ink-2: #475569;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--slate); color: var(--text);
+      font-family: "Archivo AMP", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.0625rem; line-height: 1.55; font-variant-numeric: tabular-nums;
+    }
+    a { color: var(--cyan); text-underline-offset: 0.18em; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 20px 20px 64px; }
+
+    /* ---------- top line ---------- */
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .mark { font-stretch: 112%; font-weight: 850; font-size: 1.15rem; color: #fff; text-decoration: none; letter-spacing: -0.01em; }
+    .mark span { color: var(--cyan); }
+    .cur { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+    .cur button {
+      font: inherit; font-weight: 700; font-size: 0.92rem; background: transparent; color: var(--muted);
+      border: 0; padding: 7px 14px; cursor: pointer; min-width: 48px;
+    }
+    .cur button[aria-pressed="true"] { background: var(--text); color: var(--slate); }
+
+    /* ---------- hero ---------- */
+    h1 {
+      font-stretch: 118%; font-weight: 850; font-size: clamp(2.4rem, 9vw, 4.6rem);
+      line-height: 0.95; letter-spacing: -0.025em; color: #fff; margin: 40px 0 16px; max-width: 12em;
+    }
+    .lead { font-size: 1.15rem; color: #cbd5e1; max-width: 32em; margin: 0; }
+
+    .grid { display: grid; gap: 40px; margin-top: 40px; }
+    @media (min-width: 920px) {
+      .grid { grid-template-columns: minmax(0, 1fr) 470px; gap: 64px; align-items: start; }
+      .sheet { position: sticky; top: 24px; }
+    }
+
+    /* ---------- form ---------- */
+    form { display: grid; gap: 18px; }
+    @media (min-width: 560px) { form { grid-template-columns: 1fr 1fr; } .full { grid-column: 1 / -1; } }
+    label { display: block; font-weight: 600; color: #fff; font-size: 0.98rem; }
+    label small { display: block; font-weight: 400; color: var(--muted); font-size: 0.86rem; }
+    .field { position: relative; margin-top: 6px; }
+    .field i {
+      position: absolute; top: 50%; transform: translateY(-50%); font-style: normal; color: var(--muted);
+      font-weight: 600; pointer-events: none;
+    }
+    .field i.pre { left: 14px; }
+    .field i.post { right: 14px; }
+    input {
+      width: 100%; font: inherit; font-size: 1.15rem; font-weight: 600; color: #fff; background: var(--slate-2);
+      border: 1px solid var(--rule); border-radius: 6px; padding: 12px 14px; -moz-appearance: textfield;
+    }
+    input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+    .field.has-pre input { padding-left: 34px; }
+    .field.has-post input { padding-right: 34px; }
+    input:focus { border-color: var(--cyan); outline: none; }
+    .calc-btn {
+      font: inherit; font-weight: 800; font-size: 1.08rem; width: 100%; padding: 15px; border: 0; border-radius: 6px;
+      background: var(--cyan); color: var(--slate); cursor: pointer;
+    }
+    .calc-btn:hover { background: #7dd3fc; }
+
+    /* ---------- the worked sum ---------- */
+    .sheet { background: var(--paper); color: var(--slate); border-radius: 4px; padding: 24px 22px 22px; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 2px solid var(--slate); padding-bottom: 10px; }
+    .sheet-head h2 { margin: 0; font-stretch: 110%; font-weight: 800; font-size: 1.3rem; }
+    .sheet-head span { color: var(--ink-2); font-size: 0.9rem; }
+    .empty { color: var(--ink-2); margin: 16px 0 0; }
+    .rows { width: 100%; border-collapse: collapse; margin-top: 6px; }
+    .rows td { padding: 9px 0; border-bottom: 1px solid #c5ced9; vertical-align: baseline; }
+    .rows td:first-child { color: var(--ink-2); padding-right: 10px; }
+    .rows td:first-child b { color: var(--slate); font-weight: 600; }
+    .rows td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+    .rows .minus td:last-child { color: #b91c1c; }
+    .net { border-top: 2px dashed #94a3b8; margin-top: 12px; padding-top: 12px; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+    .net span { font-weight: 700; }
+    #profit { font-stretch: 68%; font-weight: 900; font-size: clamp(2.8rem, 13vw, 4rem); line-height: 0.9; letter-spacing: -0.01em; }
+    #profit.loss { color: #dc2626; }
+    #profit.gain { color: #15803d; }
+    .keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+    .keys div { border-top: 2px solid var(--slate); padding-top: 6px; }
+    .keys small { display: block; color: var(--ink-2); font-size: 0.8rem; line-height: 1.3; min-height: 2.6em; }
+    .keys b { font-stretch: 75%; font-weight: 850; font-size: 1.6rem; line-height: 1.1; }
+    .verdict { margin: 18px 0 0; font-size: 1rem; line-height: 1.5; }
+    .verdict a { color: #0369a1; font-weight: 700; }
+
+    /* ---------- what next ---------- */
+    .next { margin-top: 72px; border-top: 1px solid var(--rule); padding-top: 32px; }
+    .next h2 { font-stretch: 110%; font-weight: 800; font-size: 1.7rem; line-height: 1.15; color: #fff; margin: 0 0 6px; }
+    .next > p { margin: 0 0 8px; color: #cbd5e1; max-width: 36em; }
+    .offer { display: grid; gap: 14px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+    @media (min-width: 760px) { .offer { grid-template-columns: 1fr 300px; align-items: center; gap: 32px; } }
+    .offer h3 { margin: 0; font-stretch: 105%; font-weight: 800; font-size: 1.25rem; color: #fff; }
+    .offer h3 em { font-style: normal; font-stretch: 75%; font-weight: 850; color: var(--muted); margin-left: 6px; }
+    .offer p { margin: 4px 0 0; color: #cbd5e1; }
+    .btn { display: block; text-align: center; padding: 14px; border-radius: 6px; font-weight: 800; text-decoration: none; }
+    .btn.buy { background: var(--green); color: #052e16; }
+    .btn.buy:hover { background: #16a34a; color: #fff; }
+    .btn.line { border: 2px solid var(--text); color: #fff; }
+    .btn.line:hover { background: var(--text); color: var(--slate); }
+
+    footer { margin-top: 48px; font-size: 0.92rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Ad Profit & ROAS Calculator</h1>
-    <p class="sub">Check if your ad campaign will actually make money before you spend.</p>
-
-    <form id="calcForm">
-      <label>Product Selling Price ($)
-        <input type="number" id="price" step="0.01" placeholder="e.g. 50" required>
-      </label>
-      <label>Product Cost + Shipping ($)
-        <input type="number" id="cost" step="0.01" placeholder="e.g. 15" required>
-      </label>
-      <label>Monthly Ad Budget ($)
-        <input type="number" id="budget" step="0.01" placeholder="e.g. 500" required>
-      </label>
-      <label>Expected Conversion Rate (%)
-        <input type="number" id="rate" step="0.01" value="2.0" required>
-      </label>
-      <label>Estimated Cost Per Click - CPC ($)
-        <input type="number" id="cpc" step="0.01" value="1.00" required>
-      </label>
-      <button type="submit" class="calc-btn">Calculate My Ad Profit</button>
-    </form>
-
-    <div class="results" id="results">
-      <div class="res-row"><span>Break-Even ROAS:</span><span class="res-val" id="roas">-</span></div>
-      <div class="res-row"><span>Max CPC to Break Even:</span><span class="res-val" id="maxCPC">-</span></div>
-      <div class="res-row"><span>Estimated Revenue:</span><span class="res-val" id="revenue">-</span></div>
-      <div class="res-row"><span>Estimated Net Profit:</span><span class="res-val" id="profit">-</span></div>
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="/">AdMath<span>Pro</span></a>
+      <div class="cur" role="group" aria-label="Currency">
+        <button type="button" data-cur="ZAR" aria-pressed="true">R</button>
+        <button type="button" data-cur="USD" aria-pressed="false">$</button>
+      </div>
     </div>
 
-    <div class="callout">
-      <h3>Want Profitable Ads Fast?</h3>
-      <p>Grab our DIY hook playbook or let us build your entire ad funnel for you.</p>
-      <a href="https://payhip.com/b/OL2BK" class="cta-btn cta-primary" target="_blank" rel="noopener">Get 50 Viral Ad Hooks ($9)</a>
-      <a href="service.html" class="cta-btn cta-agency">Done-For-You Ad Funnel — R3,500 →</a>
+    <h1>Will your ad make money?</h1>
+    <p class="lead">Put in five numbers before you spend. You’ll see your profit, your break-even ROAS and how many people need to buy for the ad to pay for itself.</p>
+
+    <div class="grid">
+      <form id="calcForm">
+        <label>Selling price<small>What one customer pays</small>
+          <span class="field has-pre"><i class="pre sym">R</i><input type="number" id="price" step="0.01" min="0" inputmode="decimal" placeholder="450" required></span>
+        </label>
+        <label>Product cost + shipping<small>What each sale costs you</small>
+          <span class="field has-pre"><i class="pre sym">R</i><input type="number" id="cost" step="0.01" min="0" inputmode="decimal" placeholder="180" required></span>
+        </label>
+        <label>Ad budget<small>Total you’ll spend on ads</small>
+          <span class="field has-pre"><i class="pre sym">R</i><input type="number" id="budget" step="0.01" min="0" inputmode="decimal" placeholder="3000" required></span>
+        </label>
+        <label>Cost per click<small>From your ads manager, or a guess</small>
+          <span class="field has-pre"><i class="pre sym">R</i><input type="number" id="cpc" step="0.01" min="0.01" inputmode="decimal" value="3.00" required></span>
+        </label>
+        <label class="full">Conversion rate<small>Out of 100 people who click, how many buy</small>
+          <span class="field has-post"><input type="number" id="rate" step="0.1" min="0" inputmode="decimal" value="2.0" required><i class="post">%</i></span>
+        </label>
+        <button type="submit" class="calc-btn full">Calculate my ad profit</button>
+      </form>
+
+      <section class="sheet" id="results" aria-labelledby="sheet-title" aria-live="polite">
+        <div class="sheet-head"><h2 id="sheet-title">Your ad maths</h2><span id="sheet-cur">in rand</span></div>
+        <p class="empty" id="empty">Fill in your numbers and press calculate. The working shows up here.</p>
+        <div id="working" hidden>
+          <table class="rows">
+            <tbody>
+              <tr><td><b>Ad budget</b></td><td id="r-budget"></td></tr>
+              <tr><td>÷ <span id="r-cpc"></span> a click</td><td id="r-clicks"></td></tr>
+              <tr><td>× <span id="r-rate"></span> who buy</td><td id="r-sales"></td></tr>
+              <tr><td>× <span id="r-price"></span> each = <b>revenue</b></td><td id="revenue"></td></tr>
+              <tr class="minus"><td>− product cost (<span id="r-costline"></span>)</td><td id="r-cost"></td></tr>
+              <tr class="minus"><td>− ad budget</td><td id="r-spend"></td></tr>
+            </tbody>
+          </table>
+          <div class="net"><span>Net profit</span><strong id="profit"></strong></div>
+          <div class="keys">
+            <div><small>Break-even ROAS</small><b id="roas"></b></div>
+            <div><small>Max cost per click</small><b id="maxCPC"></b></div>
+            <div><small>Conversion you need</small><b id="needRate"></b></div>
+          </div>
+          <p class="verdict" id="verdict"></p>
+        </div>
+      </section>
     </div>
+
+    <section class="next" aria-labelledby="next-title">
+      <h2 id="next-title">Fix the hook, not the budget</h2>
+      <p>Most losing ads lose in the first three seconds. More people stop, more click, more buy, and the same budget makes money.</p>
+      <div class="offer">
+        <div><h3>50 Viral Ad Hooks Playbook <em>$9</em></h3>
+          <p>Copy-and-paste opening lines in five angles, with filming tips and a 7-day testing checklist. Instant PDF.</p></div>
+        <a class="btn buy" href="https://payhip.com/b/OL2BK" target="_blank" rel="noopener" data-track="click_playbook">Get the playbook →</a>
+      </div>
+      <div class="offer">
+        <div><h3>Done-For-You Ad Funnel <em>R3,500</em></h3>
+          <p>We build it for you: a landing page, 30 hooks and 3 vertical video ads, in 48 hours. Once-off.</p></div>
+        <a class="btn line" href="service.html" data-track="click_service">See what’s included →</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>AdMathPro. Do the maths before you spend.</span>
+      <a href="https://wa.me/27815209868?text=Hi%20AdMathPro%2C%20I%20have%20a%20question%20about%20my%20ad%20numbers." target="_blank" rel="noopener" data-track="click_whatsapp">WhatsApp 081 520 9868</a>
+    </footer>
   </div>
 
   <script>
-    document.getElementById('calcForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      const price = parseFloat(document.getElementById('price').value);
-      const cost = parseFloat(document.getElementById('cost').value);
-      const budget = parseFloat(document.getElementById('budget').value);
-      const rate = parseFloat(document.getElementById('rate').value) / 100;
-      const cpc = parseFloat(document.getElementById('cpc').value);
-
-      const margin = price - cost;
-      const breakEvenRoas = margin > 0 ? (price / margin).toFixed(2) + 'x' : 'Impossible';
-      const maxCpc = margin > 0 ? '$' + (margin * rate).toFixed(2) : '$0.00';
-
-      const clicks = budget / cpc;
-      const sales = clicks * rate;
-      const revenue = sales * price;
-      const netProfit = revenue - (sales * cost) - budget;
-
-      document.getElementById('roas').textContent = breakEvenRoas;
-      document.getElementById('maxCPC').textContent = maxCpc;
-      document.getElementById('revenue').textContent = '$' + revenue.toFixed(2);
-
-      const profitEl = document.getElementById('profit');
-      profitEl.textContent = (netProfit < 0 ? '-$' : '$') + Math.abs(netProfit).toFixed(2);
-      profitEl.className = netProfit < 0 ? 'res-val loss' : 'res-val';
-
-      document.getElementById('results').style.display = 'block';
+    // Visitor counting: no cookies, no IP stored. Sends the event, page and where the visit came from.
+    function track(e, extra) {
+      try {
+        var q = new URLSearchParams(location.search), r = document.referrer;
+        var src = q.get('utm_source') || (r && new URL(r).hostname !== location.hostname ? new URL(r).hostname : '') || 'direct';
+        var body = JSON.stringify(Object.assign({ e: e, p: location.pathname, s: src }, extra || {}));
+        if (navigator.sendBeacon) navigator.sendBeacon('/.netlify/functions/t', new Blob([body], { type: 'text/plain' }));
+        else fetch('/.netlify/functions/t', { method: 'POST', body: body, keepalive: true });
+      } catch (err) {}
+    }
+    track('view');
+    document.addEventListener('click', function (ev) {
+      var a = ev.target.closest('[data-track]'); if (a) track(a.dataset.track);
     });
+  </script>
+  <script>
+    (function () {
+      var CUR = {
+        ZAR: { sym: 'R', name: 'in rand', cpc: '3.00', ph: { price: '450', cost: '180', budget: '3000' } },
+        USD: { sym: '$', name: 'in US dollars', cpc: '1.00', ph: { price: '50', cost: '20', budget: '1000' } }
+      };
+      var q = new URLSearchParams(location.search);
+      var cur = (q.get('cur') || '').toUpperCase();
+      if (!CUR[cur]) { try { cur = localStorage.getItem('amp-cur'); } catch (e) {} }
+      if (!CUR[cur]) cur = 'ZAR';
+      var $ = function (id) { return document.getElementById(id); };
+      var lastResult = null;
+
+      function money(v, sign) {
+        var s = CUR[cur].sym + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        if (v < 0) return '−' + s;
+        return sign && v > 0 ? '+' + s : s;
+      }
+      function bigMoney(v) {
+        var whole = Math.abs(v - Math.round(v)) < 0.005;
+        var s = CUR[cur].sym + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: whole ? 0 : 2, maximumFractionDigits: whole ? 0 : 2 });
+        return v < 0 ? '−' + s : (v > 0 ? '+' + s : s);
+      }
+      function num(v, d) { return v.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: d }); }
+      function pct(v) { return num(v * 100, 1) + '%'; }
+
+      function setCur(c) {
+        var prev = cur; cur = c;
+        try { localStorage.setItem('amp-cur', c); } catch (e) {}
+        document.querySelectorAll('.cur button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.cur === c ? 'true' : 'false'); });
+        document.querySelectorAll('.sym').forEach(function (s) { s.textContent = CUR[c].sym; });
+        ['price', 'cost', 'budget'].forEach(function (id) { $(id).placeholder = CUR[c].ph[id]; });
+        if ($('cpc').value === CUR[prev].cpc) $('cpc').value = CUR[c].cpc;
+        $('sheet-cur').textContent = CUR[c].name;
+        if (lastResult) render();
+      }
+      document.querySelectorAll('.cur button').forEach(function (b) {
+        b.addEventListener('click', function () { setCur(b.dataset.cur); });
+      });
+
+      function render() {
+        var price = parseFloat($('price').value), cost = parseFloat($('cost').value),
+            budget = parseFloat($('budget').value), cpc = parseFloat($('cpc').value),
+            rate = parseFloat($('rate').value) / 100;
+        var bad = [['price', price], ['cost', cost], ['budget', budget], ['cpc', cpc], ['rate', rate]]
+          .filter(function (f) { return !(f[1] >= 0) || (f[0] === 'cpc' && !(f[1] > 0)); });
+        if (bad.length) { $(bad[0][0]).focus(); return false; }
+
+        var margin = price - cost;
+        var clicks = budget / cpc, sales = clicks * rate, revenue = sales * price;
+        var productCost = sales * cost, netProfit = revenue - productCost - budget;
+        var needRate = margin > 0 ? cpc / margin : Infinity;
+
+        $('r-budget').textContent = money(budget);
+        $('r-cpc').textContent = money(cpc);
+        $('r-clicks').textContent = num(clicks, 0) + ' clicks';
+        $('r-rate').textContent = pct(rate);
+        $('r-sales').textContent = num(sales, 1) + ' sales';
+        $('r-price').textContent = money(price);
+        $('revenue').textContent = money(revenue);
+        $('r-costline').textContent = num(sales, 1) + ' × ' + money(cost);
+        $('r-cost').textContent = money(-productCost);
+        $('r-spend').textContent = money(-budget);
+
+        var p = $('profit');
+        p.textContent = bigMoney(netProfit);
+        p.className = netProfit < 0 ? 'loss' : 'gain';
+        $('roas').textContent = margin > 0 ? (price / margin).toFixed(2) + 'x' : '—';
+        $('maxCPC').textContent = margin > 0 ? money(margin * rate) : '—';
+        $('needRate').textContent = margin > 0 && needRate <= 1 ? pct(needRate) : '—';
+
+        var v;
+        if (margin <= 0) {
+          v = 'You lose money on every sale before you pay for a single ad. Raise the price or cut the cost first.';
+        } else if (needRate > 1) {
+          v = 'At ' + money(cpc) + ' a click you can’t break even, even if everyone buys. You need cheaper clicks or a bigger margin.';
+        } else if (netProfit < 0) {
+          v = 'You lose ' + money(-netProfit) + '. At ' + money(cpc) + ' a click you need ' + pct(needRate) +
+              ' of people to buy just to break even, and you’re at ' + pct(rate) +
+              '. A stronger hook is the cheapest way to close that gap. <a href="https://payhip.com/b/OL2BK" target="_blank" rel="noopener" data-track="click_playbook">See 50 hooks that do it →</a>';
+        } else if (netProfit === 0) {
+          v = 'You break even exactly. Any lift in conversion from here is profit.';
+        } else {
+          v = 'You make ' + money(netProfit) + '. You stay profitable down to ' + pct(needRate) +
+              ' conversion, or up to ' + money(margin * rate) + ' a click.';
+        }
+        $('verdict').innerHTML = v;
+        $('empty').hidden = true; $('working').hidden = false;
+        lastResult = netProfit;
+        return true;
+      }
+
+      $('calcForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (render()) {
+          track('calc', { r: lastResult < 0 ? 'loss' : 'profit' });
+          if (window.innerWidth < 920) $('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+      setCur(cur);
+    })();
   </script>
 </body>
 </html>
