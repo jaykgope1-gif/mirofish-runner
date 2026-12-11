@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AdMathPro · profile logo</title>
+<style>
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ width:500px; height:500px; overflow:hidden; }
+  body{
+    background:radial-gradient(circle at 50% 50%, #1e293b 0%, #162236 34%, #0f172a 68%);
+    font-family:"Inter Display","Inter","Segoe UI",system-ui,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; position:relative;
+  }
+  /* thin cyan inner ring, inside the circle crop (crop radius = 250px) */
+  .ring{ position:absolute; left:50%; top:50%; width:446px; height:446px; transform:translate(-50%,-50%);
+    border-radius:50%; border:2px solid #38bdf8;
+    box-shadow:0 0 14px rgba(56,189,248,.35), inset 0 0 14px rgba(56,189,248,.15); }
+  /* everything below stays inside a ~170px-radius safe zone */
+  .mark{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:300px;
+    display:flex; flex-direction:column; align-items:center; }
+  .amp{ font-weight:900; font-size:112px; line-height:.9; letter-spacing:-.035em; color:#fff;
+    display:flex; }
+  .amp .c{ color:#38bdf8; }
+  .trend{ display:block; width:232px; height:64px; margin-top:14px; overflow:visible; }
+  .label{ margin-top:20px; margin-right:-.42em; /* offset trailing tracking so text centres */
+    font-family:"Inter","Segoe UI",system-ui,Arial,sans-serif; font-weight:700; font-size:16px;
+    letter-spacing:.42em; color:#cbd5e1; }
+</style>
+</head>
+<body>
+  <div class="ring"></div>
+  <div class="mark">
+    <div class="amp"><span>A</span><span class="c">M</span><span>P</span></div>
+    <svg class="trend" viewBox="0 0 232 64" aria-hidden="true">
+      <defs>
+        <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+          <feGaussianBlur stdDeviation="3.2" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <g filter="url(#glow)" fill="none" stroke="#22c55e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6,56 64,34 104,46 196,10"/>
+        <polyline points="170,6 200,9 195,38"/>
+      </g>
+    </svg>
+    <div class="label">ADMATHPRO</div>
+  </div>
+</body>
+</html>
