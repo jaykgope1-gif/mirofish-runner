@@ -35,8 +35,8 @@ LEADS = [
          signal="Woolworths Youth Makers 2026 winner: R130k+ grant and in-store showcases.",
          opener="Congratulations on being picked for Woolworths Youth Makers 2026.",
          src=[("Bizcommunity, 2026", "https://www.bizcommunity.com/article/thembeka-dube-turns-student-hustle-into-luxury-label-397748a")]),
-    dict(name="uBaliwe", cat="Handmade ceramics", person="Baliwe Sibisi, founder", site="",
-         contact="find (Instagram)", fit=4, sig=5, reach=2,
+    dict(name="uBaliwe", cat="Handmade ceramics", person="Baliwe Sibisi, founder", site="ubaliwe.com",
+         contact="find on ubaliwe.com", fit=4, sig=5, reach=2,
          signal="Woolworths Youth Makers 2026 winner.",
          opener="Congratulations on uBaliwe making Woolworths Youth Makers 2026.",
          src=[("Bizcommunity, 2026", "https://www.bizcommunity.com/article/how-love-and-belonging-inspired-ubaliwe-ceramics-620411a")]),
@@ -114,15 +114,17 @@ LEADS = [
          opener="I read the Business Report piece on building Elegânté into a house of African luxury.",
          src=[("Business Report, Sep 2025", "https://iol.co.za/business-report/entrepreneurs/2025-09-14-from-architecture-dreams-to-african-luxury-the-journey-of-elegnts-noxolo-mseleku/")]),
     dict(name="BeachCult", cat="Swimwear (Cape Town)", person="Joanna Hedley, founder", site="beachcult.co.za",
-         contact="find on beachcult.co.za", fit=4, sig=4, reach=3,
+         contact="Phone +27 78 430 7929 (export directory listing, unverified); site beachcult.co.za", wa="27784307929", fit=4, sig=4, reach=4,
          signal="Swim season now; own online shop plus a V&A Waterfront boutique.",
          opener="Swim season's here, which is when a good BeachCult ad earns the most.",
-         src=[("SA Fashion Week", "https://www.safashionweek.co.za/beachcult")]),
+         src=[("SA Fashion Week", "https://www.safashionweek.co.za/beachcult"),
+              ("Directory listing with phone", "https://wandering-armadillo-ceai32qsxj.ploi.online/store/beachcult/company_overview")]),
     dict(name="Swimma", cat="Swim caps for big hair", person="Nomvuyo Treffers, founder", site="swimma.co.za",
-         contact="find on swimma.co.za", fit=5, sig=4, reach=3,
+         contact="Instagram @swimma_caps (2017 article, check it's current); site swimma.co.za", ig="swimma_caps", fit=5, sig=4, reach=4,
          signal="Swim season now; a product that solves a very visual problem (great for short video ads).",
          opener="Swim caps that actually fit big hair is one of the clearest 'show, don't tell' products for a short video ad.",
-         src=[("How We Made It In Africa", "https://www.howwemadeitinafrica.com/p/swimming-caps-for-big-hair-entrepreneur-identifies-untapped-opportunit")]),
+         src=[("How We Made It In Africa", "https://www.howwemadeitinafrica.com/p/swimming-caps-for-big-hair-entrepreneur-identifies-untapped-opportunit"),
+              ("AFROPUNK 2017 (Instagram link)", "https://afropunk.com/2017/05/capetonian-mother-launches-swimma-cap-line-aimed-at-protecting-high-volume-black-hairstyles/")]),
     dict(name="Cosmos and Co", cat="Swimwear & lingerie", person="Stefani Mouskides, founder", site="cosmosandco.co.za",
          contact="find on cosmosandco.co.za", fit=4, sig=3, reach=3,
          signal="Launched online; swim season now.",
@@ -309,12 +311,17 @@ def links(l):
            "insta": f"https://www.google.com/search?q={urllib.parse.quote(l['name'] + ' site:instagram.com')}"}
     if l["site"]:
         out["site"] = "https://" + l["site"]
+    if l.get("wa"):
+        out["wa"] = f"https://wa.me/{l['wa']}?text=" + urllib.parse.quote(l["msg"].replace("\u00a0", " "))
+    if l.get("ig"):
+        out["ig"] = f"https://ig.me/m/{l['ig']}"
     return out
 
 
 rows = sorted(LEADS, key=lambda l: (-score(l), l["name"]))
 for i, l in enumerate(rows, 1):
-    l["rank"], l["score"], l["msg"], l["links"] = i, score(l), message(l), links(l)
+    l["rank"], l["score"], l["msg"] = i, score(l), message(l)
+    l["links"] = links(l)
 assert len(rows) == 50, len(rows)
 assert not any(l["name"] in EXCLUDED for l in rows)
 
@@ -370,6 +377,8 @@ for l in rows:
     <dt>Source</dt><dd>{srcs}</dd>
   </dl>
   <div class="acts">
+    {f'<a class="send" href="{e(lk["wa"])}" target="_blank" rel="noopener">Send on WhatsApp</a>' if "wa" in lk else ""}
+    {f'<a class="send" href="{e(lk["ig"])}" target="_blank" rel="noopener">Open Instagram DM</a>' if "ig" in lk else ""}
     <a href="{e(lk['adlib'])}" target="_blank" rel="noopener">Check their ads</a>
     <a href="{e(lk['insta'])}" target="_blank" rel="noopener">Find Instagram</a>
   </div>
@@ -402,7 +411,8 @@ h2 {{ margin:0; font-stretch:108%; font-weight:800; font-size:1.3rem; color:#fff
 dl {{ display:grid; grid-template-columns:74px 1fr; gap:4px 10px; margin:0 0 10px 48px; font-size:.93rem; }}
 dt {{ color:var(--muted); }} dd {{ margin:0; overflow-wrap:anywhere; }}
 .muted {{ color:var(--muted); }}
-.acts {{ margin-left:48px; display:flex; gap:18px; flex-wrap:wrap; font-weight:700; }}
+.acts {{ margin-left:48px; display:flex; gap:18px; flex-wrap:wrap; align-items:center; font-weight:700; }}
+.send {{ background:var(--green); color:#052e16; text-decoration:none; padding:8px 14px; border-radius:6px; }}
 details {{ margin:12px 0 0 48px; }}
 summary {{ cursor:pointer; font-weight:700; color:#fff; }}
 pre {{ white-space:pre-wrap; font:inherit; font-size:.95rem; background:var(--paper); color:var(--slate); padding:14px; border-radius:4px; margin:10px 0; }}
