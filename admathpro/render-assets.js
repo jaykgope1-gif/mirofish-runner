@@ -14,11 +14,11 @@ const path = require('path');
   await pdfPage.goto(url('onboarding.html'), { waitUntil: 'networkidle' });
   await pdfPage.evaluate(() => document.fonts.ready);
   const clash = await pdfPage.evaluate(() => {
-    const extras = document.querySelector('.extras').getBoundingClientRect();
-    const contact = document.querySelector('.contact').getBoundingClientRect();
+    const extras = document.querySelector('.extra').getBoundingClientRect();
+    const contact = document.querySelector('.send').getBoundingClientRect();
     return Math.round(contact.top - extras.bottom);
   });
-  console.log(clash > 0 ? `onboarding layout ok (${clash}px gap above contact box)` : `WARNING: content overlaps contact box by ${-clash}px`);
+  console.log(clash > 0 ? `onboarding layout ok (${clash}px gap above the send box)` : `WARNING: content overlaps the send box by ${-clash}px`);
   await pdfPage.pdf({
     path: path.join(__dirname, 'Client-Onboarding-Guide.pdf'),
     format: 'A4', printBackground: true, preferCSSPageSize: true,

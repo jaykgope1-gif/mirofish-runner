@@ -2,130 +2,93 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>AdMathPro Client Onboarding Guide</title>
+<title>AdMathPro client onboarding guide</title>
 <style>
-  :root{ --navy:#0f172a; --slate:#1e293b; --cyan:#38bdf8; --cyan-d:#0284c7; --em:#22c55e; --em-d:#15803d;
-    --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f1f5f9; --gold:#f59e0b; }
+  @font-face { font-family:"Archivo AMP"; src:url("fonts/archivo.woff2") format("woff2"); font-weight:100 900; font-stretch:62% 125%; }
+  :root{ --slate:#0f172a; --ink:#0f172a; --muted:#475569; --rule:#cbd5e1; --paper:#e9eef4; --cyan-d:#0369a1; --green-d:#15803d; --gold:#e9b949; }
   @page{ size:A4; margin:0; }
   *{ box-sizing:border-box; margin:0; padding:0; }
   html{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-  body{ font-family:"Inter","Segoe UI",Roboto,-apple-system,Arial,sans-serif; color:var(--ink); font-size:10pt; line-height:1.45; }
-  .page{ width:210mm; height:297mm; position:relative; overflow:hidden; background:#fff; }
+  body{ font-family:"Archivo AMP",Arial,sans-serif; color:var(--ink); font-size:10.2pt; line-height:1.45; font-variant-numeric:tabular-nums; }
+  .page{ width:210mm; height:297mm; position:relative; overflow:hidden; background:#fff; padding:15mm 17mm 0; }
 
-  header{ background:var(--navy); color:#fff; padding:11mm 16mm 8mm; position:relative; overflow:hidden; }
-  header::after{ content:""; position:absolute; right:-30mm; top:-40mm; width:110mm; height:110mm; border-radius:50%;
-    background:radial-gradient(circle, rgba(56,189,248,.35), rgba(56,189,248,0) 65%); }
-  .brand{ display:flex; align-items:center; gap:3mm; font-weight:800; letter-spacing:.14em; font-size:8.5pt; color:var(--cyan); }
-  .brand i{ width:7mm; height:7mm; border-radius:50%; border:1.2px solid var(--cyan); display:flex; align-items:center;
-    justify-content:center; font-style:normal; color:#fff; font-size:6.5pt; letter-spacing:0; font-weight:900; }
-  h1{ font-family:"Inter Display","Inter",sans-serif; font-size:24pt; line-height:1.1; font-weight:900; letter-spacing:-.015em;
-    margin:4mm 0 2.5mm; max-width:160mm; position:relative; z-index:1; }
-  h1 span{ color:var(--cyan); }
-  .intro{ color:#cbd5e1; font-size:10.5pt; max-width:165mm; position:relative; z-index:1; }
-  .intro b{ color:#fff; }
+  .top{ display:flex; justify-content:space-between; align-items:baseline; border-bottom:1.5pt solid var(--ink); padding-bottom:3mm; }
+  .mark{ font-stretch:118%; font-weight:800; font-size:13pt; letter-spacing:-.01em; }
+  .mark span{ color:var(--cyan-d); }
+  .top small{ font-size:8.5pt; color:var(--muted); }
 
-  main{ padding:6.5mm 16mm 0; }
-  h2{ font-size:12.5pt; font-weight:800; color:var(--navy); margin-bottom:3.5mm; display:flex; align-items:center; gap:2.5mm; }
-  h2::before{ content:""; width:1.3mm; height:5mm; border-radius:1mm; background:var(--cyan); }
+  h1{ font-stretch:116%; font-weight:900; font-size:27pt; line-height:1.02; letter-spacing:-.025em; margin:9mm 0 4.5mm; max-width:165mm; }
+  .intro{ font-size:11pt; max-width:150mm; color:#1e293b; }
 
-  .steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin-bottom:6mm; }
-  .step{ border:1px solid var(--line); border-radius:3mm; padding:4.5mm 4.5mm 4mm; background:#fff; position:relative; }
-  .step.hot{ border-color:var(--cyan); box-shadow:0 0 0 1px var(--cyan) inset; background:#f0f9ff; }
-  .num{ width:8mm; height:8mm; border-radius:2mm; background:var(--navy); color:var(--cyan); font-weight:900;
-    display:flex; align-items:center; justify-content:center; font-size:10pt; margin-bottom:2.5mm; }
-  .step h3{ font-size:10.5pt; font-weight:800; margin-bottom:1.5mm; color:var(--navy); }
-  .step p{ font-size:8.8pt; color:var(--muted); }
-  .step p b{ color:var(--ink); }
-  .when{ display:inline-block; margin-top:2.5mm; font-size:7.5pt; font-weight:800; letter-spacing:.08em; text-transform:uppercase;
-    color:var(--cyan-d); background:#e0f2fe; padding:.8mm 2.2mm; border-radius:1mm; }
-  .step.hot .when{ background:var(--cyan); color:var(--navy); }
+  h2{ font-stretch:110%; font-weight:800; font-size:13pt; margin:10mm 0 4mm; }
 
-  .check{ border:1.5px solid var(--navy); border-radius:3.5mm; overflow:hidden; margin-bottom:4mm; }
-  .check-head{ background:var(--navy); color:#fff; padding:3.5mm 5mm; display:flex; justify-content:space-between; align-items:center; }
-  .check-head b{ font-size:11pt; }
-  .check-head span{ font-size:8pt; color:var(--cyan); font-weight:700; letter-spacing:.06em; }
-  .item{ display:flex; gap:4mm; padding:3mm 5mm; border-bottom:1px solid var(--line); }
-  .item:last-child{ border-bottom:none; }
-  .box{ flex:none; width:5mm; height:5mm; border:1.6px solid var(--em-d); border-radius:1mm; margin-top:.6mm; }
-  .item .n{ flex:none; font-weight:900; color:var(--cyan-d); width:5mm; }
-  .item b{ display:block; font-size:10.2pt; color:var(--ink); }
-  .item small{ display:block; color:var(--muted); font-size:8.5pt; margin-top:.6mm; }
-  .item small i{ font-style:normal; color:var(--em-d); font-weight:600; }
+  /* three steps in order, on one line of time */
+  .steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:6mm; position:relative; }
+  .steps::before{ content:""; position:absolute; left:3mm; right:3mm; top:3mm; height:1.2pt; background:var(--rule); }
+  .step{ position:relative; }
+  .dot{ position:relative; width:6mm; height:6mm; border-radius:50%; background:#fff; border:1.6pt solid var(--ink); margin-bottom:3mm; }
+  .step.now .dot{ background:var(--ink); }
+  .step.last .dot{ background:#22c55e; border-color:var(--green-d); }
+  .step .when{ font-weight:800; font-size:10.5pt; }
+  .step p{ font-size:9.4pt; color:#334155; margin-top:1mm; }
 
-  .extras{ background:var(--bg); border-radius:3mm; padding:3.5mm 5mm; font-size:8.8pt; color:var(--muted); margin-bottom:6mm; }
-  .extras b{ color:var(--ink); }
+  /* the form */
+  .q{ display:grid; grid-template-columns:7mm 1fr; column-gap:3mm; padding:5mm 0 4.6mm; border-top:1pt solid var(--rule); }
+  .q:last-of-type{ border-bottom:1pt solid var(--rule); }
+  .box{ width:5mm; height:5mm; border:1.4pt solid var(--ink); border-radius:1mm; margin-top:.5mm; }
+  .q b{ display:block; font-size:10.6pt; line-height:1.3; }
+  .q small{ display:block; font-size:9pt; color:var(--muted); margin-top:.8mm; }
+  .q small i{ font-style:normal; color:var(--ink); }
+  .extra{ font-size:9.2pt; color:#334155; margin-top:3.5mm; max-width:165mm; }
 
-  .contact{ position:absolute; left:16mm; right:16mm; bottom:14mm; background:var(--navy); color:#fff; border-radius:4mm;
-    padding:4.5mm 6mm; display:flex; gap:5mm; align-items:center; box-shadow:0 0 0 1.5mm rgba(34,197,94,.18); border:1.5px solid var(--em); }
-  .contact .ico{ flex:none; width:12mm; height:12mm; border-radius:50%; background:var(--em); color:var(--navy);
-    display:flex; align-items:center; justify-content:center; font-size:16pt; font-weight:900; }
-  .contact small{ display:block; font-size:7.5pt; letter-spacing:.12em; font-weight:800; color:var(--em); margin-bottom:1mm; }
-  .contact p{ font-size:11pt; line-height:1.4; font-weight:600; }
-  .contact p b{ color:var(--cyan); }
-  .foot{ position:absolute; left:16mm; right:16mm; bottom:7mm; display:flex; justify-content:space-between; font-size:7.5pt; color:#94a3b8; }
+  .send{ position:absolute; left:17mm; right:17mm; bottom:18mm; background:var(--slate); color:#fff; border-radius:2mm; padding:6mm 7mm; }
+  .send b{ display:block; font-stretch:110%; font-weight:800; font-size:12pt; margin-bottom:1.5mm; color:#7dd3fc; }
+  .send p{ font-size:12pt; line-height:1.4; }
+  .foot{ position:absolute; left:17mm; right:17mm; bottom:8mm; font-size:8pt; color:var(--muted); display:flex; justify-content:space-between; }
 </style>
 </head>
 <body>
 <div class="page">
-  <header>
-    <div class="brand"><i>AMP</i>ADMATHPRO · CLIENT ONBOARDING</div>
-    <h1>Welcome to AdMathPro — <span>Let’s Build Your Ad Funnel!</span></h1>
-    <p class="intro"><b>Thank you for your order.</b> Your Done-For-You High-Converting Ad Funnel is booked.
-      Follow the 3 steps below so we can start your <b>48-hour build</b>.</p>
-  </header>
+  <div class="top"><div class="mark">AdMath<span>Pro</span></div><small>Done-For-You High-Converting Ad Funnel</small></div>
 
-  <main>
-    <h2>Your next 3 steps</h2>
-    <div class="steps">
-      <div class="step">
-        <div class="num">1</div>
-        <h3>Keep your order number</h3>
-        <p>Find your <b>Payhip Order Number</b> in your receipt email. We use it to match your details to your order.</p>
-        <span class="when">Now</span>
-      </div>
-      <div class="step hot">
-        <div class="num">2</div>
-        <h3>Send your project details</h3>
-        <p>Answer the <b>4 questions in the checklist below</b> and send them to us with your order number.</p>
-        <span class="when">Within 24 hours</span>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <h3>We build your funnel</h3>
-        <p>Your landing page, 30 ad hooks, 3 vertical video ads and break-even ROAS sheet arrive <b>within 48 hours</b> of receiving your details.</p>
-        <span class="when">48-hour build</span>
-      </div>
-    </div>
+  <h1>Welcome to AdMathPro — Let’s Build Your Ad Funnel!</h1>
+  <p class="intro">Thank you for your order. Your build is booked. Send us your project details within 24 hours
+    and we’ll start the 48-hour clock as soon as they arrive.</p>
 
-    <h2>Project Kickoff Checklist</h2>
-    <div class="check">
-      <div class="check-head"><b>Send us these 4 answers</b><span>TICK EACH ONE AS YOU GO</span></div>
-      <div class="item"><span class="box"></span><span class="n">1</span><div>
-        <b>Business / Brand Name &amp; Website or Instagram Handle</b>
-        <small>e.g. <i>Glow Botanics · @glowbotanics</i></small></div></div>
-      <div class="item"><span class="box"></span><span class="n">2</span><div>
-        <b>Product or Service Being Advertised + Selling Price &amp; Cost</b>
-        <small>Include your cost per sale (product + shipping). e.g. <i>Vitamin C serum · sells for R450 · costs R160</i></small></div></div>
-      <div class="item"><span class="box"></span><span class="n">3</span><div>
-        <b>Target Audience &amp; Main Customer Pain Point</b>
-        <small>Who buys it, and what problem it solves. e.g. <i>Women 25–40 with dull, uneven skin who’ve tried everything</i></small></div></div>
-      <div class="item"><span class="box"></span><span class="n">4</span><div>
-        <b>Desired Call-to-Action Link (WhatsApp link, booking page, or checkout URL)</b>
-        <small>Where every ad and the landing page should send people. e.g. <i>wa.me/27XXXXXXXXX</i></small></div></div>
-    </div>
-
-    <div class="extras"><b>Optional, but it makes your funnel better:</b> your logo, brand colours, product photos or short clips,
-      real customer reviews you have permission to use, and any ads you’ve run before.</div>
-  </main>
-
-  <div class="contact">
-    <div class="ico">✉</div>
-    <div>
-      <small>SEND YOUR ANSWERS</small>
-      <p>Send your answers via Instagram DM to <b>@admathpro</b> (or reply to your receipt email) with your Payhip Order Number.</p>
-    </div>
+  <h2>What happens next</h2>
+  <div class="steps">
+    <div class="step now"><div class="dot"></div>
+      <div class="when">1. Now</div>
+      <p>Find your Payhip Order Number in your receipt email. We use it to match your details to your order.</p></div>
+    <div class="step"><div class="dot"></div>
+      <div class="when">2. Within 24 hours</div>
+      <p>Answer the four questions below and send them to us with your order number.</p></div>
+    <div class="step last"><div class="dot"></div>
+      <div class="when">3. 48 hours later</div>
+      <p>You receive your landing page, 30 ad hooks, 3 vertical video ads and your break-even ROAS sheet.</p></div>
   </div>
-  <div class="foot"><span>AdMathPro · Done-For-You High-Converting Ad Funnel</span><span>admathpro.netlify.app</span></div>
+
+  <h2>Project Kickoff Checklist</h2>
+  <div class="q"><span class="box"></span><div>
+    <b>1) Business / Brand Name &amp; Website or Instagram Handle</b>
+    <small>For example: <i>Glow Botanics, @glowbotanics</i></small></div></div>
+  <div class="q"><span class="box"></span><div>
+    <b>2) Product or Service Being Advertised + Selling Price &amp; Cost</b>
+    <small>Cost means what one sale costs you, including shipping. For example: <i>vitamin C serum, sells for R450, costs us R160</i></small></div></div>
+  <div class="q"><span class="box"></span><div>
+    <b>3) Target Audience &amp; Main Customer Pain Point</b>
+    <small>Who buys it, and what problem it solves for them. For example: <i>women 25 to 40 whose skin looks dull and uneven</i></small></div></div>
+  <div class="q"><span class="box"></span><div>
+    <b>4) Desired Call-to-Action Link (WhatsApp link, booking page, or checkout URL)</b>
+    <small>Where every ad and your landing page should send people. For example: <i>wa.me/27XXXXXXXXX</i></small></div></div>
+  <p class="extra">If you have them, send these too: your logo, brand colours, product photos or short clips,
+    reviews customers have said you can use, and any ads you’ve run before.</p>
+
+  <div class="send">
+    <b>Where to send it</b>
+    <p>Send your answers via Instagram DM to @admathpro (or reply to your receipt email) with your Payhip Order Number.</p>
+  </div>
+  <div class="foot"><span>AdMathPro</span><span>admathpro.netlify.app</span></div>
 </div>
 </body>
 </html>
