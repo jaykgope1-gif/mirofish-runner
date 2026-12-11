@@ -14,14 +14,15 @@ const fs = require('fs');
   const overflow = await page.$$eval('.page', (pages) =>
     pages.map((p, i) => {
       const box = p.getBoundingClientRect();
-      const foot = p.querySelector('.foot');
+      const stop = p.querySelector('.foot, .contents');
+      const limit = stop ? stop.getBoundingClientRect().top - box.top : box.height;
       let maxBottom = 0;
-      p.querySelectorAll('.card, .closer, .cover-stats').forEach((el) => {
+      p.querySelectorAll('*').forEach((el) => {
+        if (stop && (el === stop || stop.contains(el))) return;
         maxBottom = Math.max(maxBottom, el.getBoundingClientRect().bottom - box.top);
       });
-      const limit = foot ? foot.getBoundingClientRect().top - box.top : box.height;
       return { page: i + 1, maxBottom: Math.round(maxBottom), limit: Math.round(limit) };
-    }).filter((r) => r.maxBottom > r.limit)
+    }).filter((r) => r.maxBottom > r.limit - 4)
   );
   if (overflow.length) console.warn('OVERFLOW:', JSON.stringify(overflow));
   else console.log('layout ok: no page overflows');

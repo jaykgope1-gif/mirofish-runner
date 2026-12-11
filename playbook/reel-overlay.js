@@ -9,9 +9,10 @@
   const css = `
     html,body{ width:1080px; height:1920px; overflow:hidden; }
     body{ padding:0 !important; align-items:flex-start !important;
-      background:#0f172a radial-gradient(900px 900px at 50% 58%, rgba(56,189,248,.10), rgba(15,23,42,0) 70%) !important; }
-    *{ font-family:"Inter","Segoe UI",Roboto,-apple-system,sans-serif !important; }
-    .container{ zoom:${ZOOM}; box-shadow:0 0 0 1px rgba(56,189,248,.25), 0 20px 60px rgba(0,0,0,.6) !important; }
+      background:#0f172a !important; }
+    .container, .container *{ font-family:"Inter","Segoe UI",Roboto,-apple-system,sans-serif !important; }
+    #rb, #rb *, #cta, #cta *{ font-family:"Archivo AMP","Inter",sans-serif !important; }
+    .container{ zoom:${ZOOM}; box-shadow:0 0 0 1px #334155, 0 24px 48px rgba(2,6,23,.5) !important; }
     .callout{ display:none !important; }
     #results{ transform-origin:50% 0; }
     .res-row:last-child{ font-size:1.18rem; margin:6px -8px 0; padding:10px 8px !important; border-radius:8px; }
@@ -25,11 +26,10 @@
     #rb{ position:fixed; left:0; right:0; top:0; height:470px; z-index:20; pointer-events:none;
       background:linear-gradient(#0f172a 0%, #0f172a 86%, rgba(15,23,42,0) 100%); }
     .bn{ position:absolute; left:0; right:0; top:170px; display:none; text-align:center; }
-    .ln{ display:table; margin:0 auto; white-space:nowrap; font-family:"Inter Display","Inter",sans-serif !important;
-      font-weight:900; font-size:82px; line-height:1.08; letter-spacing:-.02em; color:#fff;
-      text-shadow:0 6px 24px rgba(0,0,0,.6); }
-    .w{ display:inline-block; margin:0 .13em; will-change:transform; }
-    .cy{ color:#38bdf8; } .rd{ color:#ef4444; } .gr{ color:#22c55e; }
+    .ln{ display:table; margin:0 auto; white-space:nowrap; font-stretch:104%;
+      font-weight:900; font-size:84px; line-height:1.04; letter-spacing:-.025em; color:#fff; }
+    .w{ display:inline-block; margin:0 .17em; will-change:transform; }
+    .cy{ color:#38bdf8; } .rd{ color:#f87171; } .gr{ color:#22c55e; }
 
     #cursor{ position:fixed; left:0; top:0; width:54px; height:54px; z-index:40; pointer-events:none;
       filter:drop-shadow(0 4px 8px rgba(0,0,0,.6)); }
@@ -38,10 +38,9 @@
 
     #cta{ position:fixed; left:50%; top:1560px; z-index:30; pointer-events:none; opacity:0;
       transform:translateX(-50%); text-align:center; white-space:nowrap;
-      background:#0b1324; border:4px solid #22c55e; border-radius:999px; padding:22px 56px 24px; }
-    #cta .c1{ font-family:"Inter Display","Inter",sans-serif !important; font-weight:900; font-size:52px;
-      color:#fff; letter-spacing:-.01em; line-height:1.1; }
-    #cta .c2{ font-weight:700; font-size:38px; color:#38bdf8; margin-top:4px; letter-spacing:.01em; }
+      background:#22c55e; border-radius:999px; padding:22px 48px 24px; box-shadow:0 18px 40px rgba(2,6,23,.55); }
+    #cta .c1{ font-stretch:100%; font-weight:900; font-size:48px; color:#052e16; letter-spacing:-.02em; line-height:1.1; }
+    #cta .c2{ font-weight:700; font-size:36px; color:#052e16; margin-top:4px; opacity:.85; }
   `;
   const style = document.createElement('style');
   style.textContent = css;
@@ -154,12 +153,11 @@
     const glowCol = loss ? '239,68,68' : '34,197,94';
     const pulse = s1 !== undefined ? 0.55 + 0.45 * Math.sin(t * 6) : 0;
     profit.style.transform = `scale(${bump})`;
-    profit.style.textShadow = s1 !== undefined ? `0 0 ${10 + 10 * pulse}px rgba(${glowCol},.85)` : 'none';
 
     // --- highlight the conversion-rate box during the tweak
     if (t >= 7.6 && t < 9.8) {
       const g = 0.6 + 0.4 * Math.sin((t - 7.6) * 8);
-      rate.style.boxShadow = `0 0 0 3px rgba(56,189,248,${0.5 + 0.3 * g}), 0 0 ${14 + 10 * g}px rgba(56,189,248,.8)`;
+      rate.style.boxShadow = '0 0 0 3px #38bdf8';
       rate.style.borderColor = '#38bdf8';
     } else {
       rate.style.boxShadow = 'none';
@@ -212,7 +210,6 @@
     const glow = 0.5 + 0.5 * Math.sin((t - 12.0) * 5);
     cta.style.opacity = clamp(cp * 2);
     cta.style.transform = `translateX(-50%) translateY(${(1 - ce) * 80}px) scale(${0.8 + 0.2 * ce})`;
-    cta.style.boxShadow = `0 0 ${30 + 30 * glow}px rgba(34,197,94,${0.45 + 0.35 * glow}), 0 0 0 ${6 + 6 * glow}px rgba(34,197,94,.18)`;
 
     return c;
   };

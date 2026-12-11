@@ -21,11 +21,11 @@ QUICK_START = [
 CATEGORIES = [
     {
         "name": "Curiosity & Pattern Interrupt",
-        "blurb": "Open a loop the viewer has to close. These hooks win when your feed is full of look-alike ads.",
+        "blurb": "Open a question the viewer has to see answered. These work best when your feed is full of ads that look the same.",
         "tip": [
-            "Frame one must look <b>unexpected</b>: an extreme close-up, an odd angle, or the product mid-motion. Never open on a logo.",
-            "Put the hook as <b>bold on-screen text in the top third</b> so it reads with the sound off and clears the platform UI.",
-            "Hard-cut or change angle every 1–2 seconds in the first 5 seconds to keep the pattern broken.",
+            "Make frame one look unexpected: an extreme close-up, an odd angle, or the product mid-motion. Never open on a logo.",
+            "Put the hook on screen in bold text in the top third, so it reads with the sound off and clears the app’s buttons.",
+            "Cut or change angle every one to two seconds for the first five seconds.",
         ],
         "hooks": [
             "What if [Target Audience] could [specific benefit] in 1 click?",
@@ -42,11 +42,11 @@ CATEGORIES = [
     },
     {
         "name": "Pain Point & Problem-Agitation",
-        "blurb": "Name the problem better than the buyer can. When they feel seen, they keep watching.",
+        "blurb": "Describe the problem better than the buyer can. When they feel understood, they keep watching.",
         "tip": [
-            "<b>Show the problem before the product</b>: the messy “before”, the frustrated sigh, the wasted receipt. Film it in a real setting, not a studio.",
-            "Overlay the pain in the buyer’s own words (pull phrases from reviews and DMs).",
-            "Reveal the fix between seconds 3 and 5. Agitate too long and viewers swipe away.",
+            "Show the problem before the product: the messy before, the sigh, the wasted receipt. Film it somewhere real, not a studio.",
+            "Put the pain on screen in the buyer’s own words. Lift phrases from reviews and DMs.",
+            "Show the fix between seconds three and five. Dwell on the problem longer and people swipe.",
         ],
         "hooks": [
             "You’re wasting [X] hours a week on [specific problem]—here’s how to fix it.",
@@ -63,11 +63,11 @@ CATEGORIES = [
     },
     {
         "name": "Social Proof & Results",
-        "blurb": "Let other buyers do the selling. Proof lowers risk, and lower risk lifts conversion rate.",
+        "blurb": "Let other buyers do the selling. Proof lowers the risk of buying, and that lifts your conversion rate.",
         "tip": [
-            "Shoot <b>UGC-style</b>: a real customer, phone at arm’s length, natural light. Polished studio footage reads as an ad.",
-            "Flash the proof on screen: review screenshots, star ratings, order counts, before/after split-screens.",
-            "Use only <b>real, verifiable numbers and testimonials</b>. Invented results break ad policies and kill trust.",
+            "Shoot it like a customer would: phone at arm’s length, natural light. Studio polish reads as an ad.",
+            "Put the proof on screen: review screenshots, star ratings, order counts, before and after side by side.",
+            "Use only real numbers and real reviews. Made-up results break ad policies and cost you trust.",
         ],
         "hooks": [
             "9 out of 10 [Target Audience] say [Product] changed their [specific outcome].",
@@ -84,11 +84,11 @@ CATEGORIES = [
     },
     {
         "name": "Urgency & Scarcity",
-        "blurb": "Give fence-sitters a reason to act today. Best for retargeting warm audiences and launch windows.",
+        "blurb": "Give people who are nearly ready a reason to buy today. Best for retargeting and launch windows.",
         "tip": [
-            "Add a <b>countdown timer or stock counter</b> overlay, and say the deadline in the first 2 seconds and again on the last frame.",
-            "Use faster cuts and one bold accent colour (red or amber) for the deadline text only.",
-            "Only run <b>real deadlines and real stock levels</b>. Fake scarcity breaches consumer-protection rules and burns repeat buyers.",
+            "Show a countdown or stock counter, and say the deadline in the first two seconds and again in the last frame.",
+            "Cut faster, and keep one strong colour for the deadline text only.",
+            "Only run real deadlines and real stock levels. Fake scarcity breaks consumer-protection rules and loses repeat buyers.",
         ],
         "hooks": [
             "Only [X] spots left! [Product] is selling out fast—get yours now.",
@@ -105,11 +105,11 @@ CATEGORIES = [
     },
     {
         "name": "Storytime & Behind-the-Scenes",
-        "blurb": "People buy from people. A real story outlasts a slick ad, and it’s the cheapest creative to make.",
+        "blurb": "People buy from people. A true story outlasts a slick ad, and it’s the cheapest creative you can make.",
         "tip": [
-            "Talk <b>straight to camera</b> in one continuous-feeling take. Jump cuts are fine; teleprompter voice is not.",
-            "Cut in raw B-roll: packing orders, the workshop, the first prototype, the messy desk.",
-            "Burn in captions on every word. Most people watch with the sound off.",
+            "Talk straight to camera in what feels like one take. Jump cuts are fine; reading-a-script voice is not.",
+            "Cut in raw footage: packing orders, the workshop, the first prototype, the messy desk.",
+            "Caption every word. Most people watch with the sound off.",
         ],
         "hooks": [
             "Here’s how [Target Audience] used [Product] to [specific result]—no filters.",
@@ -136,31 +136,31 @@ CTAS = [
 
 CHECKLIST = [
     ("Pick your hooks", [
-        "Choose 10 hooks from at least 3 categories in the Vault",
-        "Fill every [bracket] with a specific audience, result and real number",
+        "Choose 10 hooks from at least 3 categories",
+        "Fill every [bracket] with a real audience, result and number",
     ]),
     ("Write the offer", [
         "Pick one CTA template and one landing page for the whole test",
         "Write one body script that every hook will share",
     ]),
     ("Film the openers", [
-        "Shoot 3–5 variations of your top hooks (first 3 seconds only)",
-        "Add on-screen text and captions; check it works with sound off",
+        "Shoot 3–5 versions of your top hooks (first 3 seconds only)",
+        "Add on-screen text and captions; check it works with the sound off",
     ]),
     ("Launch the test", [
-        "One campaign, equal budget per ad, same audience for every hook",
-        "Name ads by hook number (e.g. H07-v2) so results are easy to read",
+        "One campaign, the same budget and audience for every hook",
+        "Name each ad by hook number (e.g. H07-v2) so results are easy to read",
     ]),
-    ("Hands off", [
-        "Let ads spend without edits; log hook rate, hold rate and CTR",
-        "Note comments and saves: they show which angle resonates",
+    ("Leave it alone", [
+        "No edits today. Log hook rate, hold rate and CTR",
+        "Read the comments and saves: they show which angle lands",
     ]),
     ("Cut and shift", [
         "Pause hooks under 20% hook rate or 0.8% CTR after real spend",
-        "Move budget to the top 2–3 hooks; check cost per purchase",
+        "Move budget to your top 2–3 hooks and check cost per purchase",
     ]),
     ("Scale and repeat", [
-        "Raise winners’ budgets 20–30% and build new visuals around them",
+        "Raise winning budgets 20–30% and film new versions of them",
         "Save winners to your swipe file and pick the next 10 hooks",
     ]),
 ]
@@ -169,399 +169,273 @@ PH = re.compile(r"\[([^\]]+)\]")
 
 
 def fmt(text: str) -> str:
-    """Escape text and highlight [placeholders] as fill-in chips."""
+    """Escape text and mark [placeholders] as fill-in slots."""
     return PH.sub(r'<span class="ph">[\1]</span>', html.escape(text, quote=False))
 
 
-def footer(n: int) -> str:
-    return (
-        '<footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span>'
-        f'<span class="pno">{n:02d}</span></footer>'
-    )
+def foot(n: int) -> str:
+    return f'<footer class="foot"><span>{TITLE}</span><span>{n}</span></footer>'
+
+
+TICK = ('<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" '
+        'stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
 def cover() -> str:
     return f"""
 <section class="page cover">
-  <div class="cover-glow"></div>
-  <div class="cover-inner">
-    <div class="cover-top">
-      <span class="badge">2026 Edition</span>
-      <span class="cover-kicker">Copy-and-paste swipe file for paid social</span>
-    </div>
-    <h1>The <em>50</em> Viral<br>Ad Hooks<br>Playbook</h1>
-    <p class="cover-sub">{SUBTITLE}</p>
+  <div class="cv-top"><span class="mark">AdMath<b>Pro</b></span><span class="edition">2026 Edition</span></div>
+  <h1>The 50 Viral Ad Hooks Playbook</h1>
+  <p class="cv-sub">{SUBTITLE}</p>
 
-    <div class="mock card">
-      <div class="mock-head">
-        <div>
-          <div class="mock-eyebrow">The maths behind the promise</div>
-          <div class="mock-title">Same $640 ad spend. Different hook.</div>
-        </div>
-        <div class="mock-roas"><span>ROAS</span><b>1.25x → 3.13x</b></div>
-      </div>
-      <table class="mock-table">
-        <thead><tr><th></th><th>Weak hook</th><th class="win">Winning hook</th></tr></thead>
-        <tbody>
-          <tr><td>Ad spend</td><td>$640</td><td class="win">$640</td></tr>
-          <tr><td>Link clicks</td><td>1,000</td><td class="win">1,000</td></tr>
-          <tr class="hl"><td>Conversion rate</td><td>1.0%</td><td class="win">2.5%</td></tr>
-          <tr><td>Sales at $80</td><td>10</td><td class="win">25</td></tr>
-          <tr><td>Gross profit ($40 / sale)</td><td>$400</td><td class="win">$1,000</td></tr>
-          <tr class="net"><td>Net result</td><td class="loss">−$240</td><td class="gain">+$360</td></tr>
-        </tbody>
-      </table>
-      <div class="bars">
-        <div class="bar-row"><span class="bar-lbl">1.0% CR</span>
-          <div class="bar-track"><div class="axis"></div><div class="bar neg" style="width:30%"><b>−$240</b></div></div></div>
-        <div class="bar-row"><span class="bar-lbl">2.5% CR</span>
-          <div class="bar-track"><div class="axis"></div><div class="bar pos" style="width:45%"><b>+$360</b></div></div></div>
-      </div>
-      <p class="mock-note">Illustrative example. Not a guarantee of results.</p>
-    </div>
-
-    <div class="toc">
-      <div><span>01</span>The 3-Second Hook Formula &amp; Quick-Start Testing Cheat Sheet</div>
-      <div><span>02</span>The Hook Vault: 50 copy-and-paste hooks in 5 categories</div>
-      <div><span>03</span>CTA Templates &amp; the 7-Day Ad Testing Checklist</div>
-    </div>
-
-    <div class="cover-stats">
-      <div><b>50</b><span>proven hook<br>templates</span></div>
-      <div><b>5</b><span>psychological<br>categories</span></div>
-      <div><b>5</b><span>high-converting<br>CTA templates</span></div>
-      <div><b>7</b><span>day testing<br>checklist</span></div>
-    </div>
+  <div class="cv-sum">
+    <h2>Same $640 ad spend. Different hook.</h2>
+    <table>
+      <thead><tr><td></td><th>Weak hook</th><th>Winning hook</th></tr></thead>
+      <tbody>
+        <tr><td>Ad spend</td><td>$640</td><td>$640</td></tr>
+        <tr><td>Link clicks</td><td>1,000</td><td>1,000</td></tr>
+        <tr class="hl"><td>Conversion rate</td><td>1.0%</td><td>2.5%</td></tr>
+        <tr><td>Sales at $80</td><td>10</td><td>25</td></tr>
+        <tr><td>Gross profit at $40 a sale</td><td>$400</td><td>$1,000</td></tr>
+        <tr class="net"><td>Net result</td><td><span class="fig loss">−$240</span></td><td><span class="fig gain">+$360</span></td></tr>
+      </tbody>
+    </table>
+    <p class="cv-note">ROAS goes from 1.25x to 3.13x on the same budget. An illustrative example, not a promise of results.</p>
   </div>
+
+  <ol class="contents">
+    <li><span>The 3-second hook formula and quick-start testing cheat sheet</span><i>2</i></li>
+    <li><span>The hook vault: 50 copy-and-paste hooks in 5 categories</span><i>3</i></li>
+    <li><span>CTA templates and the 7-day ad testing checklist</span><i>8</i></li>
+  </ol>
 </section>"""
 
 
 def formula_page() -> str:
-    steps = "".join(
-        f'<li class="card"><span class="step-n">{i}</span><p>{fmt(t)}</p></li>'
-        for i, t in enumerate(QUICK_START, 1)
-    )
+    steps = "".join(f"<li><p>{fmt(t)}</p></li>" for t in QUICK_START)
     return f"""
 <section class="page">
-  <div class="inner">
-    <div class="eyebrow">Part 1 · Start here</div>
-    <h2 class="h2">The 3-Second Hook Formula</h2>
-    <p class="lead">Most viewers decide in under three seconds whether to keep watching. Your hook is the only
-    part of the ad everyone sees, so it does most of the work. Better hooks lift conversion rate on the
-    <b>same budget</b>: that is how ROAS doubles without spending more.</p>
+  <h2 class="pt">The 3-Second Hook Formula</h2>
+  <p class="lead">Most people decide in under three seconds whether to keep watching. The hook is the only part of your ad
+    everyone sees, so it does most of the work. A better hook lifts your conversion rate on the same budget, and that is how
+    ROAS doubles without spending more.</p>
 
-    <div class="formula card">
-      <div class="f-chip"><small>1</small>Pattern interrupt</div>
-      <div class="f-op">+</div>
-      <div class="f-chip"><small>2</small>Who it’s for</div>
-      <div class="f-op">+</div>
-      <div class="f-chip"><small>3</small>Specific outcome</div>
-      <div class="f-op">=</div>
-      <div class="f-chip f-res"><small>✓</small>Scroll-stop</div>
+  <div class="eq">
+    <p class="eq-line">Pattern interrupt <i>+</i> who it’s for <i>+</i> specific outcome <i>=</i> a scroll-stop</p>
+    <p class="eq-ex">Hook 16 in the vault does all three: “<u>Stop boosting posts</u>—here is why your
+      <u>[Product]</u> ads <u>aren’t converting</u>.”</p>
+  </div>
+
+  <div class="hhc">
+    <h3>The Hook → Hold → Click framework</h3>
+    <div class="hhc-cols">
+      <div><span class="t">0–3 s</span><b>Hook</b><p>Stop the scroll. One bold line on screen, one unexpected visual, no logo.</p>
+        <p class="kpi"><em>Hook rate</em> = 3-second plays ÷ impressions. Aim for 25% or more.</p></div>
+      <div><span class="t">3–15 s</span><b>Hold</b><p>Deliver on the hook fast. Show the product working, prove the claim, stick to one idea.</p>
+        <p class="kpi"><em>Hold rate</em> = ThruPlays ÷ impressions. Aim for 10% or more.</p></div>
+      <div><span class="t">last 3 s</span><b>Click</b><p>Say exactly what to do next and why now. Use a CTA template from page 8.</p>
+        <p class="kpi"><em>Link CTR</em> = link clicks ÷ impressions. Aim for 1% or more.</p></div>
     </div>
+    <p class="hhc-note">These are starting points. Your own account’s averages are the real numbers to beat.</p>
+  </div>
 
-    <div class="hhc card">
-      <div class="hhc-title">The Hook → Hold → Click Framework</div>
-      <div class="hhc-grid">
-        <div class="hhc-col">
-          <div class="hhc-time">0–3 sec</div>
-          <div class="hhc-name">Hook</div>
-          <p>Stop the scroll. One bold line on screen, one unexpected visual, no logo.</p>
-          <div class="hhc-kpi"><span>Hook rate</span>3-sec plays ÷ impressions<b>Aim: 25%+</b></div>
-        </div>
-        <div class="hhc-arrow">→</div>
-        <div class="hhc-col">
-          <div class="hhc-time">3–15 sec</div>
-          <div class="hhc-name">Hold</div>
-          <p>Deliver on the hook fast. Show the product working, prove the claim, keep it to one idea.</p>
-          <div class="hhc-kpi"><span>Hold rate</span>ThruPlays ÷ impressions<b>Aim: 10%+</b></div>
-        </div>
-        <div class="hhc-arrow">→</div>
-        <div class="hhc-col">
-          <div class="hhc-time">Last 3 sec</div>
-          <div class="hhc-name">Click</div>
-          <p>Tell them exactly what to do next and why now. Use a CTA template from the last page.</p>
-          <div class="hhc-kpi"><span>Link CTR</span>link clicks ÷ impressions<b>Aim: 1%+</b></div>
-        </div>
-      </div>
-      <p class="hhc-note">Benchmarks are starting points. Your own account’s averages are the real bar to beat.</p>
+  <div class="two">
+    <div>
+      <h3>Quick-start testing cheat sheet</h3>
+      <ol class="qs">{steps}</ol>
     </div>
-
-    <div class="two">
-      <div>
-        <h3 class="h3">Quick-Start Testing Cheat Sheet</h3>
-        <ol class="steps">{steps}</ol>
-      </div>
-      <div>
-        <h3 class="h3">How to fill the brackets</h3>
-        <table class="legend card">
-          <tr><td><span class="ph">[Target Audience]</span></td><td>first-time Shopify sellers</td></tr>
-          <tr><td><span class="ph">[Product]</span></td><td>your vitamin C serum</td></tr>
-          <tr><td><span class="ph">[specific result]</span></td><td>clearer skin in 14 days</td></tr>
-          <tr><td><span class="ph">[specific problem]</span></td><td>dull, tired-looking skin</td></tr>
-          <tr><td><span class="ph">[X]</span> / <span class="ph">[Y]</span></td><td>real numbers only</td></tr>
-        </table>
-        <div class="rules card">
-          <div class="rules-t">3 golden rules</div>
-          <ul>
-            <li><b>Change one thing.</b> Same body, same offer; swap only the first 3 seconds.</li>
-            <li><b>Specific beats clever.</b> “Save 6 hours a week” beats “save time”.</li>
-            <li><b>Judge on data.</b> Give every hook the same budget before you pick a winner.</li>
-          </ul>
-        </div>
-      </div>
+    <div>
+      <h3>How to fill the brackets</h3>
+      <table class="legend">
+        <tr><td><span class="ph">[Target Audience]</span></td><td>first-time Shopify sellers</td></tr>
+        <tr><td><span class="ph">[Product]</span></td><td>your vitamin C serum</td></tr>
+        <tr><td><span class="ph">[specific result]</span></td><td>clearer skin in 14 days</td></tr>
+        <tr><td><span class="ph">[specific problem]</span></td><td>dull, tired-looking skin</td></tr>
+        <tr><td><span class="ph">[X]</span> and <span class="ph">[Y]</span></td><td>real numbers only</td></tr>
+      </table>
+      <h3 class="mt">Three rules</h3>
+      <ul class="rules">
+        <li><b>Change one thing.</b> Same body, same offer. Swap only the first three seconds.</li>
+        <li><b>Specific beats clever.</b> “Save 6 hours a week” beats “save time”.</li>
+        <li><b>Judge on data.</b> Give every hook the same budget before you pick a winner.</li>
+      </ul>
     </div>
   </div>
-  {footer(2)}
+  {foot(2)}
 </section>"""
 
 
 def vault_page(ci: int, cat: dict) -> str:
     start = ci * 10
-    cards = "".join(
-        f'<div class="hook card"><span class="hn">{start + i:02d}</span>'
-        f'<p>{fmt("“" + h + "”")}</p>'
-        f'<span class="tested"><i></i>Tested</span></div>'
+    rows = "".join(
+        f'<li><span class="n">{start + i}</span><p>{fmt("“" + h + "”")}</p>'
+        f'<span class="tb" title="Tested"></span></li>'
         for i, h in enumerate(cat["hooks"], 1)
     )
-    tips = "".join(f"<li>{t}</li>" for t in cat["tip"])
+    tips = "".join(f"<p>{html.escape(t)}</p>" for t in cat["tip"])
     return f"""
 <section class="page vault">
-  <header class="vhead">
-    <div class="eyebrow light">The Hook Vault · Category {ci + 1} of 5 · Hooks {start + 1:02d}–{start + 10:02d}</div>
-    <h2>{html.escape(cat["name"])} Hooks</h2>
+  <header class="vh">
+    <span class="range">Hooks {start + 1}–{start + 10}</span>
+    <h2>{html.escape(cat["name"])}</h2>
     <p>{html.escape(cat["blurb"])}</p>
   </header>
-  <div class="vbody">
-    <div class="tip card">
-      <div class="tip-t"><span class="tip-ico">🎬</span>Filming &amp; Visual Tip</div>
-      <ul>{tips}</ul>
-    </div>
-    <div class="hooks">{cards}</div>
-  </div>
-  {footer(3 + ci)}
+  <aside class="tip">
+    <h3>Filming &amp; visual tip</h3>
+    <div class="tip-cols">{tips}</div>
+  </aside>
+  <div class="tested-key">Tick the box once you’ve tested a hook.</div>
+  <ol class="hooks">{rows}</ol>
+  {foot(3 + ci)}
 </section>"""
 
 
 def final_page() -> str:
     ctas = "".join(
-        f'<div class="cta card"><span class="cta-n">{i}</span><div><div class="cta-name">{fmt(n)}</div>'
-        f'<p>{fmt("“" + t + "”")}</p></div></div>'
-        for i, (n, t) in enumerate(CTAS, 1)
+        f'<li><b>{fmt(n)}</b><p>{fmt("“" + t + "”")}</p></li>' for n, t in CTAS
     )
     days = "".join(
-        f'<div class="day card"><div class="day-h"><span>Day {d}</span>{html.escape(title)}</div><ul>'
-        + "".join(f"<li><i class='box'></i><span>{fmt(item)}</span></li>" for item in items)
-        + "</ul></div>"
+        f'<li><div class="dh"><span>Day {d}</span>{html.escape(title)}</div><ul>'
+        + "".join(f'<li><span class="tb"></span><span>{fmt(item)}</span></li>' for item in items)
+        + "</ul></li>"
         for d, (title, items) in enumerate(CHECKLIST, 1)
     )
     return f"""
 <section class="page">
-  <div class="inner final">
-    <div class="eyebrow">Part 3 · Close the sale</div>
-    <h2 class="h2">5 High-Converting CTA Templates</h2>
-    <div class="ctas">{ctas}</div>
+  <h2 class="pt">5 High-Converting CTA Templates</h2>
+  <ul class="ctas">{ctas}</ul>
 
-    <h2 class="h2 mt">7-Day Ad Testing Checklist</h2>
-    <p class="lead sm">Print this page and tick each box as you go.</p>
-    <div class="days">{days}
-      <div class="day card done">
-        <div class="day-h"><span>Done</span>Your winners</div>
-        <div class="lines"><div>Hook #</div><div>Hook #</div><div>Hook #</div></div>
-      </div>
-    </div>
+  <h2 class="pt mt">7-Day Ad Testing Checklist</h2>
+  <p class="lead sm">Print this page and tick each box as you go.</p>
+  <ol class="days">{days}
+    <li class="win"><div class="dh"><span>After</span>Your winning hooks</div>
+      <div class="lines"><span>Hook no.</span><span>Hook no.</span><span>Hook no.</span></div></li>
+  </ol>
 
-    <div class="closer">
-      <p>Use these hooks to double your ROAS without increasing ad spend.</p>
-      <b>Now go make magic! 🚀</b>
-    </div>
-  </div>
-  {footer(8)}
+  <p class="closer">Use these hooks to double your ROAS without increasing ad spend. <b>Now go make magic! 🚀</b></p>
+  {foot(8)}
 </section>"""
 
 
 CSS = r"""
+@font-face{ font-family:"Archivo AMP"; src:url("fonts/archivo.woff2") format("woff2"); font-weight:100 900; font-stretch:62% 125%; }
 :root{
-  --navy:#0B1B33; --navy2:#13294B; --navy3:#1E3A64;
-  --em:#10B981; --em-d:#047857; --em-l:#D1FAE5; --em-xl:#ECFDF5;
-  --ink:#0F172A; --slate:#475569; --line:#E2E8F0; --bg:#F5F7FA; --rose:#F43F5E;
+  --navy:#0f172a; --navy-2:#1e293b; --ink:#0f172a; --muted:#475569; --rule:#cbd5e1; --paper:#eef2f6;
+  --em:#22c55e; --em-d:#15803d; --em-l:#dcfce7; --red:#f87171; --red-d:#b91c1c;
 }
 @page{ size:A4; margin:0; }
 *{ box-sizing:border-box; margin:0; padding:0; }
 html{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-body{ font-family:"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif; color:var(--ink);
-  background:#CBD5E1; font-size:9.6pt; line-height:1.45; -webkit-font-smoothing:antialiased; }
+body{ font-family:"Archivo AMP","Segoe UI",Arial,sans-serif; color:var(--ink); background:#cbd5e1;
+  font-size:10pt; line-height:1.45; font-variant-numeric:tabular-nums; }
 .page{ width:210mm; height:297mm; margin:10mm auto; background:#fff; position:relative; overflow:hidden;
-  break-after:page; page-break-after:always; box-shadow:0 10px 30px rgba(15,23,42,.25); }
+  padding:17mm 18mm 0; break-after:page; page-break-after:always; }
 .page:last-child{ break-after:auto; page-break-after:auto; }
-@media print{ body{ background:#fff; } .page{ margin:0; box-shadow:none; } }
-.card{ break-inside:avoid; page-break-inside:avoid; }
+@media print{ body{ background:#fff; } .page{ margin:0; } }
+li, tr, .hhc, .eq, .tip{ break-inside:avoid; }
 b{ font-weight:700; }
-.ph{ background:var(--em-l); color:var(--em-d); font-weight:600; border-radius:1.2mm; padding:0 .6mm;
-  white-space:nowrap; }
+.ph{ background:var(--em-l); color:#166534; font-weight:600; border-radius:1mm; padding:0 .5mm; white-space:nowrap; }
 
-/* ---------- shared ---------- */
-.inner{ padding:15mm 16mm 0; }
-.eyebrow{ font-size:7.8pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--em-d); }
-.eyebrow.light{ color:var(--em); }
-.h2{ font-family:"Inter Display","Inter",sans-serif; font-size:23pt; line-height:1.1; font-weight:800;
-  color:var(--navy); margin:1.5mm 0 3mm; letter-spacing:-.01em; }
-.h2.mt{ margin-top:5mm; }
-.h3{ font-size:11.5pt; font-weight:800; color:var(--navy); margin-bottom:3mm; }
-.lead{ color:var(--slate); font-size:10pt; max-width:165mm; }
-.lead.sm{ font-size:9.2pt; margin-top:-1.5mm; margin-bottom:3.5mm; }
-.foot{ position:absolute; left:16mm; right:16mm; bottom:8mm; display:flex; justify-content:space-between;
-  align-items:center; font-size:7.5pt; color:#94A3B8; border-top:1px solid var(--line); padding-top:2.5mm; }
-.pno{ font-family:"JetBrains Mono",monospace; font-weight:700; color:var(--em-d); }
+.foot{ position:absolute; left:18mm; right:18mm; bottom:9mm; display:flex; justify-content:space-between;
+  font-size:8pt; color:#64748b; border-top:.75pt solid var(--rule); padding-top:2.5mm; }
+.foot span:last-child{ font-weight:700; color:var(--ink); }
+
+h2.pt{ font-stretch:116%; font-weight:900; font-size:24pt; line-height:1.05; letter-spacing:-.02em; margin-bottom:4mm; }
+h2.pt.mt{ margin-top:8mm; }
+h3{ font-stretch:108%; font-weight:800; font-size:11.5pt; margin-bottom:3mm; }
+h3.mt{ margin-top:6mm; }
+.lead{ font-size:10.6pt; color:#334155; max-width:160mm; }
+.lead.sm{ font-size:9.6pt; margin:-2mm 0 4mm; }
 
 /* ---------- cover ---------- */
-.cover{ background:var(--navy); color:#fff; }
-.cover::before{ content:""; position:absolute; inset:0;
-  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
-                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-  background-size:12mm 12mm; }
-.cover-glow{ position:absolute; width:170mm; height:170mm; right:-60mm; top:-50mm; border-radius:50%;
-  background:radial-gradient(circle,rgba(16,185,129,.38),rgba(16,185,129,0) 65%); }
-.cover-inner{ position:relative; padding:17mm 18mm 0; height:100%; }
-.cover-top{ display:flex; align-items:center; gap:4mm; }
-.badge{ background:var(--em); color:var(--navy); font-weight:800; font-size:8.5pt; letter-spacing:.1em;
-  text-transform:uppercase; padding:1.6mm 3.6mm; border-radius:10mm; }
-.cover-kicker{ font-size:8.5pt; color:#A7B4C8; letter-spacing:.04em; }
-.cover h1{ font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:47pt; line-height:.98;
-  letter-spacing:-.025em; margin:10mm 0 5mm; }
-.cover h1 em{ font-style:normal; color:var(--em); }
-.cover-sub{ font-size:15pt; line-height:1.3; color:#D5DEEA; font-weight:500; max-width:150mm;
-  border-left:1.2mm solid var(--em); padding-left:4mm; }
-.mock{ background:#fff; color:var(--ink); border-radius:4mm; margin-top:10mm; padding:6mm 7mm 4.5mm;
-  box-shadow:0 18px 40px rgba(0,0,0,.45); }
-.mock-head{ display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:3.5mm; }
-.mock-eyebrow{ font-size:7.2pt; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--em-d); }
-.mock-title{ font-size:13pt; font-weight:800; color:var(--navy); }
-.mock-roas{ text-align:right; background:var(--em-xl); border:1px solid var(--em-l); border-radius:2.5mm; padding:1.5mm 3mm; }
-.mock-roas span{ display:block; font-size:6.8pt; font-weight:700; letter-spacing:.12em; color:var(--em-d); }
-.mock-roas b{ font-size:11pt; color:var(--navy); }
-.mock-table{ width:100%; border-collapse:collapse; font-size:9.2pt; }
-.mock-table th{ font-size:7.5pt; text-transform:uppercase; letter-spacing:.08em; color:var(--slate);
-  text-align:right; padding:1.5mm 3mm; border-bottom:2px solid var(--line); }
-.mock-table th.win{ color:var(--em-d); }
-.mock-table td{ padding:1.45mm 3mm; border-bottom:1px solid var(--line); text-align:right;
-  font-family:"JetBrains Mono",monospace; font-size:8.8pt; }
-.mock-table td:first-child{ text-align:left; font-family:"Inter",sans-serif; color:var(--slate); font-size:9pt; }
-.mock-table td.win{ background:var(--em-xl); font-weight:700; color:var(--navy); }
-.mock-table tr.hl td{ font-weight:700; color:var(--navy); }
-.mock-table tr.net td{ border-bottom:none; font-weight:800; font-size:10.5pt; color:var(--navy); padding-top:2.2mm; }
-.mock-table td.loss{ color:var(--rose); }
-.mock-table td.gain{ color:#fff; background:var(--em); }
-.bars{ margin-top:4mm; display:grid; gap:2mm; }
-.bar-row{ display:flex; align-items:center; gap:3mm; }
-.bar-lbl{ width:16mm; font-size:7.8pt; font-weight:700; color:var(--slate); }
-.bar-track{ position:relative; flex:1; height:6.5mm; background:var(--bg); border-radius:1.5mm; }
-.axis{ position:absolute; left:40%; top:-1mm; bottom:-1mm; width:.5mm; background:#94A3B8; }
-.bar{ position:absolute; top:0; bottom:0; border-radius:1.5mm; display:flex; align-items:center;
-  font-size:8pt; color:#fff; padding:0 2mm; }
-.bar.neg{ right:60%; background:var(--rose); justify-content:flex-start; }
-.bar.pos{ left:40%; background:var(--em); justify-content:flex-end; }
-.mock-note{ margin-top:2.5mm; font-size:7pt; color:#94A3B8; }
-.toc{ margin-top:8mm; display:grid; gap:2.2mm; }
-.toc div{ display:flex; align-items:center; gap:3.5mm; font-size:10pt; color:#D5DEEA; font-weight:500; }
-.toc span{ font-family:"JetBrains Mono",monospace; color:var(--em); font-weight:800; font-size:9pt;
-  border:1px solid rgba(16,185,129,.5); border-radius:1.2mm; padding:.4mm 1.6mm; }
-.cover-stats{ position:absolute; left:18mm; right:18mm; bottom:14mm; display:grid;
-  grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(255,255,255,.16); padding-top:5mm; }
-.cover-stats div{ display:flex; align-items:center; gap:2.5mm; }
-.cover-stats b{ font-family:"Inter Display","Inter",sans-serif; font-size:23pt; color:var(--em); font-weight:900; }
-.cover-stats span{ font-size:7.8pt; line-height:1.25; color:#C4CFDD; }
+.cover{ background:var(--navy); color:#fff; padding:16mm 18mm 0; }
+.cv-top{ display:flex; justify-content:space-between; align-items:center; }
+.mark{ font-stretch:118%; font-weight:800; font-size:12pt; letter-spacing:-.01em; }
+.mark b{ color:#38bdf8; font-weight:800; }
+.edition{ background:var(--em); color:#052e16; font-weight:800; font-size:9pt; padding:1.6mm 3mm; border-radius:1mm; }
+.cover h1{ font-stretch:120%; font-weight:900; font-size:60pt; line-height:.93; letter-spacing:-.03em; margin:20mm 0 7mm; max-width:176mm; }
+.cv-sub{ font-size:16pt; line-height:1.3; color:#cbd5e1; max-width:150mm; }
+.cv-sum{ margin-top:18mm; border-top:1.5pt solid #fff; padding-top:4mm; }
+.cv-sum h2{ font-stretch:110%; font-weight:800; font-size:13pt; margin-bottom:2mm; }
+.cv-sum table{ width:100%; border-collapse:collapse; }
+.cv-sum th, .cv-sum td{ padding:2mm 0; border-bottom:.75pt solid #334155; text-align:right; font-size:10.5pt; }
+.cv-sum th{ color:#94a3b8; font-weight:600; font-size:9.5pt; }
+.cv-sum td:first-child{ text-align:left; color:#94a3b8; }
+.cv-sum td + td, .cv-sum th + th{ width:28%; padding-left:4mm; }
+.cv-sum tr.hl td{ color:#fff; font-weight:700; }
+.cv-sum tr.hl td:first-child{ color:#fff; font-weight:400; }
+.cv-sum tr.net td{ border-bottom:0; padding-top:4mm; vertical-align:bottom; }
+.cv-sum tr.net td:first-child{ color:#fff; font-weight:700; font-size:11pt; }
+.fig{ display:block; font-stretch:68%; font-weight:900; font-size:50pt; line-height:.9; letter-spacing:-.01em; }
+.fig.loss{ color:var(--red); } .fig.gain{ color:var(--em); }
+.cv-note{ font-size:8.5pt; color:#94a3b8; margin-top:3mm; }
+.contents{ position:absolute; left:18mm; right:18mm; bottom:14mm; list-style:none; border-top:.75pt solid #334155; }
+.contents li{ display:flex; justify-content:space-between; gap:6mm; padding:2.6mm 0; border-bottom:.75pt solid #334155; font-size:10.5pt; color:#e2e8f0; }
+.contents i{ font-style:normal; font-weight:700; color:#fff; }
 
-/* ---------- formula page ---------- */
-.formula{ display:flex; align-items:center; gap:2.5mm; margin:5mm 0 5mm; padding:4mm;
-  background:var(--navy); border-radius:3.5mm; }
-.f-chip{ flex:1; text-align:center; background:var(--navy2); border:1px solid var(--navy3); color:#fff;
-  border-radius:2.5mm; padding:3mm 2mm; font-weight:700; font-size:9.6pt; }
-.f-chip small{ display:block; font-family:"JetBrains Mono",monospace; color:var(--em); font-size:7.5pt; margin-bottom:.5mm; }
-.f-op{ color:var(--em); font-weight:900; font-size:15pt; }
-.f-chip.f-res{ background:var(--em); border-color:var(--em); color:var(--navy); }
-.f-chip.f-res small{ color:var(--navy); }
-.hhc{ border:1.5px solid var(--em); border-radius:3.5mm; padding:5mm 5mm 3.5mm; background:var(--em-xl); }
-.hhc-title{ font-weight:800; color:var(--navy); font-size:12pt; margin-bottom:3.5mm; }
-.hhc-grid{ display:flex; align-items:stretch; gap:2mm; }
-.hhc-col{ flex:1; background:#fff; border:1px solid var(--line); border-radius:2.5mm; padding:3.5mm;
-  display:flex; flex-direction:column; }
-.hhc-time{ font-family:"JetBrains Mono",monospace; font-size:7.5pt; color:var(--em-d); font-weight:700; }
-.hhc-name{ font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:17pt; color:var(--navy);
-  line-height:1.1; margin-bottom:1.5mm; }
-.hhc-col p{ font-size:8.8pt; color:var(--slate); flex:1; }
-.hhc-kpi{ margin-top:2.5mm; background:var(--navy); color:#C4CFDD; border-radius:2mm; padding:2mm 2.5mm;
-  font-size:7.6pt; line-height:1.35; }
-.hhc-kpi span{ display:block; color:#fff; font-weight:700; font-size:8.4pt; }
-.hhc-kpi b{ display:block; color:var(--em); }
-.hhc-arrow{ align-self:center; color:var(--em-d); font-weight:900; font-size:16pt; }
-.hhc-note{ font-size:7.5pt; color:var(--slate); margin-top:2.5mm; }
-.two{ display:grid; grid-template-columns:1.12fr 1fr; gap:7mm; margin-top:6mm; }
-.steps{ list-style:none; display:grid; gap:2.5mm; }
-.steps li{ display:flex; gap:3mm; background:var(--bg); border-radius:2.5mm; padding:3mm 3.5mm; font-size:9pt; }
-.step-n{ flex:none; width:6.5mm; height:6.5mm; border-radius:50%; background:var(--em); color:#fff;
-  font-weight:800; display:flex; align-items:center; justify-content:center; font-size:8.5pt; }
-.legend{ width:100%; border-collapse:collapse; font-size:8.6pt; margin-bottom:3mm; }
-.legend td{ padding:1.6mm 0; border-bottom:1px solid var(--line); }
-.legend td:last-child{ color:var(--slate); text-align:right; }
-.rules{ background:var(--navy); color:#D5DEEA; border-radius:2.5mm; padding:3.5mm 4mm; }
-.rules-t{ color:var(--em); font-weight:800; font-size:8pt; letter-spacing:.12em; text-transform:uppercase; margin-bottom:1.5mm; }
-.rules ul{ list-style:none; display:grid; gap:1.4mm; font-size:8.6pt; }
-.rules b{ color:#fff; }
+/* ---------- page 2 ---------- */
+.eq{ margin:7mm 0 7mm; padding:5mm 0; border-top:1.5pt solid var(--ink); border-bottom:1.5pt solid var(--ink); }
+.eq-line{ font-stretch:110%; font-weight:800; font-size:17pt; line-height:1.2; letter-spacing:-.01em; }
+.eq-line i{ font-style:normal; color:var(--em-d); padding:0 1.5mm; }
+.eq-ex{ margin-top:2.5mm; font-size:10pt; color:var(--muted); }
+.eq-ex u{ text-decoration:none; border-bottom:1.5pt solid var(--em); color:var(--ink); }
+.hhc{ background:var(--navy); color:#e2e8f0; border-radius:2mm; padding:5mm 6mm 4mm; }
+.hhc h3{ color:#fff; }
+.hhc-cols{ display:grid; grid-template-columns:repeat(3,1fr); }
+.hhc-cols > div{ padding:0 5mm; border-left:.75pt solid #334155; }
+.hhc-cols > div:first-child{ padding-left:0; border-left:0; }
+.hhc-cols > div:last-child{ padding-right:0; }
+.hhc .t{ display:block; font-stretch:70%; font-weight:800; font-size:12pt; color:var(--em); }
+.hhc b{ display:block; font-stretch:116%; font-weight:900; font-size:17pt; color:#fff; line-height:1.1; margin-bottom:1.5mm; }
+.hhc p{ font-size:9pt; color:#cbd5e1; }
+.hhc .kpi{ margin-top:2.5mm; font-size:8.4pt; color:#94a3b8; }
+.hhc .kpi em{ font-style:normal; color:#fff; font-weight:700; }
+.hhc-note{ font-size:8pt; color:#94a3b8; margin-top:3.5mm; border-top:.75pt solid #334155; padding-top:2.5mm; }
+.two{ display:grid; grid-template-columns:1.1fr 1fr; gap:9mm; margin-top:8mm; }
+.qs{ list-style:none; counter-reset:q; }
+.qs li{ counter-increment:q; display:grid; grid-template-columns:8mm 1fr; padding:0 0 3.5mm; font-size:9.3pt; }
+.qs li::before{ content:counter(q); font-stretch:70%; font-weight:900; font-size:17pt; line-height:1; color:var(--em-d); }
+.legend{ width:100%; border-collapse:collapse; font-size:9pt; }
+.legend td{ padding:1.6mm 0; border-bottom:.75pt solid var(--rule); }
+.legend td:last-child{ text-align:right; color:var(--muted); }
+.rules{ list-style:none; font-size:9pt; }
+.rules li{ padding:0 0 2mm; }
 
 /* ---------- vault ---------- */
-.vhead{ background:var(--navy); color:#fff; padding:12mm 16mm 7mm; position:relative; overflow:hidden; }
-.vhead::after{ content:""; position:absolute; right:-25mm; top:-35mm; width:90mm; height:90mm; border-radius:50%;
-  background:radial-gradient(circle,rgba(16,185,129,.35),rgba(16,185,129,0) 65%); }
-.vhead h2{ font-family:"Inter Display","Inter",sans-serif; font-size:24pt; font-weight:900; line-height:1.1;
-  margin:1.5mm 0 1.5mm; letter-spacing:-.01em; }
-.vhead p{ color:#C4CFDD; font-size:9.6pt; max-width:160mm; }
-.page.vault{ display:flex; flex-direction:column; }
-.vbody{ flex:1; display:flex; flex-direction:column; padding:6mm 16mm 19mm; }
-.tip{ background:var(--em-xl); border:1px solid var(--em-l); border-left:1.4mm solid var(--em);
-  border-radius:2.5mm; padding:3.2mm 4.5mm; margin-bottom:5mm; }
-.tip-t{ font-weight:800; color:var(--em-d); font-size:8pt; letter-spacing:.12em; text-transform:uppercase;
-  display:flex; align-items:center; gap:2mm; margin-bottom:1.2mm; }
-.tip-ico{ font-size:10.5pt; letter-spacing:0; }
-.tip ul{ padding-left:4.5mm; display:grid; gap:.6mm; font-size:8.7pt; color:#1E293B; }
-.tip li::marker{ color:var(--em); }
-.hooks{ flex:1; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(5,1fr); gap:3.6mm; }
-.hook{ position:relative; border:1px solid var(--line); border-radius:3mm; padding:4mm 4mm 7mm 4mm;
-  display:flex; gap:3.2mm; background:#fff; box-shadow:0 1px 0 rgba(15,23,42,.04); }
-.hook::before{ content:""; position:absolute; left:0; top:4mm; bottom:4mm; width:.8mm; background:var(--em);
-  border-radius:0 1mm 1mm 0; }
-.hn{ flex:none; width:10.5mm; height:10.5mm; border-radius:2mm; background:var(--navy); color:var(--em);
-  font-family:"JetBrains Mono",monospace; font-weight:800; font-size:9.5pt; display:flex;
-  align-items:center; justify-content:center; }
-.hook p{ font-size:11pt; font-weight:500; line-height:1.42; color:var(--ink); }
-.tested{ position:absolute; right:3.5mm; bottom:2.4mm; font-size:6.8pt; color:#94A3B8; font-weight:600;
-  letter-spacing:.06em; text-transform:uppercase; display:flex; align-items:center; gap:1.2mm; }
-.tested i, .box{ display:inline-block; width:3mm; height:3mm; border:1.2px solid #94A3B8; border-radius:.6mm; flex:none; }
+.vh .range{ font-size:9.5pt; color:var(--muted); font-weight:600; }
+.vh h2{ font-stretch:116%; font-weight:900; font-size:25pt; line-height:1.05; letter-spacing:-.02em; margin:1mm 0 2.5mm; }
+.vh p{ font-size:10.4pt; color:#334155; max-width:150mm; }
+.tip{ margin-top:6mm; background:var(--paper); border-radius:2mm; padding:4mm 5mm 4.5mm; }
+.tip h3{ font-size:10pt; margin-bottom:2mm; }
+.tip-cols{ display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; }
+.tip-cols p{ font-size:8.8pt; color:#1e293b; line-height:1.42; }
+.tested-key{ margin:6mm 0 1mm; font-size:8.3pt; color:var(--muted); text-align:right; }
+.hooks{ list-style:none; display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; }
+.hooks li{ display:grid; grid-template-columns:11mm 1fr 6mm; column-gap:2mm; align-items:start;
+  padding:4.2mm 0 4.6mm; border-top:1.2pt solid var(--ink); min-height:31mm; }
+.hooks .n{ font-stretch:66%; font-weight:900; font-size:23pt; line-height:.9; color:var(--em-d); }
+.hooks p{ font-size:11pt; line-height:1.42; font-weight:500; }
+.tb{ display:inline-block; width:4.4mm; height:4.4mm; border:1.2pt solid var(--ink); border-radius:.8mm; margin-top:1mm; }
 
-/* ---------- final ---------- */
-.final{ padding-top:12mm; }
-.ctas{ display:grid; gap:2mm; }
-.cta{ display:flex; gap:3.5mm; align-items:center; border:1px solid var(--line); border-radius:2.5mm;
-  padding:2mm 4mm; }
-.cta-n{ flex:none; width:7mm; height:7mm; border-radius:50%; background:var(--em); color:#fff; font-weight:800;
-  display:flex; align-items:center; justify-content:center; font-size:8.5pt; }
-.cta-name{ font-weight:800; color:var(--navy); font-size:9.4pt; }
-.cta p{ font-size:9pt; color:var(--slate); }
-.days{ display:grid; grid-template-columns:1fr 1fr; gap:2.6mm; }
-.day{ border:1px solid var(--line); border-radius:2.5mm; padding:2.3mm 3.5mm; background:#fff; }
-.day-h{ font-weight:800; color:var(--navy); font-size:9.2pt; display:flex; align-items:center; gap:2mm; margin-bottom:1.3mm; }
-.day-h span{ background:var(--navy); color:var(--em); font-family:"JetBrains Mono",monospace; font-size:7pt;
-  padding:.6mm 1.8mm; border-radius:1mm; }
-.day ul{ list-style:none; display:grid; gap:1mm; }
-.day li{ display:flex; gap:2mm; font-size:8.3pt; color:#1E293B; line-height:1.35; }
-.day li .box{ margin-top:.5mm; border-color:var(--em-d); }
-.day.done{ background:var(--em-xl); border-color:var(--em-l); }
-.day.done .day-h span{ background:var(--em); color:var(--navy); }
-.lines{ display:grid; grid-template-columns:repeat(3,1fr); gap:3mm; margin-top:2.5mm; }
-.lines div{ border-bottom:1.2px solid var(--em-d); font-size:7.5pt; color:var(--em-d); font-weight:700; padding-bottom:3mm; }
-.closer{ margin-top:4mm; background:var(--navy); color:#D5DEEA; border-radius:3.5mm; padding:4.5mm 6mm;
-  display:flex; justify-content:space-between; align-items:center; gap:5mm; font-size:10pt; }
-.closer b{ color:var(--em); font-size:13pt; white-space:nowrap; }
+/* ---------- final page ---------- */
+.ctas{ list-style:none; display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; }
+.ctas li{ padding:2.8mm 0 3mm; border-top:.75pt solid var(--rule); }
+.ctas li:first-child{ grid-column:1 / -1; }
+.ctas b{ display:block; font-size:10pt; }
+.ctas p{ font-size:9.4pt; color:#334155; }
+.days{ list-style:none; display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; }
+.days > li{ padding:2.6mm 0 3mm; border-top:1.2pt solid var(--ink); }
+.dh{ font-weight:800; font-size:10pt; display:flex; gap:2.5mm; align-items:baseline; margin-bottom:1.5mm; }
+.dh span{ font-stretch:70%; font-weight:900; font-size:12pt; color:var(--em-d); min-width:11mm; }
+.days ul{ list-style:none; }
+.days ul li{ display:grid; grid-template-columns:6.5mm 1fr; font-size:8.8pt; line-height:1.35; padding:.8mm 0; }
+.days ul .tb{ margin-top:.2mm; border-color:var(--em-d); }
+.days .win{ background:var(--em-l); border-top-color:var(--em-d); padding:2.6mm 3mm 3mm; }
+.lines{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin-top:4mm; }
+.lines span{ border-bottom:1pt solid var(--em-d); font-size:8pt; color:#166534; padding-bottom:5mm; }
+.closer{ margin-top:6mm; background:var(--navy); color:#cbd5e1; border-radius:2mm; padding:5mm 6mm; font-size:10.5pt; }
+.closer b{ color:#fff; font-stretch:110%; font-weight:800; }
 """
 
 

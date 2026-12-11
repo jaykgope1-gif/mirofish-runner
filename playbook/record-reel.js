@@ -40,6 +40,10 @@ at(9.8, { click: '.calc-btn', submit: true, check: 'gain' });
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   await page.goto(URL, { waitUntil: 'networkidle' });
+  const font = fs.readFileSync(path.join(__dirname, 'fonts', 'archivo.woff2')).toString('base64');
+  await page.addStyleTag({ content: `@font-face{font-family:"Archivo AMP";src:url(data:font/woff2;base64,${font}) format("woff2");font-weight:100 900;font-stretch:62% 125%;}` });
+  // load the caption font before the overlay measures caption widths
+  await page.evaluate(() => document.fonts.load('900 84px "Archivo AMP"'));
   await page.addScriptTag({ path: path.join(__dirname, 'reel-overlay.js') });
   await page.evaluate(() => document.fonts.ready);
 

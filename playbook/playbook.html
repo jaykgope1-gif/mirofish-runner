@@ -5,411 +5,286 @@
 <title>The 50 Viral Ad Hooks Playbook: How to Double Your ROAS Without Increasing Ad Spend</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
+@font-face{ font-family:"Archivo AMP"; src:url("fonts/archivo.woff2") format("woff2"); font-weight:100 900; font-stretch:62% 125%; }
 :root{
-  --navy:#0B1B33; --navy2:#13294B; --navy3:#1E3A64;
-  --em:#10B981; --em-d:#047857; --em-l:#D1FAE5; --em-xl:#ECFDF5;
-  --ink:#0F172A; --slate:#475569; --line:#E2E8F0; --bg:#F5F7FA; --rose:#F43F5E;
+  --navy:#0f172a; --navy-2:#1e293b; --ink:#0f172a; --muted:#475569; --rule:#cbd5e1; --paper:#eef2f6;
+  --em:#22c55e; --em-d:#15803d; --em-l:#dcfce7; --red:#f87171; --red-d:#b91c1c;
 }
 @page{ size:A4; margin:0; }
 *{ box-sizing:border-box; margin:0; padding:0; }
 html{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-body{ font-family:"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif; color:var(--ink);
-  background:#CBD5E1; font-size:9.6pt; line-height:1.45; -webkit-font-smoothing:antialiased; }
+body{ font-family:"Archivo AMP","Segoe UI",Arial,sans-serif; color:var(--ink); background:#cbd5e1;
+  font-size:10pt; line-height:1.45; font-variant-numeric:tabular-nums; }
 .page{ width:210mm; height:297mm; margin:10mm auto; background:#fff; position:relative; overflow:hidden;
-  break-after:page; page-break-after:always; box-shadow:0 10px 30px rgba(15,23,42,.25); }
+  padding:17mm 18mm 0; break-after:page; page-break-after:always; }
 .page:last-child{ break-after:auto; page-break-after:auto; }
-@media print{ body{ background:#fff; } .page{ margin:0; box-shadow:none; } }
-.card{ break-inside:avoid; page-break-inside:avoid; }
+@media print{ body{ background:#fff; } .page{ margin:0; } }
+li, tr, .hhc, .eq, .tip{ break-inside:avoid; }
 b{ font-weight:700; }
-.ph{ background:var(--em-l); color:var(--em-d); font-weight:600; border-radius:1.2mm; padding:0 .6mm;
-  white-space:nowrap; }
+.ph{ background:var(--em-l); color:#166534; font-weight:600; border-radius:1mm; padding:0 .5mm; white-space:nowrap; }
 
-/* ---------- shared ---------- */
-.inner{ padding:15mm 16mm 0; }
-.eyebrow{ font-size:7.8pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--em-d); }
-.eyebrow.light{ color:var(--em); }
-.h2{ font-family:"Inter Display","Inter",sans-serif; font-size:23pt; line-height:1.1; font-weight:800;
-  color:var(--navy); margin:1.5mm 0 3mm; letter-spacing:-.01em; }
-.h2.mt{ margin-top:5mm; }
-.h3{ font-size:11.5pt; font-weight:800; color:var(--navy); margin-bottom:3mm; }
-.lead{ color:var(--slate); font-size:10pt; max-width:165mm; }
-.lead.sm{ font-size:9.2pt; margin-top:-1.5mm; margin-bottom:3.5mm; }
-.foot{ position:absolute; left:16mm; right:16mm; bottom:8mm; display:flex; justify-content:space-between;
-  align-items:center; font-size:7.5pt; color:#94A3B8; border-top:1px solid var(--line); padding-top:2.5mm; }
-.pno{ font-family:"JetBrains Mono",monospace; font-weight:700; color:var(--em-d); }
+.foot{ position:absolute; left:18mm; right:18mm; bottom:9mm; display:flex; justify-content:space-between;
+  font-size:8pt; color:#64748b; border-top:.75pt solid var(--rule); padding-top:2.5mm; }
+.foot span:last-child{ font-weight:700; color:var(--ink); }
+
+h2.pt{ font-stretch:116%; font-weight:900; font-size:24pt; line-height:1.05; letter-spacing:-.02em; margin-bottom:4mm; }
+h2.pt.mt{ margin-top:8mm; }
+h3{ font-stretch:108%; font-weight:800; font-size:11.5pt; margin-bottom:3mm; }
+h3.mt{ margin-top:6mm; }
+.lead{ font-size:10.6pt; color:#334155; max-width:160mm; }
+.lead.sm{ font-size:9.6pt; margin:-2mm 0 4mm; }
 
 /* ---------- cover ---------- */
-.cover{ background:var(--navy); color:#fff; }
-.cover::before{ content:""; position:absolute; inset:0;
-  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
-                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-  background-size:12mm 12mm; }
-.cover-glow{ position:absolute; width:170mm; height:170mm; right:-60mm; top:-50mm; border-radius:50%;
-  background:radial-gradient(circle,rgba(16,185,129,.38),rgba(16,185,129,0) 65%); }
-.cover-inner{ position:relative; padding:17mm 18mm 0; height:100%; }
-.cover-top{ display:flex; align-items:center; gap:4mm; }
-.badge{ background:var(--em); color:var(--navy); font-weight:800; font-size:8.5pt; letter-spacing:.1em;
-  text-transform:uppercase; padding:1.6mm 3.6mm; border-radius:10mm; }
-.cover-kicker{ font-size:8.5pt; color:#A7B4C8; letter-spacing:.04em; }
-.cover h1{ font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:47pt; line-height:.98;
-  letter-spacing:-.025em; margin:10mm 0 5mm; }
-.cover h1 em{ font-style:normal; color:var(--em); }
-.cover-sub{ font-size:15pt; line-height:1.3; color:#D5DEEA; font-weight:500; max-width:150mm;
-  border-left:1.2mm solid var(--em); padding-left:4mm; }
-.mock{ background:#fff; color:var(--ink); border-radius:4mm; margin-top:10mm; padding:6mm 7mm 4.5mm;
-  box-shadow:0 18px 40px rgba(0,0,0,.45); }
-.mock-head{ display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:3.5mm; }
-.mock-eyebrow{ font-size:7.2pt; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--em-d); }
-.mock-title{ font-size:13pt; font-weight:800; color:var(--navy); }
-.mock-roas{ text-align:right; background:var(--em-xl); border:1px solid var(--em-l); border-radius:2.5mm; padding:1.5mm 3mm; }
-.mock-roas span{ display:block; font-size:6.8pt; font-weight:700; letter-spacing:.12em; color:var(--em-d); }
-.mock-roas b{ font-size:11pt; color:var(--navy); }
-.mock-table{ width:100%; border-collapse:collapse; font-size:9.2pt; }
-.mock-table th{ font-size:7.5pt; text-transform:uppercase; letter-spacing:.08em; color:var(--slate);
-  text-align:right; padding:1.5mm 3mm; border-bottom:2px solid var(--line); }
-.mock-table th.win{ color:var(--em-d); }
-.mock-table td{ padding:1.45mm 3mm; border-bottom:1px solid var(--line); text-align:right;
-  font-family:"JetBrains Mono",monospace; font-size:8.8pt; }
-.mock-table td:first-child{ text-align:left; font-family:"Inter",sans-serif; color:var(--slate); font-size:9pt; }
-.mock-table td.win{ background:var(--em-xl); font-weight:700; color:var(--navy); }
-.mock-table tr.hl td{ font-weight:700; color:var(--navy); }
-.mock-table tr.net td{ border-bottom:none; font-weight:800; font-size:10.5pt; color:var(--navy); padding-top:2.2mm; }
-.mock-table td.loss{ color:var(--rose); }
-.mock-table td.gain{ color:#fff; background:var(--em); }
-.bars{ margin-top:4mm; display:grid; gap:2mm; }
-.bar-row{ display:flex; align-items:center; gap:3mm; }
-.bar-lbl{ width:16mm; font-size:7.8pt; font-weight:700; color:var(--slate); }
-.bar-track{ position:relative; flex:1; height:6.5mm; background:var(--bg); border-radius:1.5mm; }
-.axis{ position:absolute; left:40%; top:-1mm; bottom:-1mm; width:.5mm; background:#94A3B8; }
-.bar{ position:absolute; top:0; bottom:0; border-radius:1.5mm; display:flex; align-items:center;
-  font-size:8pt; color:#fff; padding:0 2mm; }
-.bar.neg{ right:60%; background:var(--rose); justify-content:flex-start; }
-.bar.pos{ left:40%; background:var(--em); justify-content:flex-end; }
-.mock-note{ margin-top:2.5mm; font-size:7pt; color:#94A3B8; }
-.toc{ margin-top:8mm; display:grid; gap:2.2mm; }
-.toc div{ display:flex; align-items:center; gap:3.5mm; font-size:10pt; color:#D5DEEA; font-weight:500; }
-.toc span{ font-family:"JetBrains Mono",monospace; color:var(--em); font-weight:800; font-size:9pt;
-  border:1px solid rgba(16,185,129,.5); border-radius:1.2mm; padding:.4mm 1.6mm; }
-.cover-stats{ position:absolute; left:18mm; right:18mm; bottom:14mm; display:grid;
-  grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(255,255,255,.16); padding-top:5mm; }
-.cover-stats div{ display:flex; align-items:center; gap:2.5mm; }
-.cover-stats b{ font-family:"Inter Display","Inter",sans-serif; font-size:23pt; color:var(--em); font-weight:900; }
-.cover-stats span{ font-size:7.8pt; line-height:1.25; color:#C4CFDD; }
+.cover{ background:var(--navy); color:#fff; padding:16mm 18mm 0; }
+.cv-top{ display:flex; justify-content:space-between; align-items:center; }
+.mark{ font-stretch:118%; font-weight:800; font-size:12pt; letter-spacing:-.01em; }
+.mark b{ color:#38bdf8; font-weight:800; }
+.edition{ background:var(--em); color:#052e16; font-weight:800; font-size:9pt; padding:1.6mm 3mm; border-radius:1mm; }
+.cover h1{ font-stretch:120%; font-weight:900; font-size:60pt; line-height:.93; letter-spacing:-.03em; margin:20mm 0 7mm; max-width:176mm; }
+.cv-sub{ font-size:16pt; line-height:1.3; color:#cbd5e1; max-width:150mm; }
+.cv-sum{ margin-top:18mm; border-top:1.5pt solid #fff; padding-top:4mm; }
+.cv-sum h2{ font-stretch:110%; font-weight:800; font-size:13pt; margin-bottom:2mm; }
+.cv-sum table{ width:100%; border-collapse:collapse; }
+.cv-sum th, .cv-sum td{ padding:2mm 0; border-bottom:.75pt solid #334155; text-align:right; font-size:10.5pt; }
+.cv-sum th{ color:#94a3b8; font-weight:600; font-size:9.5pt; }
+.cv-sum td:first-child{ text-align:left; color:#94a3b8; }
+.cv-sum td + td, .cv-sum th + th{ width:28%; padding-left:4mm; }
+.cv-sum tr.hl td{ color:#fff; font-weight:700; }
+.cv-sum tr.hl td:first-child{ color:#fff; font-weight:400; }
+.cv-sum tr.net td{ border-bottom:0; padding-top:4mm; vertical-align:bottom; }
+.cv-sum tr.net td:first-child{ color:#fff; font-weight:700; font-size:11pt; }
+.fig{ display:block; font-stretch:68%; font-weight:900; font-size:50pt; line-height:.9; letter-spacing:-.01em; }
+.fig.loss{ color:var(--red); } .fig.gain{ color:var(--em); }
+.cv-note{ font-size:8.5pt; color:#94a3b8; margin-top:3mm; }
+.contents{ position:absolute; left:18mm; right:18mm; bottom:14mm; list-style:none; border-top:.75pt solid #334155; }
+.contents li{ display:flex; justify-content:space-between; gap:6mm; padding:2.6mm 0; border-bottom:.75pt solid #334155; font-size:10.5pt; color:#e2e8f0; }
+.contents i{ font-style:normal; font-weight:700; color:#fff; }
 
-/* ---------- formula page ---------- */
-.formula{ display:flex; align-items:center; gap:2.5mm; margin:5mm 0 5mm; padding:4mm;
-  background:var(--navy); border-radius:3.5mm; }
-.f-chip{ flex:1; text-align:center; background:var(--navy2); border:1px solid var(--navy3); color:#fff;
-  border-radius:2.5mm; padding:3mm 2mm; font-weight:700; font-size:9.6pt; }
-.f-chip small{ display:block; font-family:"JetBrains Mono",monospace; color:var(--em); font-size:7.5pt; margin-bottom:.5mm; }
-.f-op{ color:var(--em); font-weight:900; font-size:15pt; }
-.f-chip.f-res{ background:var(--em); border-color:var(--em); color:var(--navy); }
-.f-chip.f-res small{ color:var(--navy); }
-.hhc{ border:1.5px solid var(--em); border-radius:3.5mm; padding:5mm 5mm 3.5mm; background:var(--em-xl); }
-.hhc-title{ font-weight:800; color:var(--navy); font-size:12pt; margin-bottom:3.5mm; }
-.hhc-grid{ display:flex; align-items:stretch; gap:2mm; }
-.hhc-col{ flex:1; background:#fff; border:1px solid var(--line); border-radius:2.5mm; padding:3.5mm;
-  display:flex; flex-direction:column; }
-.hhc-time{ font-family:"JetBrains Mono",monospace; font-size:7.5pt; color:var(--em-d); font-weight:700; }
-.hhc-name{ font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:17pt; color:var(--navy);
-  line-height:1.1; margin-bottom:1.5mm; }
-.hhc-col p{ font-size:8.8pt; color:var(--slate); flex:1; }
-.hhc-kpi{ margin-top:2.5mm; background:var(--navy); color:#C4CFDD; border-radius:2mm; padding:2mm 2.5mm;
-  font-size:7.6pt; line-height:1.35; }
-.hhc-kpi span{ display:block; color:#fff; font-weight:700; font-size:8.4pt; }
-.hhc-kpi b{ display:block; color:var(--em); }
-.hhc-arrow{ align-self:center; color:var(--em-d); font-weight:900; font-size:16pt; }
-.hhc-note{ font-size:7.5pt; color:var(--slate); margin-top:2.5mm; }
-.two{ display:grid; grid-template-columns:1.12fr 1fr; gap:7mm; margin-top:6mm; }
-.steps{ list-style:none; display:grid; gap:2.5mm; }
-.steps li{ display:flex; gap:3mm; background:var(--bg); border-radius:2.5mm; padding:3mm 3.5mm; font-size:9pt; }
-.step-n{ flex:none; width:6.5mm; height:6.5mm; border-radius:50%; background:var(--em); color:#fff;
-  font-weight:800; display:flex; align-items:center; justify-content:center; font-size:8.5pt; }
-.legend{ width:100%; border-collapse:collapse; font-size:8.6pt; margin-bottom:3mm; }
-.legend td{ padding:1.6mm 0; border-bottom:1px solid var(--line); }
-.legend td:last-child{ color:var(--slate); text-align:right; }
-.rules{ background:var(--navy); color:#D5DEEA; border-radius:2.5mm; padding:3.5mm 4mm; }
-.rules-t{ color:var(--em); font-weight:800; font-size:8pt; letter-spacing:.12em; text-transform:uppercase; margin-bottom:1.5mm; }
-.rules ul{ list-style:none; display:grid; gap:1.4mm; font-size:8.6pt; }
-.rules b{ color:#fff; }
+/* ---------- page 2 ---------- */
+.eq{ margin:7mm 0 7mm; padding:5mm 0; border-top:1.5pt solid var(--ink); border-bottom:1.5pt solid var(--ink); }
+.eq-line{ font-stretch:110%; font-weight:800; font-size:17pt; line-height:1.2; letter-spacing:-.01em; }
+.eq-line i{ font-style:normal; color:var(--em-d); padding:0 1.5mm; }
+.eq-ex{ margin-top:2.5mm; font-size:10pt; color:var(--muted); }
+.eq-ex u{ text-decoration:none; border-bottom:1.5pt solid var(--em); color:var(--ink); }
+.hhc{ background:var(--navy); color:#e2e8f0; border-radius:2mm; padding:5mm 6mm 4mm; }
+.hhc h3{ color:#fff; }
+.hhc-cols{ display:grid; grid-template-columns:repeat(3,1fr); }
+.hhc-cols > div{ padding:0 5mm; border-left:.75pt solid #334155; }
+.hhc-cols > div:first-child{ padding-left:0; border-left:0; }
+.hhc-cols > div:last-child{ padding-right:0; }
+.hhc .t{ display:block; font-stretch:70%; font-weight:800; font-size:12pt; color:var(--em); }
+.hhc b{ display:block; font-stretch:116%; font-weight:900; font-size:17pt; color:#fff; line-height:1.1; margin-bottom:1.5mm; }
+.hhc p{ font-size:9pt; color:#cbd5e1; }
+.hhc .kpi{ margin-top:2.5mm; font-size:8.4pt; color:#94a3b8; }
+.hhc .kpi em{ font-style:normal; color:#fff; font-weight:700; }
+.hhc-note{ font-size:8pt; color:#94a3b8; margin-top:3.5mm; border-top:.75pt solid #334155; padding-top:2.5mm; }
+.two{ display:grid; grid-template-columns:1.1fr 1fr; gap:9mm; margin-top:8mm; }
+.qs{ list-style:none; counter-reset:q; }
+.qs li{ counter-increment:q; display:grid; grid-template-columns:8mm 1fr; padding:0 0 3.5mm; font-size:9.3pt; }
+.qs li::before{ content:counter(q); font-stretch:70%; font-weight:900; font-size:17pt; line-height:1; color:var(--em-d); }
+.legend{ width:100%; border-collapse:collapse; font-size:9pt; }
+.legend td{ padding:1.6mm 0; border-bottom:.75pt solid var(--rule); }
+.legend td:last-child{ text-align:right; color:var(--muted); }
+.rules{ list-style:none; font-size:9pt; }
+.rules li{ padding:0 0 2mm; }
 
 /* ---------- vault ---------- */
-.vhead{ background:var(--navy); color:#fff; padding:12mm 16mm 7mm; position:relative; overflow:hidden; }
-.vhead::after{ content:""; position:absolute; right:-25mm; top:-35mm; width:90mm; height:90mm; border-radius:50%;
-  background:radial-gradient(circle,rgba(16,185,129,.35),rgba(16,185,129,0) 65%); }
-.vhead h2{ font-family:"Inter Display","Inter",sans-serif; font-size:24pt; font-weight:900; line-height:1.1;
-  margin:1.5mm 0 1.5mm; letter-spacing:-.01em; }
-.vhead p{ color:#C4CFDD; font-size:9.6pt; max-width:160mm; }
-.page.vault{ display:flex; flex-direction:column; }
-.vbody{ flex:1; display:flex; flex-direction:column; padding:6mm 16mm 19mm; }
-.tip{ background:var(--em-xl); border:1px solid var(--em-l); border-left:1.4mm solid var(--em);
-  border-radius:2.5mm; padding:3.2mm 4.5mm; margin-bottom:5mm; }
-.tip-t{ font-weight:800; color:var(--em-d); font-size:8pt; letter-spacing:.12em; text-transform:uppercase;
-  display:flex; align-items:center; gap:2mm; margin-bottom:1.2mm; }
-.tip-ico{ font-size:10.5pt; letter-spacing:0; }
-.tip ul{ padding-left:4.5mm; display:grid; gap:.6mm; font-size:8.7pt; color:#1E293B; }
-.tip li::marker{ color:var(--em); }
-.hooks{ flex:1; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(5,1fr); gap:3.6mm; }
-.hook{ position:relative; border:1px solid var(--line); border-radius:3mm; padding:4mm 4mm 7mm 4mm;
-  display:flex; gap:3.2mm; background:#fff; box-shadow:0 1px 0 rgba(15,23,42,.04); }
-.hook::before{ content:""; position:absolute; left:0; top:4mm; bottom:4mm; width:.8mm; background:var(--em);
-  border-radius:0 1mm 1mm 0; }
-.hn{ flex:none; width:10.5mm; height:10.5mm; border-radius:2mm; background:var(--navy); color:var(--em);
-  font-family:"JetBrains Mono",monospace; font-weight:800; font-size:9.5pt; display:flex;
-  align-items:center; justify-content:center; }
-.hook p{ font-size:11pt; font-weight:500; line-height:1.42; color:var(--ink); }
-.tested{ position:absolute; right:3.5mm; bottom:2.4mm; font-size:6.8pt; color:#94A3B8; font-weight:600;
-  letter-spacing:.06em; text-transform:uppercase; display:flex; align-items:center; gap:1.2mm; }
-.tested i, .box{ display:inline-block; width:3mm; height:3mm; border:1.2px solid #94A3B8; border-radius:.6mm; flex:none; }
+.vh .range{ font-size:9.5pt; color:var(--muted); font-weight:600; }
+.vh h2{ font-stretch:116%; font-weight:900; font-size:25pt; line-height:1.05; letter-spacing:-.02em; margin:1mm 0 2.5mm; }
+.vh p{ font-size:10.4pt; color:#334155; max-width:150mm; }
+.tip{ margin-top:6mm; background:var(--paper); border-radius:2mm; padding:4mm 5mm 4.5mm; }
+.tip h3{ font-size:10pt; margin-bottom:2mm; }
+.tip-cols{ display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; }
+.tip-cols p{ font-size:8.8pt; color:#1e293b; line-height:1.42; }
+.tested-key{ margin:6mm 0 1mm; font-size:8.3pt; color:var(--muted); text-align:right; }
+.hooks{ list-style:none; display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; }
+.hooks li{ display:grid; grid-template-columns:11mm 1fr 6mm; column-gap:2mm; align-items:start;
+  padding:4.2mm 0 4.6mm; border-top:1.2pt solid var(--ink); min-height:31mm; }
+.hooks .n{ font-stretch:66%; font-weight:900; font-size:23pt; line-height:.9; color:var(--em-d); }
+.hooks p{ font-size:11pt; line-height:1.42; font-weight:500; }
+.tb{ display:inline-block; width:4.4mm; height:4.4mm; border:1.2pt solid var(--ink); border-radius:.8mm; margin-top:1mm; }
 
-/* ---------- final ---------- */
-.final{ padding-top:12mm; }
-.ctas{ display:grid; gap:2mm; }
-.cta{ display:flex; gap:3.5mm; align-items:center; border:1px solid var(--line); border-radius:2.5mm;
-  padding:2mm 4mm; }
-.cta-n{ flex:none; width:7mm; height:7mm; border-radius:50%; background:var(--em); color:#fff; font-weight:800;
-  display:flex; align-items:center; justify-content:center; font-size:8.5pt; }
-.cta-name{ font-weight:800; color:var(--navy); font-size:9.4pt; }
-.cta p{ font-size:9pt; color:var(--slate); }
-.days{ display:grid; grid-template-columns:1fr 1fr; gap:2.6mm; }
-.day{ border:1px solid var(--line); border-radius:2.5mm; padding:2.3mm 3.5mm; background:#fff; }
-.day-h{ font-weight:800; color:var(--navy); font-size:9.2pt; display:flex; align-items:center; gap:2mm; margin-bottom:1.3mm; }
-.day-h span{ background:var(--navy); color:var(--em); font-family:"JetBrains Mono",monospace; font-size:7pt;
-  padding:.6mm 1.8mm; border-radius:1mm; }
-.day ul{ list-style:none; display:grid; gap:1mm; }
-.day li{ display:flex; gap:2mm; font-size:8.3pt; color:#1E293B; line-height:1.35; }
-.day li .box{ margin-top:.5mm; border-color:var(--em-d); }
-.day.done{ background:var(--em-xl); border-color:var(--em-l); }
-.day.done .day-h span{ background:var(--em); color:var(--navy); }
-.lines{ display:grid; grid-template-columns:repeat(3,1fr); gap:3mm; margin-top:2.5mm; }
-.lines div{ border-bottom:1.2px solid var(--em-d); font-size:7.5pt; color:var(--em-d); font-weight:700; padding-bottom:3mm; }
-.closer{ margin-top:4mm; background:var(--navy); color:#D5DEEA; border-radius:3.5mm; padding:4.5mm 6mm;
-  display:flex; justify-content:space-between; align-items:center; gap:5mm; font-size:10pt; }
-.closer b{ color:var(--em); font-size:13pt; white-space:nowrap; }
+/* ---------- final page ---------- */
+.ctas{ list-style:none; display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; }
+.ctas li{ padding:2.8mm 0 3mm; border-top:.75pt solid var(--rule); }
+.ctas li:first-child{ grid-column:1 / -1; }
+.ctas b{ display:block; font-size:10pt; }
+.ctas p{ font-size:9.4pt; color:#334155; }
+.days{ list-style:none; display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; }
+.days > li{ padding:2.6mm 0 3mm; border-top:1.2pt solid var(--ink); }
+.dh{ font-weight:800; font-size:10pt; display:flex; gap:2.5mm; align-items:baseline; margin-bottom:1.5mm; }
+.dh span{ font-stretch:70%; font-weight:900; font-size:12pt; color:var(--em-d); min-width:11mm; }
+.days ul{ list-style:none; }
+.days ul li{ display:grid; grid-template-columns:6.5mm 1fr; font-size:8.8pt; line-height:1.35; padding:.8mm 0; }
+.days ul .tb{ margin-top:.2mm; border-color:var(--em-d); }
+.days .win{ background:var(--em-l); border-top-color:var(--em-d); padding:2.6mm 3mm 3mm; }
+.lines{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin-top:4mm; }
+.lines span{ border-bottom:1pt solid var(--em-d); font-size:8pt; color:#166534; padding-bottom:5mm; }
+.closer{ margin-top:6mm; background:var(--navy); color:#cbd5e1; border-radius:2mm; padding:5mm 6mm; font-size:10.5pt; }
+.closer b{ color:#fff; font-stretch:110%; font-weight:800; }
 </style>
 </head>
 <body>
 
 <section class="page cover">
-  <div class="cover-glow"></div>
-  <div class="cover-inner">
-    <div class="cover-top">
-      <span class="badge">2026 Edition</span>
-      <span class="cover-kicker">Copy-and-paste swipe file for paid social</span>
-    </div>
-    <h1>The <em>50</em> Viral<br>Ad Hooks<br>Playbook</h1>
-    <p class="cover-sub">How to Double Your ROAS Without Increasing Ad Spend</p>
+  <div class="cv-top"><span class="mark">AdMath<b>Pro</b></span><span class="edition">2026 Edition</span></div>
+  <h1>The 50 Viral Ad Hooks Playbook</h1>
+  <p class="cv-sub">How to Double Your ROAS Without Increasing Ad Spend</p>
 
-    <div class="mock card">
-      <div class="mock-head">
-        <div>
-          <div class="mock-eyebrow">The maths behind the promise</div>
-          <div class="mock-title">Same $640 ad spend. Different hook.</div>
-        </div>
-        <div class="mock-roas"><span>ROAS</span><b>1.25x → 3.13x</b></div>
-      </div>
-      <table class="mock-table">
-        <thead><tr><th></th><th>Weak hook</th><th class="win">Winning hook</th></tr></thead>
-        <tbody>
-          <tr><td>Ad spend</td><td>$640</td><td class="win">$640</td></tr>
-          <tr><td>Link clicks</td><td>1,000</td><td class="win">1,000</td></tr>
-          <tr class="hl"><td>Conversion rate</td><td>1.0%</td><td class="win">2.5%</td></tr>
-          <tr><td>Sales at $80</td><td>10</td><td class="win">25</td></tr>
-          <tr><td>Gross profit ($40 / sale)</td><td>$400</td><td class="win">$1,000</td></tr>
-          <tr class="net"><td>Net result</td><td class="loss">−$240</td><td class="gain">+$360</td></tr>
-        </tbody>
+  <div class="cv-sum">
+    <h2>Same $640 ad spend. Different hook.</h2>
+    <table>
+      <thead><tr><td></td><th>Weak hook</th><th>Winning hook</th></tr></thead>
+      <tbody>
+        <tr><td>Ad spend</td><td>$640</td><td>$640</td></tr>
+        <tr><td>Link clicks</td><td>1,000</td><td>1,000</td></tr>
+        <tr class="hl"><td>Conversion rate</td><td>1.0%</td><td>2.5%</td></tr>
+        <tr><td>Sales at $80</td><td>10</td><td>25</td></tr>
+        <tr><td>Gross profit at $40 a sale</td><td>$400</td><td>$1,000</td></tr>
+        <tr class="net"><td>Net result</td><td><span class="fig loss">−$240</span></td><td><span class="fig gain">+$360</span></td></tr>
+      </tbody>
+    </table>
+    <p class="cv-note">ROAS goes from 1.25x to 3.13x on the same budget. An illustrative example, not a promise of results.</p>
+  </div>
+
+  <ol class="contents">
+    <li><span>The 3-second hook formula and quick-start testing cheat sheet</span><i>2</i></li>
+    <li><span>The hook vault: 50 copy-and-paste hooks in 5 categories</span><i>3</i></li>
+    <li><span>CTA templates and the 7-day ad testing checklist</span><i>8</i></li>
+  </ol>
+</section>
+<section class="page">
+  <h2 class="pt">The 3-Second Hook Formula</h2>
+  <p class="lead">Most people decide in under three seconds whether to keep watching. The hook is the only part of your ad
+    everyone sees, so it does most of the work. A better hook lifts your conversion rate on the same budget, and that is how
+    ROAS doubles without spending more.</p>
+
+  <div class="eq">
+    <p class="eq-line">Pattern interrupt <i>+</i> who it’s for <i>+</i> specific outcome <i>=</i> a scroll-stop</p>
+    <p class="eq-ex">Hook 16 in the vault does all three: “<u>Stop boosting posts</u>—here is why your
+      <u>[Product]</u> ads <u>aren’t converting</u>.”</p>
+  </div>
+
+  <div class="hhc">
+    <h3>The Hook → Hold → Click framework</h3>
+    <div class="hhc-cols">
+      <div><span class="t">0–3 s</span><b>Hook</b><p>Stop the scroll. One bold line on screen, one unexpected visual, no logo.</p>
+        <p class="kpi"><em>Hook rate</em> = 3-second plays ÷ impressions. Aim for 25% or more.</p></div>
+      <div><span class="t">3–15 s</span><b>Hold</b><p>Deliver on the hook fast. Show the product working, prove the claim, stick to one idea.</p>
+        <p class="kpi"><em>Hold rate</em> = ThruPlays ÷ impressions. Aim for 10% or more.</p></div>
+      <div><span class="t">last 3 s</span><b>Click</b><p>Say exactly what to do next and why now. Use a CTA template from page 8.</p>
+        <p class="kpi"><em>Link CTR</em> = link clicks ÷ impressions. Aim for 1% or more.</p></div>
+    </div>
+    <p class="hhc-note">These are starting points. Your own account’s averages are the real numbers to beat.</p>
+  </div>
+
+  <div class="two">
+    <div>
+      <h3>Quick-start testing cheat sheet</h3>
+      <ol class="qs"><li><p>Test 10 hooks on TikTok/Reels first using free tools like Meta’s Ad Library or Facebook Ads Manager to avoid wasting budget.</p></li><li><p>Use A/B testing for 3–5 variations of the same hook (e.g., “How to <span class="ph">[Product]</span> in 5 mins” vs. “Why <span class="ph">[Target Audience]</span> are obsessed with <span class="ph">[Product]</span>”).</p></li><li><p>Leverage existing followers by repurposing your best-performing posts into ad copy (e.g., turn a Reels video into a carousel ad with a hook like “This <span class="ph">[Product]</span> trick saved me $500”).</p></li></ol>
+    </div>
+    <div>
+      <h3>How to fill the brackets</h3>
+      <table class="legend">
+        <tr><td><span class="ph">[Target Audience]</span></td><td>first-time Shopify sellers</td></tr>
+        <tr><td><span class="ph">[Product]</span></td><td>your vitamin C serum</td></tr>
+        <tr><td><span class="ph">[specific result]</span></td><td>clearer skin in 14 days</td></tr>
+        <tr><td><span class="ph">[specific problem]</span></td><td>dull, tired-looking skin</td></tr>
+        <tr><td><span class="ph">[X]</span> and <span class="ph">[Y]</span></td><td>real numbers only</td></tr>
       </table>
-      <div class="bars">
-        <div class="bar-row"><span class="bar-lbl">1.0% CR</span>
-          <div class="bar-track"><div class="axis"></div><div class="bar neg" style="width:30%"><b>−$240</b></div></div></div>
-        <div class="bar-row"><span class="bar-lbl">2.5% CR</span>
-          <div class="bar-track"><div class="axis"></div><div class="bar pos" style="width:45%"><b>+$360</b></div></div></div>
-      </div>
-      <p class="mock-note">Illustrative example. Not a guarantee of results.</p>
-    </div>
-
-    <div class="toc">
-      <div><span>01</span>The 3-Second Hook Formula &amp; Quick-Start Testing Cheat Sheet</div>
-      <div><span>02</span>The Hook Vault: 50 copy-and-paste hooks in 5 categories</div>
-      <div><span>03</span>CTA Templates &amp; the 7-Day Ad Testing Checklist</div>
-    </div>
-
-    <div class="cover-stats">
-      <div><b>50</b><span>proven hook<br>templates</span></div>
-      <div><b>5</b><span>psychological<br>categories</span></div>
-      <div><b>5</b><span>high-converting<br>CTA templates</span></div>
-      <div><b>7</b><span>day testing<br>checklist</span></div>
+      <h3 class="mt">Three rules</h3>
+      <ul class="rules">
+        <li><b>Change one thing.</b> Same body, same offer. Swap only the first three seconds.</li>
+        <li><b>Specific beats clever.</b> “Save 6 hours a week” beats “save time”.</li>
+        <li><b>Judge on data.</b> Give every hook the same budget before you pick a winner.</li>
+      </ul>
     </div>
   </div>
+  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook</span><span>2</span></footer>
+</section>
+<section class="page vault">
+  <header class="vh">
+    <span class="range">Hooks 1–10</span>
+    <h2>Curiosity &amp; Pattern Interrupt</h2>
+    <p>Open a question the viewer has to see answered. These work best when your feed is full of ads that look the same.</p>
+  </header>
+  <aside class="tip">
+    <h3>Filming &amp; visual tip</h3>
+    <div class="tip-cols"><p>Make frame one look unexpected: an extreme close-up, an odd angle, or the product mid-motion. Never open on a logo.</p><p>Put the hook on screen in bold text in the top third, so it reads with the sound off and clears the app’s buttons.</p><p>Cut or change angle every one to two seconds for the first five seconds.</p></div>
+  </aside>
+  <div class="tested-key">Tick the box once you’ve tested a hook.</div>
+  <ol class="hooks"><li><span class="n">1</span><p>“What if <span class="ph">[Target Audience]</span> could <span class="ph">[specific benefit]</span> in 1 click?”</p><span class="tb" title="Tested"></span></li><li><span class="n">2</span><p>“Why <span class="ph">[Target Audience]</span> are not using <span class="ph">[Product]</span> (and you will be).”</p><span class="tb" title="Tested"></span></li><li><span class="n">3</span><p>“This <span class="ph">[Product]</span> trick is why <span class="ph">[celebrity/influencer]</span> never runs out of <span class="ph">[specific need]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">4</span><p>“How <span class="ph">[Target Audience]</span> are making <span class="ph">[specific result]</span> with <span class="ph">[Product]</span>—here’s how.”</p><span class="tb" title="Tested"></span></li><li><span class="n">5</span><p>“You’ll never guess what <span class="ph">[Product]</span> does to <span class="ph">[specific problem]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">6</span><p>“Here’s the secret <span class="ph">[Target Audience]</span> won’t tell you about <span class="ph">[Product]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">7</span><p>“Why <span class="ph">[Product]</span> is the only <span class="ph">[specific thing]</span> you’ll ever need (and how to get it).”</p><span class="tb" title="Tested"></span></li><li><span class="n">8</span><p>“This <span class="ph">[Product]</span> hack is why <span class="ph">[Target Audience]</span> are always winning.”</p><span class="tb" title="Tested"></span></li><li><span class="n">9</span><p>“What if <span class="ph">[Product]</span> could <span class="ph">[specific benefit]</span> without <span class="ph">[specific cost]</span>?”</p><span class="tb" title="Tested"></span></li><li><span class="n">10</span><p>“The 1 trick <span class="ph">[Target Audience]</span> use to <span class="ph">[specific result]</span>—and it’s free.”</p><span class="tb" title="Tested"></span></li></ol>
+  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook</span><span>3</span></footer>
+</section>
+<section class="page vault">
+  <header class="vh">
+    <span class="range">Hooks 11–20</span>
+    <h2>Pain Point &amp; Problem-Agitation</h2>
+    <p>Describe the problem better than the buyer can. When they feel understood, they keep watching.</p>
+  </header>
+  <aside class="tip">
+    <h3>Filming &amp; visual tip</h3>
+    <div class="tip-cols"><p>Show the problem before the product: the messy before, the sigh, the wasted receipt. Film it somewhere real, not a studio.</p><p>Put the pain on screen in the buyer’s own words. Lift phrases from reviews and DMs.</p><p>Show the fix between seconds three and five. Dwell on the problem longer and people swipe.</p></div>
+  </aside>
+  <div class="tested-key">Tick the box once you’ve tested a hook.</div>
+  <ol class="hooks"><li><span class="n">11</span><p>“You’re wasting <span class="ph">[X]</span> hours a week on <span class="ph">[specific problem]</span>—here’s how to fix it.”</p><span class="tb" title="Tested"></span></li><li><span class="n">12</span><p>“Why <span class="ph">[Target Audience]</span> are still struggling with <span class="ph">[specific problem]</span> (and how to stop).”</p><span class="tb" title="Tested"></span></li><li><span class="n">13</span><p>“<span class="ph">[Specific problem]</span> is costing you <span class="ph">[X]</span>—until you try <span class="ph">[Product]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">14</span><p>“How <span class="ph">[Target Audience]</span> are avoiding <span class="ph">[specific problem]</span> with <span class="ph">[Product]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">15</span><p>“You’re not <span class="ph">[specific action]</span>—and that’s why <span class="ph">[specific result]</span> is happening.”</p><span class="tb" title="Tested"></span></li><li><span class="n">16</span><p>“Stop boosting posts—here is why your <span class="ph">[Product]</span> ads aren’t converting.”</p><span class="tb" title="Tested"></span></li><li><span class="n">17</span><p>“If you’re spending money on <span class="ph">[specific problem]</span> without seeing sales, read this.”</p><span class="tb" title="Tested"></span></li><li><span class="n">18</span><p>“You’re wasting <span class="ph">[X]</span> on <span class="ph">[specific problem]</span>—here’s how to save <span class="ph">[Y]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">19</span><p>“Why <span class="ph">[Target Audience]</span> are still stuck with <span class="ph">[specific problem]</span> (and how to break free).”</p><span class="tb" title="Tested"></span></li><li><span class="n">20</span><p>“<span class="ph">[Specific problem]</span> is ruining your <span class="ph">[specific goal]</span>—here’s how to fix it.”</p><span class="tb" title="Tested"></span></li></ol>
+  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook</span><span>4</span></footer>
+</section>
+<section class="page vault">
+  <header class="vh">
+    <span class="range">Hooks 21–30</span>
+    <h2>Social Proof &amp; Results</h2>
+    <p>Let other buyers do the selling. Proof lowers the risk of buying, and that lifts your conversion rate.</p>
+  </header>
+  <aside class="tip">
+    <h3>Filming &amp; visual tip</h3>
+    <div class="tip-cols"><p>Shoot it like a customer would: phone at arm’s length, natural light. Studio polish reads as an ad.</p><p>Put the proof on screen: review screenshots, star ratings, order counts, before and after side by side.</p><p>Use only real numbers and real reviews. Made-up results break ad policies and cost you trust.</p></div>
+  </aside>
+  <div class="tested-key">Tick the box once you’ve tested a hook.</div>
+  <ol class="hooks"><li><span class="n">21</span><p>“9 out of 10 <span class="ph">[Target Audience]</span> say <span class="ph">[Product]</span> changed their <span class="ph">[specific outcome]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">22</span><p>“How <span class="ph">[celebrity/influencer]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span> in 30 days.”</p><span class="tb" title="Tested"></span></li><li><span class="n">23</span><p>“This <span class="ph">[Product]</span> is why <span class="ph">[Target Audience]</span> are always winning.”</p><span class="tb" title="Tested"></span></li><li><span class="n">24</span><p>“<span class="ph">[X]</span> people tried <span class="ph">[Product]</span>—here’s what they got: <span class="ph">[specific result]</span>.”</p><span class="tb" title="Tested"></span></li><li><span class="n">25</span><p>“Why <span class="ph">[Target Audience]</span> are raving about <span class="ph">[Product]</span> (and you will too).”</p><span class="tb" title="Tested"></span></li><li><span class="n">26</span><p>“<span class="ph">[Product]</span> helped <span class="ph">[specific person]</span> make <span class="ph">[specific result]</span> in <span class="ph">[X]</span> days.”</p><span class="tb" title="Tested"></span></li><li><span class="n">27</span><p>“This <span class="ph">[Product]</span> is the only reason <span class="ph">[Target Audience]</span> are always successful.”</p><span class="tb" title="Tested"></span></li><li><span class="n">28</span><p>“I tested 15 different ads for <span class="ph">[Product]</span>—this is the only angle that made a profit.”</p><span class="tb" title="Tested"></span></li><li><span class="n">29</span><p>“Why <span class="ph">[Target Audience]</span> are obsessed with <span class="ph">[Product]</span> (and you will be).”</p><span class="tb" title="Tested"></span></li><li><span class="n">30</span><p>“<span class="ph">[Product]</span> helped <span class="ph">[specific person]</span> save <span class="ph">[X]</span>—and you can too.”</p><span class="tb" title="Tested"></span></li></ol>
+  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook</span><span>5</span></footer>
+</section>
+<section class="page vault">
+  <header class="vh">
+    <span class="range">Hooks 31–40</span>
+    <h2>Urgency &amp; Scarcity</h2>
+    <p>Give people who are nearly ready a reason to buy today. Best for retargeting and launch windows.</p>
+  </header>
+  <aside class="tip">
+    <h3>Filming &amp; visual tip</h3>
+    <div class="tip-cols"><p>Show a countdown or stock counter, and say the deadline in the first two seconds and again in the last frame.</p><p>Cut faster, and keep one strong colour for the deadline text only.</p><p>Only run real deadlines and real stock levels. Fake scarcity breaks consumer-protection rules and loses repeat buyers.</p></div>
+  </aside>
+  <div class="tested-key">Tick the box once you’ve tested a hook.</div>
+  <ol class="hooks"><li><span class="n">31</span><p>“Only <span class="ph">[X]</span> spots left! <span class="ph">[Product]</span> is selling out fast—get yours now.”</p><span class="tb" title="Tested"></span></li><li><span class="n">32</span><p>“This <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss out.”</p><span class="tb" title="Tested"></span></li><li><span class="n">33</span><p>“Last chance! <span class="ph">[Product]</span> is going for <span class="ph">[X]</span>—only <span class="ph">[Y]</span> left.”</p><span class="tb" title="Tested"></span></li><li><span class="n">34</span><p>“🚨 <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> hours—act fast!”</p><span class="tb" title="Tested"></span></li><li><span class="n">35</span><p>“This <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss your chance.”</p><span class="tb" title="Tested"></span></li><li><span class="n">36</span><p>“🚨 <span class="ph">[Product]</span> is selling out—get yours before it’s gone.”</p><span class="tb" title="Tested"></span></li><li><span class="n">37</span><p>“Only <span class="ph">[X]</span> people can get this <span class="ph">[Product]</span>—don’t miss out.”</p><span class="tb" title="Tested"></span></li><li><span class="n">38</span><p>“We only restock <span class="ph">[Product]</span> twice a year—grab yours before the timer hits zero.”</p><span class="tb" title="Tested"></span></li><li><span class="n">39</span><p>“Last chance! <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> hours.”</p><span class="tb" title="Tested"></span></li><li><span class="n">40</span><p>“🚨 <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss your chance.”</p><span class="tb" title="Tested"></span></li></ol>
+  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook</span><span>6</span></footer>
+</section>
+<section class="page vault">
+  <header class="vh">
+    <span class="range">Hooks 41–50</span>
+    <h2>Storytime &amp; Behind-the-Scenes</h2>
+    <p>People buy from people. A true story outlasts a slick ad, and it’s the cheapest creative you can make.</p>
+  </header>
+  <aside class="tip">
+    <h3>Filming &amp; visual tip</h3>
+    <div class="tip-cols"><p>Talk straight to camera in what feels like one take. Jump cuts are fine; reading-a-script voice is not.</p><p>Cut in raw footage: packing orders, the workshop, the first prototype, the messy desk.</p><p>Caption every word. Most people watch with the sound off.</p></div>
+  </aside>
+  <div class="tested-key">Tick the box once you’ve tested a hook.</div>
+  <ol class="hooks"><li><span class="n">41</span><p>“Here’s how <span class="ph">[Target Audience]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span>—no filters.”</p><span class="tb" title="Tested"></span></li><li><span class="n">42</span><p>“This is how <span class="ph">[Product]</span> changed my <span class="ph">[specific outcome]</span>—no script.”</p><span class="tb" title="Tested"></span></li><li><span class="n">43</span><p>“The real story behind <span class="ph">[Product]</span>—and why you need it.”</p><span class="tb" title="Tested"></span></li><li><span class="n">44</span><p>“How <span class="ph">[Target Audience]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span>—no fluff.”</p><span class="tb" title="Tested"></span></li><li><span class="n">45</span><p>“What <span class="ph">[Product]</span> really does (and why you’ll love it).”</p><span class="tb" title="Tested"></span></li><li><span class="n">46</span><p>“This is how <span class="ph">[Product]</span> helped me <span class="ph">[specific result]</span>—no filters.”</p><span class="tb" title="Tested"></span></li><li><span class="n">47</span><p>“The truth about <span class="ph">[Product]</span>—and why <span class="ph">[Target Audience]</span> are obsessed.”</p><span class="tb" title="Tested"></span></li><li><span class="n">48</span><p>“How <span class="ph">[Target Audience]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span>—no script.”</p><span class="tb" title="Tested"></span></li><li><span class="n">49</span><p>“3 mistakes I made launching <span class="ph">[Product]</span> so you don’t waste your ad budget.”</p><span class="tb" title="Tested"></span></li><li><span class="n">50</span><p>“Watch me turn a <span class="ph">[Product]</span> idea into a profitable ad campaign in 60 seconds.”</p><span class="tb" title="Tested"></span></li></ol>
+  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook</span><span>7</span></footer>
 </section>
 <section class="page">
-  <div class="inner">
-    <div class="eyebrow">Part 1 · Start here</div>
-    <h2 class="h2">The 3-Second Hook Formula</h2>
-    <p class="lead">Most viewers decide in under three seconds whether to keep watching. Your hook is the only
-    part of the ad everyone sees, so it does most of the work. Better hooks lift conversion rate on the
-    <b>same budget</b>: that is how ROAS doubles without spending more.</p>
+  <h2 class="pt">5 High-Converting CTA Templates</h2>
+  <ul class="ctas"><li><b>“Start Now” Hook</b><p>“Click below to get your <span class="ph">[Product]</span> and <span class="ph">[specific benefit]</span> today.”</p></li><li><b>“Get Your Free Guide”</b><p>“Download the <span class="ph">[Product]</span> cheat sheet—no credit card required.”</p></li><li><b>“Join the <span class="ph">[Target Audience]</span>”</b><p>“Join <span class="ph">[X]</span> people who’ve already <span class="ph">[specific result]</span> with <span class="ph">[Product]</span>.”</p></li><li><b>“Limited Time Offer”</b><p>“This <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss out!”</p></li><li><b>“Proven Results”</b><p>“Join <span class="ph">[X]</span> people who’ve saved <span class="ph">[Y]</span> using <span class="ph">[Product]</span>—click to start.”</p></li></ul>
 
-    <div class="formula card">
-      <div class="f-chip"><small>1</small>Pattern interrupt</div>
-      <div class="f-op">+</div>
-      <div class="f-chip"><small>2</small>Who it’s for</div>
-      <div class="f-op">+</div>
-      <div class="f-chip"><small>3</small>Specific outcome</div>
-      <div class="f-op">=</div>
-      <div class="f-chip f-res"><small>✓</small>Scroll-stop</div>
-    </div>
+  <h2 class="pt mt">7-Day Ad Testing Checklist</h2>
+  <p class="lead sm">Print this page and tick each box as you go.</p>
+  <ol class="days"><li><div class="dh"><span>Day 1</span>Pick your hooks</div><ul><li><span class="tb"></span><span>Choose 10 hooks from at least 3 categories</span></li><li><span class="tb"></span><span>Fill every <span class="ph">[bracket]</span> with a real audience, result and number</span></li></ul></li><li><div class="dh"><span>Day 2</span>Write the offer</div><ul><li><span class="tb"></span><span>Pick one CTA template and one landing page for the whole test</span></li><li><span class="tb"></span><span>Write one body script that every hook will share</span></li></ul></li><li><div class="dh"><span>Day 3</span>Film the openers</div><ul><li><span class="tb"></span><span>Shoot 3–5 versions of your top hooks (first 3 seconds only)</span></li><li><span class="tb"></span><span>Add on-screen text and captions; check it works with the sound off</span></li></ul></li><li><div class="dh"><span>Day 4</span>Launch the test</div><ul><li><span class="tb"></span><span>One campaign, the same budget and audience for every hook</span></li><li><span class="tb"></span><span>Name each ad by hook number (e.g. H07-v2) so results are easy to read</span></li></ul></li><li><div class="dh"><span>Day 5</span>Leave it alone</div><ul><li><span class="tb"></span><span>No edits today. Log hook rate, hold rate and CTR</span></li><li><span class="tb"></span><span>Read the comments and saves: they show which angle lands</span></li></ul></li><li><div class="dh"><span>Day 6</span>Cut and shift</div><ul><li><span class="tb"></span><span>Pause hooks under 20% hook rate or 0.8% CTR after real spend</span></li><li><span class="tb"></span><span>Move budget to your top 2–3 hooks and check cost per purchase</span></li></ul></li><li><div class="dh"><span>Day 7</span>Scale and repeat</div><ul><li><span class="tb"></span><span>Raise winning budgets 20–30% and film new versions of them</span></li><li><span class="tb"></span><span>Save winners to your swipe file and pick the next 10 hooks</span></li></ul></li>
+    <li class="win"><div class="dh"><span>After</span>Your winning hooks</div>
+      <div class="lines"><span>Hook no.</span><span>Hook no.</span><span>Hook no.</span></div></li>
+  </ol>
 
-    <div class="hhc card">
-      <div class="hhc-title">The Hook → Hold → Click Framework</div>
-      <div class="hhc-grid">
-        <div class="hhc-col">
-          <div class="hhc-time">0–3 sec</div>
-          <div class="hhc-name">Hook</div>
-          <p>Stop the scroll. One bold line on screen, one unexpected visual, no logo.</p>
-          <div class="hhc-kpi"><span>Hook rate</span>3-sec plays ÷ impressions<b>Aim: 25%+</b></div>
-        </div>
-        <div class="hhc-arrow">→</div>
-        <div class="hhc-col">
-          <div class="hhc-time">3–15 sec</div>
-          <div class="hhc-name">Hold</div>
-          <p>Deliver on the hook fast. Show the product working, prove the claim, keep it to one idea.</p>
-          <div class="hhc-kpi"><span>Hold rate</span>ThruPlays ÷ impressions<b>Aim: 10%+</b></div>
-        </div>
-        <div class="hhc-arrow">→</div>
-        <div class="hhc-col">
-          <div class="hhc-time">Last 3 sec</div>
-          <div class="hhc-name">Click</div>
-          <p>Tell them exactly what to do next and why now. Use a CTA template from the last page.</p>
-          <div class="hhc-kpi"><span>Link CTR</span>link clicks ÷ impressions<b>Aim: 1%+</b></div>
-        </div>
-      </div>
-      <p class="hhc-note">Benchmarks are starting points. Your own account’s averages are the real bar to beat.</p>
-    </div>
-
-    <div class="two">
-      <div>
-        <h3 class="h3">Quick-Start Testing Cheat Sheet</h3>
-        <ol class="steps"><li class="card"><span class="step-n">1</span><p>Test 10 hooks on TikTok/Reels first using free tools like Meta’s Ad Library or Facebook Ads Manager to avoid wasting budget.</p></li><li class="card"><span class="step-n">2</span><p>Use A/B testing for 3–5 variations of the same hook (e.g., “How to <span class="ph">[Product]</span> in 5 mins” vs. “Why <span class="ph">[Target Audience]</span> are obsessed with <span class="ph">[Product]</span>”).</p></li><li class="card"><span class="step-n">3</span><p>Leverage existing followers by repurposing your best-performing posts into ad copy (e.g., turn a Reels video into a carousel ad with a hook like “This <span class="ph">[Product]</span> trick saved me $500”).</p></li></ol>
-      </div>
-      <div>
-        <h3 class="h3">How to fill the brackets</h3>
-        <table class="legend card">
-          <tr><td><span class="ph">[Target Audience]</span></td><td>first-time Shopify sellers</td></tr>
-          <tr><td><span class="ph">[Product]</span></td><td>your vitamin C serum</td></tr>
-          <tr><td><span class="ph">[specific result]</span></td><td>clearer skin in 14 days</td></tr>
-          <tr><td><span class="ph">[specific problem]</span></td><td>dull, tired-looking skin</td></tr>
-          <tr><td><span class="ph">[X]</span> / <span class="ph">[Y]</span></td><td>real numbers only</td></tr>
-        </table>
-        <div class="rules card">
-          <div class="rules-t">3 golden rules</div>
-          <ul>
-            <li><b>Change one thing.</b> Same body, same offer; swap only the first 3 seconds.</li>
-            <li><b>Specific beats clever.</b> “Save 6 hours a week” beats “save time”.</li>
-            <li><b>Judge on data.</b> Give every hook the same budget before you pick a winner.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span><span class="pno">02</span></footer>
-</section>
-<section class="page vault">
-  <header class="vhead">
-    <div class="eyebrow light">The Hook Vault · Category 1 of 5 · Hooks 01–10</div>
-    <h2>Curiosity &amp; Pattern Interrupt Hooks</h2>
-    <p>Open a loop the viewer has to close. These hooks win when your feed is full of look-alike ads.</p>
-  </header>
-  <div class="vbody">
-    <div class="tip card">
-      <div class="tip-t"><span class="tip-ico">🎬</span>Filming &amp; Visual Tip</div>
-      <ul><li>Frame one must look <b>unexpected</b>: an extreme close-up, an odd angle, or the product mid-motion. Never open on a logo.</li><li>Put the hook as <b>bold on-screen text in the top third</b> so it reads with the sound off and clears the platform UI.</li><li>Hard-cut or change angle every 1–2 seconds in the first 5 seconds to keep the pattern broken.</li></ul>
-    </div>
-    <div class="hooks"><div class="hook card"><span class="hn">01</span><p>“What if <span class="ph">[Target Audience]</span> could <span class="ph">[specific benefit]</span> in 1 click?”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">02</span><p>“Why <span class="ph">[Target Audience]</span> are not using <span class="ph">[Product]</span> (and you will be).”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">03</span><p>“This <span class="ph">[Product]</span> trick is why <span class="ph">[celebrity/influencer]</span> never runs out of <span class="ph">[specific need]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">04</span><p>“How <span class="ph">[Target Audience]</span> are making <span class="ph">[specific result]</span> with <span class="ph">[Product]</span>—here’s how.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">05</span><p>“You’ll never guess what <span class="ph">[Product]</span> does to <span class="ph">[specific problem]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">06</span><p>“Here’s the secret <span class="ph">[Target Audience]</span> won’t tell you about <span class="ph">[Product]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">07</span><p>“Why <span class="ph">[Product]</span> is the only <span class="ph">[specific thing]</span> you’ll ever need (and how to get it).”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">08</span><p>“This <span class="ph">[Product]</span> hack is why <span class="ph">[Target Audience]</span> are always winning.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">09</span><p>“What if <span class="ph">[Product]</span> could <span class="ph">[specific benefit]</span> without <span class="ph">[specific cost]</span>?”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">10</span><p>“The 1 trick <span class="ph">[Target Audience]</span> use to <span class="ph">[specific result]</span>—and it’s free.”</p><span class="tested"><i></i>Tested</span></div></div>
-  </div>
-  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span><span class="pno">03</span></footer>
-</section>
-<section class="page vault">
-  <header class="vhead">
-    <div class="eyebrow light">The Hook Vault · Category 2 of 5 · Hooks 11–20</div>
-    <h2>Pain Point &amp; Problem-Agitation Hooks</h2>
-    <p>Name the problem better than the buyer can. When they feel seen, they keep watching.</p>
-  </header>
-  <div class="vbody">
-    <div class="tip card">
-      <div class="tip-t"><span class="tip-ico">🎬</span>Filming &amp; Visual Tip</div>
-      <ul><li><b>Show the problem before the product</b>: the messy “before”, the frustrated sigh, the wasted receipt. Film it in a real setting, not a studio.</li><li>Overlay the pain in the buyer’s own words (pull phrases from reviews and DMs).</li><li>Reveal the fix between seconds 3 and 5. Agitate too long and viewers swipe away.</li></ul>
-    </div>
-    <div class="hooks"><div class="hook card"><span class="hn">11</span><p>“You’re wasting <span class="ph">[X]</span> hours a week on <span class="ph">[specific problem]</span>—here’s how to fix it.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">12</span><p>“Why <span class="ph">[Target Audience]</span> are still struggling with <span class="ph">[specific problem]</span> (and how to stop).”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">13</span><p>“<span class="ph">[Specific problem]</span> is costing you <span class="ph">[X]</span>—until you try <span class="ph">[Product]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">14</span><p>“How <span class="ph">[Target Audience]</span> are avoiding <span class="ph">[specific problem]</span> with <span class="ph">[Product]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">15</span><p>“You’re not <span class="ph">[specific action]</span>—and that’s why <span class="ph">[specific result]</span> is happening.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">16</span><p>“Stop boosting posts—here is why your <span class="ph">[Product]</span> ads aren’t converting.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">17</span><p>“If you’re spending money on <span class="ph">[specific problem]</span> without seeing sales, read this.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">18</span><p>“You’re wasting <span class="ph">[X]</span> on <span class="ph">[specific problem]</span>—here’s how to save <span class="ph">[Y]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">19</span><p>“Why <span class="ph">[Target Audience]</span> are still stuck with <span class="ph">[specific problem]</span> (and how to break free).”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">20</span><p>“<span class="ph">[Specific problem]</span> is ruining your <span class="ph">[specific goal]</span>—here’s how to fix it.”</p><span class="tested"><i></i>Tested</span></div></div>
-  </div>
-  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span><span class="pno">04</span></footer>
-</section>
-<section class="page vault">
-  <header class="vhead">
-    <div class="eyebrow light">The Hook Vault · Category 3 of 5 · Hooks 21–30</div>
-    <h2>Social Proof &amp; Results Hooks</h2>
-    <p>Let other buyers do the selling. Proof lowers risk, and lower risk lifts conversion rate.</p>
-  </header>
-  <div class="vbody">
-    <div class="tip card">
-      <div class="tip-t"><span class="tip-ico">🎬</span>Filming &amp; Visual Tip</div>
-      <ul><li>Shoot <b>UGC-style</b>: a real customer, phone at arm’s length, natural light. Polished studio footage reads as an ad.</li><li>Flash the proof on screen: review screenshots, star ratings, order counts, before/after split-screens.</li><li>Use only <b>real, verifiable numbers and testimonials</b>. Invented results break ad policies and kill trust.</li></ul>
-    </div>
-    <div class="hooks"><div class="hook card"><span class="hn">21</span><p>“9 out of 10 <span class="ph">[Target Audience]</span> say <span class="ph">[Product]</span> changed their <span class="ph">[specific outcome]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">22</span><p>“How <span class="ph">[celebrity/influencer]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span> in 30 days.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">23</span><p>“This <span class="ph">[Product]</span> is why <span class="ph">[Target Audience]</span> are always winning.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">24</span><p>“<span class="ph">[X]</span> people tried <span class="ph">[Product]</span>—here’s what they got: <span class="ph">[specific result]</span>.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">25</span><p>“Why <span class="ph">[Target Audience]</span> are raving about <span class="ph">[Product]</span> (and you will too).”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">26</span><p>“<span class="ph">[Product]</span> helped <span class="ph">[specific person]</span> make <span class="ph">[specific result]</span> in <span class="ph">[X]</span> days.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">27</span><p>“This <span class="ph">[Product]</span> is the only reason <span class="ph">[Target Audience]</span> are always successful.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">28</span><p>“I tested 15 different ads for <span class="ph">[Product]</span>—this is the only angle that made a profit.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">29</span><p>“Why <span class="ph">[Target Audience]</span> are obsessed with <span class="ph">[Product]</span> (and you will be).”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">30</span><p>“<span class="ph">[Product]</span> helped <span class="ph">[specific person]</span> save <span class="ph">[X]</span>—and you can too.”</p><span class="tested"><i></i>Tested</span></div></div>
-  </div>
-  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span><span class="pno">05</span></footer>
-</section>
-<section class="page vault">
-  <header class="vhead">
-    <div class="eyebrow light">The Hook Vault · Category 4 of 5 · Hooks 31–40</div>
-    <h2>Urgency &amp; Scarcity Hooks</h2>
-    <p>Give fence-sitters a reason to act today. Best for retargeting warm audiences and launch windows.</p>
-  </header>
-  <div class="vbody">
-    <div class="tip card">
-      <div class="tip-t"><span class="tip-ico">🎬</span>Filming &amp; Visual Tip</div>
-      <ul><li>Add a <b>countdown timer or stock counter</b> overlay, and say the deadline in the first 2 seconds and again on the last frame.</li><li>Use faster cuts and one bold accent colour (red or amber) for the deadline text only.</li><li>Only run <b>real deadlines and real stock levels</b>. Fake scarcity breaches consumer-protection rules and burns repeat buyers.</li></ul>
-    </div>
-    <div class="hooks"><div class="hook card"><span class="hn">31</span><p>“Only <span class="ph">[X]</span> spots left! <span class="ph">[Product]</span> is selling out fast—get yours now.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">32</span><p>“This <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss out.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">33</span><p>“Last chance! <span class="ph">[Product]</span> is going for <span class="ph">[X]</span>—only <span class="ph">[Y]</span> left.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">34</span><p>“🚨 <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> hours—act fast!”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">35</span><p>“This <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss your chance.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">36</span><p>“🚨 <span class="ph">[Product]</span> is selling out—get yours before it’s gone.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">37</span><p>“Only <span class="ph">[X]</span> people can get this <span class="ph">[Product]</span>—don’t miss out.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">38</span><p>“We only restock <span class="ph">[Product]</span> twice a year—grab yours before the timer hits zero.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">39</span><p>“Last chance! <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> hours.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">40</span><p>“🚨 <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss your chance.”</p><span class="tested"><i></i>Tested</span></div></div>
-  </div>
-  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span><span class="pno">06</span></footer>
-</section>
-<section class="page vault">
-  <header class="vhead">
-    <div class="eyebrow light">The Hook Vault · Category 5 of 5 · Hooks 41–50</div>
-    <h2>Storytime &amp; Behind-the-Scenes Hooks</h2>
-    <p>People buy from people. A real story outlasts a slick ad, and it’s the cheapest creative to make.</p>
-  </header>
-  <div class="vbody">
-    <div class="tip card">
-      <div class="tip-t"><span class="tip-ico">🎬</span>Filming &amp; Visual Tip</div>
-      <ul><li>Talk <b>straight to camera</b> in one continuous-feeling take. Jump cuts are fine; teleprompter voice is not.</li><li>Cut in raw B-roll: packing orders, the workshop, the first prototype, the messy desk.</li><li>Burn in captions on every word. Most people watch with the sound off.</li></ul>
-    </div>
-    <div class="hooks"><div class="hook card"><span class="hn">41</span><p>“Here’s how <span class="ph">[Target Audience]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span>—no filters.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">42</span><p>“This is how <span class="ph">[Product]</span> changed my <span class="ph">[specific outcome]</span>—no script.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">43</span><p>“The real story behind <span class="ph">[Product]</span>—and why you need it.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">44</span><p>“How <span class="ph">[Target Audience]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span>—no fluff.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">45</span><p>“What <span class="ph">[Product]</span> really does (and why you’ll love it).”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">46</span><p>“This is how <span class="ph">[Product]</span> helped me <span class="ph">[specific result]</span>—no filters.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">47</span><p>“The truth about <span class="ph">[Product]</span>—and why <span class="ph">[Target Audience]</span> are obsessed.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">48</span><p>“How <span class="ph">[Target Audience]</span> used <span class="ph">[Product]</span> to <span class="ph">[specific result]</span>—no script.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">49</span><p>“3 mistakes I made launching <span class="ph">[Product]</span> so you don’t waste your ad budget.”</p><span class="tested"><i></i>Tested</span></div><div class="hook card"><span class="hn">50</span><p>“Watch me turn a <span class="ph">[Product]</span> idea into a profitable ad campaign in 60 seconds.”</p><span class="tested"><i></i>Tested</span></div></div>
-  </div>
-  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span><span class="pno">07</span></footer>
-</section>
-<section class="page">
-  <div class="inner final">
-    <div class="eyebrow">Part 3 · Close the sale</div>
-    <h2 class="h2">5 High-Converting CTA Templates</h2>
-    <div class="ctas"><div class="cta card"><span class="cta-n">1</span><div><div class="cta-name">“Start Now” Hook</div><p>“Click below to get your <span class="ph">[Product]</span> and <span class="ph">[specific benefit]</span> today.”</p></div></div><div class="cta card"><span class="cta-n">2</span><div><div class="cta-name">“Get Your Free Guide”</div><p>“Download the <span class="ph">[Product]</span> cheat sheet—no credit card required.”</p></div></div><div class="cta card"><span class="cta-n">3</span><div><div class="cta-name">“Join the <span class="ph">[Target Audience]</span>”</div><p>“Join <span class="ph">[X]</span> people who’ve already <span class="ph">[specific result]</span> with <span class="ph">[Product]</span>.”</p></div></div><div class="cta card"><span class="cta-n">4</span><div><div class="cta-name">“Limited Time Offer”</div><p>“This <span class="ph">[Product]</span> is only available for <span class="ph">[X]</span> days—don’t miss out!”</p></div></div><div class="cta card"><span class="cta-n">5</span><div><div class="cta-name">“Proven Results”</div><p>“Join <span class="ph">[X]</span> people who’ve saved <span class="ph">[Y]</span> using <span class="ph">[Product]</span>—click to start.”</p></div></div></div>
-
-    <h2 class="h2 mt">7-Day Ad Testing Checklist</h2>
-    <p class="lead sm">Print this page and tick each box as you go.</p>
-    <div class="days"><div class="day card"><div class="day-h"><span>Day 1</span>Pick your hooks</div><ul><li><i class='box'></i><span>Choose 10 hooks from at least 3 categories in the Vault</span></li><li><i class='box'></i><span>Fill every <span class="ph">[bracket]</span> with a specific audience, result and real number</span></li></ul></div><div class="day card"><div class="day-h"><span>Day 2</span>Write the offer</div><ul><li><i class='box'></i><span>Pick one CTA template and one landing page for the whole test</span></li><li><i class='box'></i><span>Write one body script that every hook will share</span></li></ul></div><div class="day card"><div class="day-h"><span>Day 3</span>Film the openers</div><ul><li><i class='box'></i><span>Shoot 3–5 variations of your top hooks (first 3 seconds only)</span></li><li><i class='box'></i><span>Add on-screen text and captions; check it works with sound off</span></li></ul></div><div class="day card"><div class="day-h"><span>Day 4</span>Launch the test</div><ul><li><i class='box'></i><span>One campaign, equal budget per ad, same audience for every hook</span></li><li><i class='box'></i><span>Name ads by hook number (e.g. H07-v2) so results are easy to read</span></li></ul></div><div class="day card"><div class="day-h"><span>Day 5</span>Hands off</div><ul><li><i class='box'></i><span>Let ads spend without edits; log hook rate, hold rate and CTR</span></li><li><i class='box'></i><span>Note comments and saves: they show which angle resonates</span></li></ul></div><div class="day card"><div class="day-h"><span>Day 6</span>Cut and shift</div><ul><li><i class='box'></i><span>Pause hooks under 20% hook rate or 0.8% CTR after real spend</span></li><li><i class='box'></i><span>Move budget to the top 2–3 hooks; check cost per purchase</span></li></ul></div><div class="day card"><div class="day-h"><span>Day 7</span>Scale and repeat</div><ul><li><i class='box'></i><span>Raise winners’ budgets 20–30% and build new visuals around them</span></li><li><i class='box'></i><span>Save winners to your swipe file and pick the next 10 hooks</span></li></ul></div>
-      <div class="day card done">
-        <div class="day-h"><span>Done</span>Your winners</div>
-        <div class="lines"><div>Hook #</div><div>Hook #</div><div>Hook #</div></div>
-      </div>
-    </div>
-
-    <div class="closer">
-      <p>Use these hooks to double your ROAS without increasing ad spend.</p>
-      <b>Now go make magic! 🚀</b>
-    </div>
-  </div>
-  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook · 2026 Edition</span><span class="pno">08</span></footer>
+  <p class="closer">Use these hooks to double your ROAS without increasing ad spend. <b>Now go make magic! 🚀</b></p>
+  <footer class="foot"><span>The 50 Viral Ad Hooks Playbook</span><span>8</span></footer>
 </section>
 </body>
 </html>
