@@ -4,7 +4,7 @@ Paste each block into the matching Payhip product (Products → Edit). Upload th
 Settings to check on ALL THREE products:
   - Product type: PHYSICAL (so checkout asks for a delivery address)
   - Currency: USD (the store site says "charged in US dollars")
-  - Shipping: South Africa $0 (free). Rest of the world: flat $45 per order, no extra charge per additional item.
+  - Shipping: South Africa only, flat $4.00 per order ("Standard Delivery"), no extra charge per additional item.
   - Ask for a phone number at checkout if Payhip offers it (couriers / Pudo need it)
 
 
@@ -23,8 +23,7 @@ Fill it at any tap and sip: water passes a 3-stage filter (mesh, activated carbo
 - 650 ml capacity, folds to 6 cm
 - Replaceable filter, rated for 1,000 litres (about 6 months of daily use)
 - BPA-free, food-grade silicone
-- Free delivery anywhere in South Africa: Pudo locker or The Courier Guy, 3–5 working days once dispatched
-- Outside South Africa: flat $45 USD tracked international shipping (import duties paid by the buyer)
+- Delivery anywhere in South Africa for a flat $4 per order: Pudo locker or The Courier Guy, 3–5 working days once dispatched
 - 30-day money-back guarantee
 
 Batch #1 pre-order: orders ship in the sequence they were placed.
@@ -47,8 +46,7 @@ Fill at any tap and sip: each bottle's 3-stage filter (mesh, activated carbon, h
 - 2 bottles, 650 ml each, fold to 6 cm
 - Replaceable filters, each rated for 1,000 litres (about 6 months of daily use)
 - BPA-free, food-grade silicone
-- Free delivery anywhere in South Africa: Pudo locker or The Courier Guy, 3–5 working days once dispatched
-- Outside South Africa: flat $45 USD tracked international shipping (import duties paid by the buyer)
+- Delivery anywhere in South Africa for a flat $4 per order: Pudo locker or The Courier Guy, 3–5 working days once dispatched
 - 30-day money-back guarantee
 
 Batch #1 pre-order: orders ship in the sequence they were placed.
@@ -71,8 +69,7 @@ Fill at any tap and sip: each bottle's 3-stage filter (mesh, activated carbon, h
 - 4 bottles, 650 ml each, fold to 6 cm
 - Replaceable filters, each rated for 1,000 litres (about 6 months of daily use)
 - BPA-free, food-grade silicone
-- Free delivery anywhere in South Africa: Pudo locker or The Courier Guy, 3–5 working days once dispatched
-- Outside South Africa: flat $45 USD tracked international shipping (import duties paid by the buyer)
+- Delivery anywhere in South Africa for a flat $4 per order: Pudo locker or The Courier Guy, 3–5 working days once dispatched
 - 30-day money-back guarantee
 
 Batch #1 pre-order: orders ship in the sequence they were placed.
