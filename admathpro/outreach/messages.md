@@ -44,7 +44,7 @@ Put their numbers into admathpro.netlify.app, screenshot the worked sum, and sen
 
 ### 3. "Too expensive" / "Not right now"
 
-> Understood. If you'd like the do-it-yourself version, the 50 Viral Ad Hooks Playbook is $9: payhip.com/b/OL2BK
+> Understood. If you'd like the do-it-yourself version, the 50 Viral Ad Hooks Playbook is $9: payhip.com/b/K9Yoi
 > Either way, the calculator's free to use whenever you plan a campaign.
 
 (Then stop. Don't push a second time.)
@@ -57,7 +57,7 @@ Put their numbers into admathpro.netlify.app, screenshot the worked sum, and sen
 
 ### 5. They agree to a build
 
-1. Send the Payhip link: payhip.com/b/pv41y
+1. Send the Payhip link: payhip.com/b/7BthW
 2. After payment, the onboarding guide downloads for them. Ask for the four answers if they haven't sent them.
 3. Run `client-fulfillment-prompt.txt` with their answers.
 
