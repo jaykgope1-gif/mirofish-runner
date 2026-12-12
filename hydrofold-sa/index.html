@@ -10,6 +10,12 @@
 <meta property="og:title" content="HydroFold SA — Drink safe water from any tap, then fold it into your pocket">
 <meta property="og:description" content="650 ml filtered bottle that collapses to 6 cm. From R549, free delivery across South Africa.">
 <meta property="og:locale" content="en_ZA">
+<meta property="og:url" content="https://hydrofold-sa.netlify.app/">
+<meta property="og:image" content="https://hydrofold-sa.netlify.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hydrofold-sa.netlify.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c5 7 9 11.5 9 17a9 9 0 0 1-18 0c0-5.5 4-10 9-17z' fill='%230c4a6e'/%3E%3Cpath d='M11 20h10M12 23.5h8' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -94,7 +100,8 @@
   .bundle input::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--ink);transform:scale(0);transition:transform .12s}
   .bundle input:checked{border-color:var(--ink)}
   .bundle input:checked::before{transform:scale(1)}
-  .bundle:has(input:checked){border-color:var(--ink);background:var(--ink-soft)}
+  .bundle.is-on{border-color:var(--ink);background:var(--ink-soft)}
+  .bundle .txt,.bundle .name,.bundle .per,.bundle .amt{display:block}
   .bundle .name{font-weight:800;font-size:15.5px;color:var(--text);line-height:1.25}
   .bundle .per{font-size:12.5px;color:var(--muted);margin-top:2px}
   .bundle .amt{text-align:right;font-weight:850;font-size:17px;color:var(--ink);line-height:1.15}
@@ -281,7 +288,8 @@
             <div class="stage">
               <svg viewBox="0 0 340 330" role="img" aria-labelledby="filterTitle">
                 <title id="filterTitle">Cutaway of the 3-stage filter cartridge: pre-filter mesh, activated carbon, hollow-fibre membrane</title>
-                <rect width="340" height="330" fill="url(#grid)"/>
+                <defs><pattern id="grid2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#eef4f8" stroke-width="1"/></pattern></defs>
+                <rect width="340" height="330" fill="url(#grid2)"/>
                 <!-- flow arrow -->
                 <g stroke="#0c4a6e" stroke-width="2" fill="none" stroke-linecap="round">
                   <path d="M88 300 V40" stroke-dasharray="4 6" opacity=".45"/>
@@ -331,7 +339,7 @@
                 </g>
               </svg>
             </div>
-            <p class="panel-note">Every sip passes through all three stages on its way to the mouthpiece. The cartridge twists out and is good for 1,000 litres — roughly six months of daily use.</p>
+            <p class="panel-note">Every sip passes through all three stages on its way to the mouthpiece. The cartridge is replaceable and rated for 1,000 litres — roughly six months of daily use.</p>
           </div>
 
           <div class="specs">
@@ -358,12 +366,12 @@
             <input type="radio" name="bundle" value="1"
                    data-name="1x HydroFold Bottle" data-price="R549" data-was="R899" data-save="R350"
                    data-link="#YOUR-PAYSTACK-LINK-1" data-per="For 1 bottle">
-            <div>
-              <div class="name">1x HydroFold Bottle</div>
-              <div class="per num">R549 per bottle</div>
+            <span class="txt">
+              <span class="name">1x HydroFold Bottle</span>
+              <span class="per num">R549 per bottle</span>
               <span class="save">Save R350</span>
-            </div>
-            <div class="amt num">R549<s>R899</s></div>
+            </span>
+            <span class="amt num">R549<s>R899</s></span>
           </label>
 
           <label class="bundle">
@@ -371,12 +379,12 @@
             <input type="radio" name="bundle" value="2" checked
                    data-name="2x Couple / Gym Pack" data-price="R949" data-was="R1,798" data-save="R849"
                    data-link="#YOUR-PAYSTACK-LINK-2" data-per="For 2 bottles (R474.50 each)">
-            <div>
-              <div class="name">2x Couple / Gym Pack</div>
-              <div class="per num">R474.50 per bottle</div>
+            <span class="txt">
+              <span class="name">2x Couple / Gym Pack</span>
+              <span class="per num">R474.50 per bottle</span>
               <span class="save">Save R849</span>
-            </div>
-            <div class="amt num">R949<s>R1,798</s></div>
+            </span>
+            <span class="amt num">R949<s>R1,798</s></span>
           </label>
 
           <label class="bundle">
@@ -384,12 +392,12 @@
             <input type="radio" name="bundle" value="4"
                    data-name="4x Family Water-Outage Pack" data-price="R1,699" data-was="R3,596" data-save="R1,897"
                    data-link="#YOUR-PAYSTACK-LINK-4" data-per="For 4 bottles (R424.75 each)">
-            <div>
-              <div class="name">4x Family Water-Outage Pack</div>
-              <div class="per num">R424.75 per bottle</div>
+            <span class="txt">
+              <span class="name">4x Family Water-Outage Pack</span>
+              <span class="per num">R424.75 per bottle</span>
               <span class="save">Save R1,897</span>
-            </div>
-            <div class="amt num">R1,699<s>R3,596</s></div>
+            </span>
+            <span class="amt num">R1,699<s>R3,596</s></span>
           </label>
         </fieldset>
 
@@ -454,7 +462,7 @@
           </tr>
         </tbody>
       </table>
-      <p class="compare-foot">Bottled water figure: about 2 L a day per person, bought as single-serve bottles at SA supermarket prices. LifeStraw is a trademark of its owner; price is the recommended SA retail price at time of writing.</p>
+      <p class="compare-foot">Bottled water figure: about 2 L a day per person, bought as single-serve bottles at SA supermarket prices. LifeStraw is a trademark of its owner; HydroFold SA is not affiliated with LifeStraw.</p>
     </div>
   </section>
 
@@ -467,7 +475,7 @@
       <ol class="steps">
         <li><span class="n">1</span><div><h3>Fill from any tap</h3><p>Kitchen, office, gym or petrol-station tap. 650 ml in one go.</p></div></li>
         <li><span class="n">2</span><div><h3>Sip through the filter</h3><p>Water passes the mesh, the carbon and the hollow-fibre membrane before it reaches you. Chlorine taste gone.</p></div></li>
-        <li><span class="n">3</span><div><h3>Fold it flat</h3><p>Empty, push down, clip shut. 6 cm tall — into a pocket, handbag or gym bag side-pouch.</p></div></li>
+        <li><span class="n">3</span><div><h3>Fold it flat</h3><p>Empty it and press it down. 6 cm tall — into a pocket, handbag or gym bag side-pouch.</p></div></li>
       </ol>
     </div>
   </section>
@@ -503,28 +511,28 @@
 
         <details>
           <summary>How long does the filter last?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="ans"><p>Each filter cartridge is rated for 1,000 litres. Drinking around 5 litres a day, that's about six months. When water starts flowing slowly or the taste changes, twist out the old cartridge and fit a replacement — the bottle itself keeps going.</p></div>
+          <div class="ans"><p>Each filter cartridge is rated for 1,000 litres. Drinking around 5 litres a day, that's about six months. When water starts flowing slowly or the taste changes, swap in a replacement cartridge — the bottle itself keeps going.</p></div>
         </details>
 
         <details>
           <summary>Is the silicone safe to drink from?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="ans"><p>Yes. The collapsible body is made from BPA-free, food-grade silicone — the same type of material used for baby-bottle teats and kitchen spatulas. It doesn't hold flavours the way cheap plastic does. Rinse with warm water and a drop of dish soap.</p></div>
+          <div class="ans"><p>Yes. The collapsible body is made from BPA-free, food-grade silicone — the same type of material used for baby-bottle teats and kitchen spatulas. Rinse with warm water and a drop of dish soap.</p></div>
         </details>
 
         <details>
           <summary>How fast is delivery, and what does it cost?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="ans"><p>Delivery is free anywhere in South Africa. Choose a Pudo locker near you or door-to-door with The Courier Guy at checkout. Orders arrive in 3–5 working days once dispatched, and you get a tracking number by SMS and email.</p>
+          <div class="ans"><p>Delivery is free anywhere in South Africa — to a Pudo locker near you, or to your door with The Courier Guy. Orders arrive in 3–5 working days once dispatched, and we send your tracking details as soon as your parcel leaves.</p>
           <p>Batch #1 is a pre-order: orders ship in the sequence they were placed.</p></div>
         </details>
 
         <details>
           <summary>How does the 30-day money-back guarantee work?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="ans"><p>You have 30 days from delivery. Email us your order number, send the bottle back via Pudo, and we refund the full purchase price to your card — no questions, no restocking fee.</p></div>
+          <div class="ans"><p>You have 30 days from delivery. Contact us with your order number, send the bottle back, and we refund the full purchase price.</p></div>
         </details>
 
         <details>
           <summary>What does it not do?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="ans"><p>It's a filter, not a desalinator: it won't make seawater drinkable, and it doesn't remove dissolved salts or heavy minerals. Use it with cold tap water, not hot water.</p></div>
+          <div class="ans"><p>It's a filter, not a desalinator: it won't make seawater drinkable, and it doesn't remove dissolved salts or minerals. Use it with cold tap water, not hot water.</p></div>
         </details>
 
         <details>
@@ -638,6 +646,7 @@
     document.getElementById('barName').textContent = d.name;
     document.getElementById('barPrice').textContent = d.price + ' · free delivery';
     links.forEach(function(a){ a.setAttribute('href', d.link); });
+    radios.forEach(function(x){ x.closest('.bundle').classList.toggle('is-on', x.checked); });
     document.getElementById('ctaNote').classList.remove('show');
   }
   radios.forEach(function(r){ r.addEventListener('change', render); });
@@ -761,7 +770,10 @@
     var label, sub;
     if (t >= 0.97)      { label = '6 cm';   sub = 'folded flat'; }
     else if (t <= 0.03) { label = '650 ml'; sub = 'full'; }
-    else                { label = Math.round(650 * (1 - Math.min(1, t * 1.6)) / 10) * 10 + ' ml'; sub = 'folding…'; }
+    else {
+      var ml = Math.round(650 * (1 - Math.min(1, t * 1.6)) / 10) * 10;
+      label = ml > 0 ? ml + ' ml' : 'Empty'; sub = ml > 0 ? 'pouring out' : 'folding…';
+    }
     var mid = (y1 + y2) / 2, ly = Math.min(Math.max(mid, 40), BASE - 40);
     var bg = document.createElementNS(NS, 'rect');
     bg.setAttribute('x', dx - 40); bg.setAttribute('y', ly - 22); bg.setAttribute('width', 80); bg.setAttribute('height', 40); bg.setAttribute('rx', 6);
