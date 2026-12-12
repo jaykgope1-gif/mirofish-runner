@@ -367,7 +367,7 @@
           <s class="was num" id="heroWas">R899</s>
           <span class="save-pill" id="heroSave">SAVE R350 TODAY</span>
         </div>
-        <p class="price-sub" id="priceSub">For 2 bottles. Once-off — no subscription, no monthly water bill.</p>
+        <p class="price-sub" id="priceSub">For 2 bottles. Charged as $52 USD at checkout — once-off, no subscription.</p>
 
         <fieldset class="bundles">
           <legend>Choose your pack</legend>
@@ -423,7 +423,7 @@
           <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.5l6 2.5v4.5c0 3.8-2.6 6.6-6 8-3.4-1.4-6-4.2-6-8V4z" fill="none" stroke="#0c4a6e" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 9l2 2 4-4" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span><b>30-day money-back guarantee</b> — if you don't love it, send it back for a full refund.</span></li>
           <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="3" y="8" width="12" height="8" rx="1.5" fill="none" stroke="#0c4a6e" stroke-width="1.6"/><path d="M5.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="#0c4a6e" stroke-width="1.6"/></svg>
-            <span><b>Secure checkout</b> — pay by card or PayPal through Payhip. We never see your card details.</span></li>
+            <span><b>Secure checkout</b> — pay by card or PayPal through Payhip, in US dollars. South African cards are converted to Rand by your bank. We never see your card details.</span></li>
           <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.6a7.3 7.3 0 0 0-6.3 11l-1 3.8 3.9-1A7.3 7.3 0 1 0 9 1.6z" fill="none" stroke="#0c4a6e" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.4 5.6c.3-.4.7-.4.9 0l.6 1.3c.1.3 0 .5-.2.7l-.4.4c.4.9 1.2 1.7 2.1 2.1l.4-.4c.2-.2.4-.3.7-.2l1.3.6c.4.2.4.6 0 .9-.6.6-1.4.8-2.2.5A6.4 6.4 0 0 1 6 7.8c-.3-.8-.1-1.6.4-2.2z" fill="#0c4a6e"/></svg>
             <span><b>Questions before you order?</b> WhatsApp us on <a href="https://wa.me/27692898507?text=Hi%20HydroFold%20SA%2C%20I%20have%20a%20question%20about%20an%20order" rel="noopener">069 289 8507</a>.</span></li>
         </ul>
@@ -554,7 +554,7 @@
 
         <details>
           <summary>How do I pay?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="ans"><p>Pick your pack above and tap the green button. You'll go to our secure Payhip checkout, where you can pay by card or PayPal. Prices are shown in Rand and US dollars; the checkout shows the exact amount before you pay, and you get an order confirmation by email.</p></div>
+          <div class="ans"><p>Pick your pack above and tap the green button. You'll go to our secure Payhip checkout, where you can pay by card or PayPal. Checkout is in US dollars: $30, $52 or $95. If you pay with a South African card, your bank converts that to Rand at the day's exchange rate, so the amount on your statement can differ slightly from the Rand price shown here, and some banks add a small foreign-transaction fee. You get an order confirmation by email straight away.</p></div>
         </details>
       </div>
     </div>
@@ -574,7 +574,7 @@
 <footer>
   <div class="wrap">
     <div class="row">
-      <span>© <span id="yr">2026</span> HydroFold SA. Prices in South African Rand, with US dollar amounts for international buyers.</span>
+      <span>© <span id="yr">2026</span> HydroFold SA. Checkout is in US dollars; Rand prices are approximate and depend on your bank's exchange rate.</span>
       <span>WhatsApp <a href="https://wa.me/27692898507?text=Hi%20HydroFold%20SA%2C%20I%20have%20a%20question%20about%20an%20order" rel="noopener">069 289 8507</a> · <a href="#faq">Delivery &amp; returns</a> · <a href="#faq">FAQ</a></span>
     </div>
   </div>
@@ -664,7 +664,7 @@
     document.getElementById('heroPrice').textContent = d.price;
     document.getElementById('heroUsd').textContent = d.usd;
     document.getElementById('heroWas').textContent = d.was;
-    document.getElementById('priceSub').textContent = d.per + '. Once-off — no subscription, no monthly water bill.';
+    document.getElementById('priceSub').textContent = d.per + '. Charged as ' + d.usd + ' at checkout — once-off, no subscription.';
     document.getElementById('heroSave').textContent = 'SAVE ' + d.save + ' TODAY';
     document.getElementById('barName').textContent = d.name;
     document.getElementById('barPrice').textContent = d.price + ' (' + d.usd + ') · free SA delivery';

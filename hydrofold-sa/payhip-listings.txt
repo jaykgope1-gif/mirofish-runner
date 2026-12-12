@@ -1,0 +1,77 @@
+HYDROFOLD SA — PAYHIP LISTING SETUP
+Paste each block into the matching Payhip product (Products → Edit). Upload the matching image from payhip-images/.
+
+Settings to check on ALL THREE products:
+  - Product type: PHYSICAL (so checkout asks for a delivery address)
+  - Currency: USD (the store site says "charged in US dollars")
+  - Shipping: free within South Africa. If you don't ship abroad yet, restrict shipping to South Africa.
+  - Ask for a phone number at checkout if Payhip offers it (couriers / Pudo need it)
+
+
+------------------------------------------------------------
+LISTING 1  ·  payhip.com/b/5IYy3
+------------------------------------------------------------
+Title:  1x HydroFold Collapsible Filtered Bottle
+Price:  $30
+Image:  payhip-images/hydrofold-1x-bottle.png
+
+Description:
+One HydroFold collapsible filtered water bottle.
+
+Fill it at any tap and sip: water passes a 3-stage filter (mesh, activated carbon, hollow-fibre membrane) on its way to you, removing chlorine taste, sediment and microplastics. When it's empty, press it down to 6 cm and put it in your pocket or gym bag.
+
+- 650 ml capacity, folds to 6 cm
+- Replaceable filter, rated for 1,000 litres (about 6 months of daily use)
+- BPA-free, food-grade silicone
+- Free delivery anywhere in South Africa: Pudo locker or The Courier Guy, 3–5 working days once dispatched
+- 30-day money-back guarantee
+
+Batch #1 pre-order: orders ship in the sequence they were placed.
+Charged in US dollars. South African cards are converted to Rand by your bank.
+Questions: WhatsApp 069 289 8507
+
+
+------------------------------------------------------------
+LISTING 2  ·  payhip.com/b/jx2Jw
+------------------------------------------------------------
+Title:  2x HydroFold Couple / Gym Pack
+Price:  $52
+Image:  payhip-images/hydrofold-2x-couple-gym-pack.png
+
+Description:
+TWO HydroFold collapsible filtered water bottles: one for you, one for your partner or gym buddy.
+
+Fill at any tap and sip: each bottle's 3-stage filter (mesh, activated carbon, hollow-fibre membrane) removes chlorine taste, sediment and microplastics. Empty, each one presses down to 6 cm.
+
+- 2 bottles, 650 ml each, fold to 6 cm
+- Replaceable filters, each rated for 1,000 litres (about 6 months of daily use)
+- BPA-free, food-grade silicone
+- Free delivery anywhere in South Africa: Pudo locker or The Courier Guy, 3–5 working days once dispatched
+- 30-day money-back guarantee
+
+Batch #1 pre-order: orders ship in the sequence they were placed.
+Charged in US dollars. South African cards are converted to Rand by your bank.
+Questions: WhatsApp 069 289 8507
+
+
+------------------------------------------------------------
+LISTING 3  ·  payhip.com/b/vAO2L
+------------------------------------------------------------
+Title:  4x HydroFold Family Pack
+Price:  $95
+Image:  payhip-images/hydrofold-4x-family-pack.png
+
+Description:
+FOUR HydroFold collapsible filtered water bottles: one for everyone in the house, and ready for when the municipal water goes off.
+
+Fill at any tap and sip: each bottle's 3-stage filter (mesh, activated carbon, hollow-fibre membrane) removes chlorine taste, sediment and microplastics. Empty, they press down to 6 cm and fit in a drawer.
+
+- 4 bottles, 650 ml each, fold to 6 cm
+- Replaceable filters, each rated for 1,000 litres (about 6 months of daily use)
+- BPA-free, food-grade silicone
+- Free delivery anywhere in South Africa: Pudo locker or The Courier Guy, 3–5 working days once dispatched
+- 30-day money-back guarantee
+
+Batch #1 pre-order: orders ship in the sequence they were placed.
+Charged in US dollars. South African cards are converted to Rand by your bank.
+Questions: WhatsApp 069 289 8507
