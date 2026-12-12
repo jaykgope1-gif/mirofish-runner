@@ -87,6 +87,7 @@
   /* buy box */
   .price-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
   .price{font-size:36px;font-weight:850;color:var(--ink);letter-spacing:-.02em}
+  .usd-big{font-size:20px;font-weight:800;color:var(--ink-2)}
   .was{font-size:20px;color:var(--strike);text-decoration:line-through;text-decoration-thickness:2px}
   .save-pill{background:var(--go);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px}
   .price-sub{font-size:13.5px;color:var(--muted);margin:0 0 18px}
@@ -105,6 +106,7 @@
   .bundle .name{font-weight:800;font-size:15.5px;color:var(--text);line-height:1.25}
   .bundle .per{font-size:12.5px;color:var(--muted);margin-top:2px}
   .bundle .amt{text-align:right;font-weight:850;font-size:17px;color:var(--ink);line-height:1.15}
+  .bundle .amt .usd{display:block;font-size:13px;font-weight:800;color:var(--ink-2);margin-top:1px}
   .bundle .amt s{display:block;font-weight:600;font-size:12.5px;color:var(--strike)}
   .bundle .save{display:inline-block;margin-top:5px;font-size:12px;font-weight:800;color:var(--go-dark)}
   .flag{position:absolute;top:-10px;right:12px;background:var(--go);color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:3px 8px}
@@ -353,7 +355,8 @@
       <!-- Buy box -->
       <div class="hero-buy" id="buy">
         <div class="price-row">
-          <span class="price num" id="heroPrice">R549</span>
+          <span class="price num" id="heroPrice">R949</span>
+          <span class="usd-big num" id="heroUsd">$52 USD</span>
           <s class="was num" id="heroWas">R899</s>
           <span class="save-pill" id="heroSave">SAVE R350 TODAY</span>
         </div>
@@ -364,45 +367,45 @@
 
           <label class="bundle">
             <input type="radio" name="bundle" value="1"
-                   data-name="1x HydroFold Bottle" data-price="R549" data-was="R899" data-save="R350"
-                   data-link="#YOUR-PAYSTACK-LINK-1" data-per="For 1 bottle">
+                   data-name="1x HydroFold Bottle" data-price="R549" data-usd="$30 USD" data-was="R899" data-save="R350"
+                   data-link="https://payhip.com/b/5IYy3" data-per="For 1 bottle">
             <span class="txt">
               <span class="name">1x HydroFold Bottle</span>
               <span class="per num">R549 per bottle</span>
               <span class="save">Save R350</span>
             </span>
-            <span class="amt num">R549<s>R899</s></span>
+            <span class="amt num">R549<span class="usd">$30 USD</span><s>R899</s></span>
           </label>
 
           <label class="bundle">
             <span class="flag">Most popular</span>
             <input type="radio" name="bundle" value="2" checked
-                   data-name="2x Couple / Gym Pack" data-price="R949" data-was="R1,798" data-save="R849"
-                   data-link="#YOUR-PAYSTACK-LINK-2" data-per="For 2 bottles (R474.50 each)">
+                   data-name="2x Couple / Gym Pack" data-price="R949" data-usd="$52 USD" data-was="R1,798" data-save="R849"
+                   data-link="https://payhip.com/b/jx2Jw" data-per="For 2 bottles (R474.50 each)">
             <span class="txt">
               <span class="name">2x Couple / Gym Pack</span>
               <span class="per num">R474.50 per bottle</span>
               <span class="save">Save R849</span>
             </span>
-            <span class="amt num">R949<s>R1,798</s></span>
+            <span class="amt num">R949<span class="usd">$52 USD</span><s>R1,798</s></span>
           </label>
 
           <label class="bundle">
             <span class="flag alt">Best value</span>
             <input type="radio" name="bundle" value="4"
-                   data-name="4x Family Water-Outage Pack" data-price="R1,699" data-was="R3,596" data-save="R1,897"
-                   data-link="#YOUR-PAYSTACK-LINK-4" data-per="For 4 bottles (R424.75 each)">
+                   data-name="4x Family Pack" data-price="R1,699" data-usd="$95 USD" data-was="R3,596" data-save="R1,897"
+                   data-link="https://payhip.com/b/vAO2L" data-per="For 4 bottles (R424.75 each)">
             <span class="txt">
-              <span class="name">4x Family Water-Outage Pack</span>
+              <span class="name">4x Family Pack</span>
               <span class="per num">R424.75 per bottle</span>
               <span class="save">Save R1,897</span>
             </span>
-            <span class="amt num">R1,699<s>R3,596</s></span>
+            <span class="amt num">R1,699<span class="usd">$95 USD</span><s>R3,596</s></span>
           </label>
         </fieldset>
 
-        <a class="cta checkout-link" id="mainCta" href="#YOUR-PAYSTACK-LINK-2">
-          <span id="ctaText">Pre-order 2x Couple / Gym Pack — R949</span>
+        <a class="cta checkout-link" id="mainCta" href="https://payhip.com/b/jx2Jw">
+          <span id="ctaText">Pre-order 2x Couple / Gym Pack — R949 ($52 USD)</span>
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <p class="cta-note" id="ctaNote" role="status">Checkout is being connected — please check back shortly.</p>
@@ -413,7 +416,7 @@
           <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.5l6 2.5v4.5c0 3.8-2.6 6.6-6 8-3.4-1.4-6-4.2-6-8V4z" fill="none" stroke="#0c4a6e" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 9l2 2 4-4" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span><b>30-day money-back guarantee</b> — if you don't love it, send it back for a full refund.</span></li>
           <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="3" y="8" width="12" height="8" rx="1.5" fill="none" stroke="#0c4a6e" stroke-width="1.6"/><path d="M5.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="#0c4a6e" stroke-width="1.6"/></svg>
-            <span><b>Secure checkout</b> — card payments handled by Paystack / Yoco. We never see your card details.</span></li>
+            <span><b>Secure checkout</b> — pay by card or PayPal through Payhip. We never see your card details.</span></li>
         </ul>
       </div>
     </div>
@@ -537,7 +540,7 @@
 
         <details>
           <summary>How do I pay?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="ans"><p>Pick your pack above and tap the green button. You'll go to a secure Paystack / Yoco checkout page to pay by card. You'll get an order confirmation by email straight away.</p></div>
+          <div class="ans"><p>Pick your pack above and tap the green button. You'll go to our secure Payhip checkout, where you can pay by card or PayPal. Prices are shown in Rand and US dollars; the checkout shows the exact amount before you pay, and you get an order confirmation by email.</p></div>
         </details>
       </div>
     </div>
@@ -548,7 +551,7 @@
     <div class="wrap">
       <h2>Stop buying water. Start filtering it.</h2>
       <p class="lede" style="margin-left:auto;margin-right:auto">Batch #1 pre-orders are open now, with free delivery to any Pudo locker or door in South Africa.</p>
-      <a class="cta checkout-link" id="finalCta" href="#YOUR-PAYSTACK-LINK-2"><span id="finalCtaText">Pre-order 2x Couple / Gym Pack — R949</span></a>
+      <a class="cta checkout-link" id="finalCta" href="https://payhip.com/b/jx2Jw"><span id="finalCtaText">Pre-order 2x Couple / Gym Pack — R949 ($52 USD)</span></a>
       <p class="pay-line"><a href="#buy">Change pack</a> · 30-day money-back guarantee</p>
     </div>
   </section>
@@ -557,15 +560,15 @@
 <footer>
   <div class="wrap">
     <div class="row">
-      <span>© <span id="yr">2026</span> HydroFold SA. All prices in South African Rand, VAT inclusive.</span>
+      <span>© <span id="yr">2026</span> HydroFold SA. Prices in South African Rand, with US dollar amounts for international buyers.</span>
       <span><a href="#faq">Delivery &amp; returns</a> · <a href="#faq">FAQ</a></span>
     </div>
   </div>
 </footer>
 
 <div class="buybar" id="buybar" aria-hidden="true">
-  <div class="info"><b id="barName">2x Couple / Gym Pack</b><span id="barPrice" class="num">R949 · free delivery</span></div>
-  <a class="cta checkout-link" id="barCta" href="#YOUR-PAYSTACK-LINK-2" tabindex="-1">Pre-order</a>
+  <div class="info"><b id="barName">2x Couple / Gym Pack</b><span id="barPrice" class="num">R949 ($52 USD) · free SA delivery</span></div>
+  <a class="cta checkout-link" id="barCta" href="https://payhip.com/b/jx2Jw" tabindex="-1">Pre-order</a>
 </div>
 
 <!--
@@ -636,15 +639,16 @@
   function current(){ return document.querySelector('input[name="bundle"]:checked'); }
   function render(){
     var r = current(), d = r.dataset;
-    var label = 'Pre-order ' + d.name + ' — ' + d.price;
+    var label = 'Pre-order ' + d.name + ' — ' + d.price + ' (' + d.usd + ')';
     document.getElementById('ctaText').textContent = label;
     document.getElementById('finalCtaText').textContent = label;
     document.getElementById('heroPrice').textContent = d.price;
+    document.getElementById('heroUsd').textContent = d.usd;
     document.getElementById('heroWas').textContent = d.was;
     document.getElementById('priceSub').textContent = d.per + '. Once-off — no subscription, no monthly water bill.';
     document.getElementById('heroSave').textContent = 'SAVE ' + d.save + ' TODAY';
     document.getElementById('barName').textContent = d.name;
-    document.getElementById('barPrice').textContent = d.price + ' · free delivery';
+    document.getElementById('barPrice').textContent = d.price + ' (' + d.usd + ') · free SA delivery';
     links.forEach(function(a){ a.setAttribute('href', d.link); });
     radios.forEach(function(x){ x.closest('.bundle').classList.toggle('is-on', x.checked); });
     document.getElementById('ctaNote').classList.remove('show');
