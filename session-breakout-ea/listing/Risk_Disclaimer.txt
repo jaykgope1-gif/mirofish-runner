@@ -1,0 +1,7 @@
+Risk disclaimer
+
+Trading Forex and CFDs, including gold, carries a high level of risk and may not be suitable for all investors. You can lose some or all of your capital. Past performance, including backtest results, does not guarantee future results.
+
+Session Breakout EA is a tool that carries out a fixed set of rules. It does not guarantee profit and it is not financial advice. Use it only with money you can afford to lose, test it on a demo account first, and consider getting independent financial advice.
+
+You are responsible for the settings you choose and for every trade placed on your account. The developer is not responsible for any trading losses, missed trades, broker errors, internet or power outages, or differences between backtest and live results.

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0}
+  .cover{width:1280px;height:720px;background:#0f172a;color:#e2e8f0;display:grid;grid-template-columns:520px 1fr;
+         font-family:Inter,sans-serif;box-sizing:border-box;padding:72px 64px 64px 72px;gap:40px}
+  .kicker{font:500 15px/1 "JetBrains Mono",monospace;color:#64748b;letter-spacing:.02em}
+  h1{font:700 74px/0.98 "Inter Display",Inter,sans-serif;letter-spacing:-0.03em;margin:22px 0 24px;color:#f8fafc}
+  .lede{font-size:21px;line-height:1.45;color:#94a3b8;margin:0 0 40px;max-width:440px}
+  .rules{border-top:1px solid #1e293b;font:400 16px/1 "JetBrains Mono",monospace}
+  .rules div{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid #1e293b}
+  .rules span:first-child{color:#64748b}
+  .rules span:last-child{color:#e2e8f0}
+  .g{color:#22c55e!important}.r{color:#ef4444!important}
+  .chart{align-self:center}
+</style></head>
+<body>
+<div class="cover">
+  <div>
+    <div class="kicker">MetaTrader 5 Expert Advisor</div>
+    <h1>Session<br>Breakout EA</h1>
+    <p class="lede">Marks the high and low of a time window, then trades the side that breaks. One Buy and one Sell a day at most.</p>
+    <div class="rules">
+      <div><span>Range window</span><span>08:00 - 10:00</span></div>
+      <div><span>Entry window</span><span>10:00 - 18:00</span></div>
+      <div><span>Buy</span><span class="g">Bid above range high</span></div>
+      <div><span>Sell</span><span class="r">Bid below range low</span></div>
+      <div><span>Every trade</span><span>stop loss at entry</span></div>
+    </div>
+  </div>
+  <div class="chart" id="c"></div>
+</div>
+<script src="chart.js"></script>
+<script>
+  document.getElementById('c').innerHTML =
+    chartSVG({ w: 620, h: 520, pad: [30, 8, 40, 8], after: 12, labels: true, bg: false, stroke: 2, gap: 0.36 });
+</script></body></html>

@@ -1,0 +1,47 @@
+Session Breakout EA
+
+Session Breakout EA trades one of the oldest intraday ideas: the breakout of a fixed time range. It marks the high and low of a window you choose (default 08:00-10:00 broker server time) and enters when price leaves that range.
+
+How it trades
+- Builds the range from M1 bars that open inside the window, so it works the same on any chart timeframe.
+- From the end of the range until TradeEndHour, it opens at most one Buy (Bid above the range high) and at most one Sell (Bid below the range low) per day.
+- Every trade is sent with a stop loss, and with a take profit unless you set it to 0.
+- Optional trailing stop that only moves the stop in the trade's favour.
+- Optional daily close hour for traders who do not want to hold positions overnight.
+- Remembers which side it has already traded today, even after a terminal restart or a timeframe change.
+
+Risk and order handling
+- Fixed lot, or a lot size calculated from a % of balance and the stop loss distance.
+- If free margin is too low, the lot is reduced; if even the minimum lot does not fit, the trade is skipped.
+- A risk-based lot below the broker minimum is skipped, never rounded up.
+- Respects the broker's stop level, freeze level, volume step, volume limit and trade mode (long only / short only).
+- On netting accounts it never opens an order that would close or reverse an existing position.
+- Optional maximum spread filter and breakout buffer.
+
+Symbols
+Designed for XAUUSD and the major Forex pairs. The pip size is set automatically for 2, 3, 4 and 5-digit quotes. For gold (symbols containing XAU or GOLD) the pip size is the GoldPipSize input, 0.10 by default.
+
+On-chart panel
+Shows the range high and low, whether today's Buy and Sell have been taken, the lot mode, the stop settings and what the EA is doing now. The range is drawn as a box with dotted lines across the entry window.
+
+Inputs
+AuthorizedAccount - 0 = any account.
+FixedLotSize - lot used when RiskPercent is 0.
+RiskPercent - % of balance risked per trade, 0 = fixed lot.
+RangeStartHour, RangeEndHour - the range window, server time.
+TradeEndHour - no new entries from this hour.
+CloseAtHour - close this EA's positions at this hour, -1 = off.
+StopLossPips, TakeProfitPips - TP 0 = no take profit.
+TrailingStopPips, TrailingStepPips - trailing 0 = off.
+BreakoutBufferPips - extra distance beyond the range before entry.
+MaxSpreadPips - skip entries while the spread is wider, 0 = off.
+GoldPipSize - pip size for gold symbols.
+MagicNumber, MaxSlippagePoints, TradeComment.
+ShowPanel, DrawRange.
+
+Before you use it
+- Check your broker's server time zone and set the session hours to match the session you want.
+- Test it in the Strategy Tester on your broker's data, then on a demo account, before trading live.
+- Gold moves much further than Forex pairs. A 30-pip stop on gold is a 3.00 USD move, which is very tight. Test gold with wider stops.
+
+Risk disclaimer: Trading Forex and CFDs, including gold, carries a high level of risk and may not be suitable for all investors. You can lose some or all of your capital. Past performance, including backtest results, does not guarantee future results. This Expert Advisor carries out a fixed set of rules and does not guarantee profit. Use it only with money you can afford to lose.

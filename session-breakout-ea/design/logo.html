@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#0f172a}</style></head>
+<body><div id="c"></div>
+<script src="chart.js"></script>
+<script>
+  // 200x200 MQL5 logo: 4 range candles + 3 after, the third breaking out
+  document.getElementById('c').innerHTML =
+    chartSVG({ w: 200, h: 200, pad: [30, 24, 36, 24], after: 3, stroke: 4, gap: 0.26, minP: 37, maxP: 68, rangeSel: [1, 2, 3, 4], lines: 'high' });
+</script></body></html>

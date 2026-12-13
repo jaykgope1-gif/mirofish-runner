@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Session Breakout EA - User guide</title>
+<style>
+  @page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font: 400 10.2pt/1.5 Inter, sans-serif; color: #0f172a; margin: 0; }
+  h1 { font: 700 34pt/1 "Inter Display", Inter, sans-serif; letter-spacing: -0.03em; margin: 6mm 0 3mm; }
+  h2 { font: 700 15pt/1.2 "Inter Display", Inter, sans-serif; letter-spacing: -0.01em; margin: 9mm 0 2.5mm;
+       padding-top: 3mm; border-top: 1.5px solid #0f172a; break-after: avoid; }
+  h2 .n { font: 500 10pt "JetBrains Mono", monospace; color: #64748b; margin-right: 3mm; vertical-align: 2px; }
+  h3 { font: 600 10.5pt/1.3 Inter, sans-serif; margin: 5mm 0 1.5mm; break-after: avoid; }
+  p { margin: 0 0 2.6mm; }
+  .kicker { font: 500 9pt "JetBrains Mono", monospace; color: #64748b; }
+  .lede { font-size: 12.5pt; line-height: 1.45; color: #334155; max-width: 150mm; margin-bottom: 6mm; }
+  code, .mono { font: 500 9pt "JetBrains Mono", monospace; }
+  code { background: #f1f5f9; padding: 0.3mm 1.2mm; border-radius: 1mm; }
+  .diagram { background: #0f172a; padding: 5mm 4mm 2mm; margin: 2mm 0 6mm; }
+  .diagram svg { display: block; width: 100%; height: auto; }
+  ol, ul { margin: 0 0 3mm; padding-left: 5.5mm; }
+  li { margin: 0 0 1.4mm; }
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 4mm; font-size: 9.2pt; }
+  th { text-align: left; font: 600 8.4pt Inter, sans-serif; color: #64748b; text-transform: uppercase;
+       letter-spacing: 0.04em; border-bottom: 1.5px solid #0f172a; padding: 1.5mm 2mm 1.5mm 0; }
+  td { border-bottom: 1px solid #e2e8f0; padding: 1.8mm 2mm 1.8mm 0; vertical-align: top; }
+  tr { break-inside: avoid; }
+  td:first-child { white-space: nowrap; }
+  td.def { font: 500 9pt "JetBrains Mono", monospace; color: #475569; white-space: nowrap; }
+  .note { border-left: 3px solid #0f172a; padding: 1mm 0 1mm 4mm; margin: 3mm 0 4mm; color: #1e293b; }
+  .warn { border-left-color: #ef4444; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+  .contents { font: 400 9.5pt/1.9 "JetBrains Mono", monospace; color: #334155; columns: 2; column-gap: 10mm; margin-top: 4mm; }
+  .page-break { break-before: page; }
+  .g { color: #15803d; } .r { color: #b91c1c; }
+  .small { font-size: 8.8pt; color: #475569; }
+</style></head>
+<body>
+
+<div class="kicker">MetaTrader 5 Expert Advisor · User guide · version 1.00</div>
+<h1>Session Breakout EA</h1>
+<p class="lede">The EA marks the high and low of a time window, then trades the side that breaks out. It opens at most one Buy and one Sell a day, and every trade has a stop loss from the moment it opens.</p>
+
+<div class="diagram" id="d"></div>
+
+<div class="cols">
+  <div>
+    <h3>The daily cycle (default settings)</h3>
+    <table>
+      <tr><td class="def">08:00-10:00</td><td>Records the high and low of the M1 bars in this window.</td></tr>
+      <tr><td class="def">10:00-18:00</td><td><span class="g">Buy</span> once if Bid goes above the high. <span class="r">Sell</span> once if Bid goes below the low.</td></tr>
+      <tr><td class="def">18:00</td><td>No new trades. Open trades run until stop loss, take profit or your close hour.</td></tr>
+      <tr><td class="def">00:00</td><td>New server day: the range and both sides reset.</td></tr>
+    </table>
+  </div>
+  <div>
+    <h3>Contents</h3>
+    <div class="contents">
+      1 Install<br>2 First run<br>3 Server time<br>4 How it trades<br>5 Inputs<br>6 Presets<br>7 The panel<br>8 Troubleshooting<br>9 Licence and support<br>10 Risk
+    </div>
+  </div>
+</div>
+
+<h2 class="page-break"><span class="n">01</span>Install</h2>
+<ol>
+  <li>In MetaTrader 5 click <b>File &gt; Open Data Folder</b>.</li>
+  <li>Open <code>MQL5</code>, then <code>Experts</code>, and copy <code>SessionBreakoutEA.ex5</code> into it.</li>
+  <li>Back in MetaTrader 5, right-click <b>Expert Advisors</b> in the Navigator window and click <b>Refresh</b>.</li>
+  <li>Open a chart of the symbol you want to trade. Any timeframe works: the EA always reads M1 data.</li>
+  <li>Drag <b>SessionBreakoutEA</b> onto the chart. On the <b>Common</b> tab tick <b>Allow Algo Trading</b>.</li>
+  <li>On the <b>Inputs</b> tab click <b>Load</b> and pick the preset for your symbol (see section 6), then click OK.</li>
+  <li>Make sure the <b>Algo Trading</b> button in the toolbar is green.</li>
+</ol>
+<p>The panel appears in the top-left corner of the chart. If it says the EA is waiting for the range, it is working.</p>
+<div class="note">Run one copy of the EA per symbol. To run two copies on the same symbol, give each one a different <code>MagicNumber</code>, or they will treat each other's trades as their own.</div>
+
+<h2><span class="n">02</span>First run: test before you trade</h2>
+<ol>
+  <li><b>Backtest.</b> Open <b>View &gt; Strategy Tester</b>, choose <i>Expert Advisor</i> and SessionBreakoutEA, pick your symbol and at least one or two years of data, and choose <i>Every tick based on real ticks</i> if your broker offers it. Load the preset on the Inputs tab and click Start.</li>
+  <li><b>Demo.</b> Run it on a demo account for a few weeks with the same settings, to see how it behaves with your broker's real spreads and execution.</li>
+  <li><b>Live, small.</b> Only then use a live account, starting with the smallest lot.</li>
+</ol>
+<p>The Strategy Tester always works, on any account, so you can test as much as you like before using your licence.</p>
+
+<h2><span class="n">03</span>Server time</h2>
+<p>All hours are <b>broker server time</b>, the time shown in the Market Watch window, not your local time. Brokers use different time zones, so 08:00 on one server can be a different moment in the market than 08:00 on another.</p>
+<p>Many brokers use GMT+2 in winter and GMT+3 in summer. On those servers 08:00 is 06:00 in London all year. To build the range on a different part of the day, work out what that time is on your server and change <code>RangeStartHour</code>, <code>RangeEndHour</code> and <code>TradeEndHour</code>.</p>
+
+<h2><span class="n">04</span>How it trades</h2>
+<ul>
+  <li><b>Range.</b> The high and low of every M1 bar that opens from <code>RangeStartHour</code> up to, but not including, <code>RangeEndHour</code>.</li>
+  <li><b>Buy.</b> In the entry window, when Bid goes above the range high plus <code>BreakoutBufferPips</code>. At most one Buy per server day.</li>
+  <li><b>Sell.</b> When Bid goes below the range low minus <code>BreakoutBufferPips</code>. At most one Sell per server day.</li>
+  <li><b>Both sides.</b> On a day when price breaks both ways, a hedging account can hold a Buy and a Sell at the same time. On a netting account (one position per symbol) the EA waits until the first position is closed, because a second order would close or reverse it.</li>
+  <li><b>Stops.</b> The stop loss and take profit are sent with the order. If your broker has a minimum stop distance and your setting is closer than that, the EA moves the stop out to the minimum.</li>
+  <li><b>Trailing stop.</b> Once a trade is <code>TrailingStopPips</code> in profit, the stop follows price at that distance. It only ever moves in the trade's favour, by at least <code>TrailingStepPips</code> at a time.</li>
+  <li><b>Late start.</b> If you attach the EA during the entry window and price is already beyond the range, it opens the trade straight away. Attach it before <code>RangeEndHour</code> if you only want fresh breakouts.</li>
+  <li><b>Restarts.</b> After a restart, a timeframe change or a reconnect, the EA reads today's trade history so it never takes the same side twice in one day.</li>
+</ul>
+
+<h3>Pips</h3>
+<p>On 5 and 3-digit quotes (EURUSD 1.08345, USDJPY 151.234) one pip is 10 points. On 4 and 2-digit quotes one pip is 1 point. On symbols whose name contains XAU or GOLD one pip is <code>GoldPipSize</code>, 0.10 by default, so 30 pips on gold is a 3.00 move. The panel shows the pip size in use.</p>
+
+<h3>Lot size</h3>
+<p>With <code>RiskPercent</code> at 0 every trade uses <code>FixedLotSize</code>. Above 0, the EA works out the lot so that hitting the stop loss loses that percentage of your balance, using your broker's own profit calculation. Either way the lot is rounded down to your broker's lot step. If free margin is too low, the lot is reduced until it fits. If even the smallest lot does not fit, or a risk-based lot comes out below the smallest lot, the trade is skipped rather than made bigger.</p>
+
+<h2><span class="n">05</span>Inputs</h2>
+<table>
+  <tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+  <tr><td><code>AuthorizedAccount</code></td><td class="def">0</td><td>Leave at 0. If you enter an account number, the EA only runs on that account.</td></tr>
+  <tr><td><code>FixedLotSize</code></td><td class="def">0.01</td><td>Lot for every trade when RiskPercent is 0.</td></tr>
+  <tr><td><code>RiskPercent</code></td><td class="def">0</td><td>% of balance to lose if the stop is hit. 0 = use FixedLotSize. Maximum 50.</td></tr>
+  <tr><td><code>RangeStartHour</code></td><td class="def">8</td><td>First hour of the range, server time (0-22).</td></tr>
+  <tr><td><code>RangeEndHour</code></td><td class="def">10</td><td>End of the range and start of entries (1-23). Must be after RangeStartHour.</td></tr>
+  <tr><td><code>TradeEndHour</code></td><td class="def">18</td><td>No new entries from this hour (up to 24). Open trades are not closed.</td></tr>
+  <tr><td><code>CloseAtHour</code></td><td class="def">-1</td><td>Close this EA's open trades at this hour each day. -1 = off. Must be TradeEndHour or later, at most 23.</td></tr>
+  <tr><td><code>StopLossPips</code></td><td class="def">30</td><td>Stop loss distance in pips. Required.</td></tr>
+  <tr><td><code>TakeProfitPips</code></td><td class="def">60</td><td>Take profit distance. 0 = no take profit.</td></tr>
+  <tr><td><code>TrailingStopPips</code></td><td class="def">0</td><td>Trailing distance. 0 = off.</td></tr>
+  <tr><td><code>TrailingStepPips</code></td><td class="def">1</td><td>The stop only moves when it can move at least this far.</td></tr>
+  <tr><td><code>BreakoutBufferPips</code></td><td class="def">0</td><td>Price must go this far beyond the range before entry. Filters touches.</td></tr>
+  <tr><td><code>MaxSpreadPips</code></td><td class="def">0</td><td>No entry while the spread is wider than this. 0 = off.</td></tr>
+  <tr><td><code>GoldPipSize</code></td><td class="def">0.10</td><td>Pip size for XAU / GOLD symbols.</td></tr>
+  <tr><td><code>MagicNumber</code></td><td class="def">20261213</td><td>Tags this EA's trades. Use a different number for each copy on the same symbol.</td></tr>
+  <tr><td><code>MaxSlippagePoints</code></td><td class="def">30</td><td>Largest price difference accepted when an order fills, in points.</td></tr>
+  <tr><td><code>TradeComment</code></td><td class="def">SessionBreakout</td><td>Comment on each order, up to 31 characters.</td></tr>
+  <tr><td><code>ShowPanel</code></td><td class="def">true</td><td>Show the information panel.</td></tr>
+  <tr><td><code>DrawRange</code></td><td class="def">true</td><td>Draw the range box and the breakout lines.</td></tr>
+</table>
+<p class="small">If a combination does not make sense (for example a range that ends before it starts), the EA shows an alert that names the problem and does not start.</p>
+
+<h2><span class="n">06</span>Presets</h2>
+<p>Two <code>.set</code> files come with the EA. They are starting points for your own backtests, not optimised settings. Both use a fixed 0.01 lot.</p>
+<table>
+  <tr><th>Setting</th><th>EURUSD</th><th>XAUUSD</th></tr>
+  <tr><td>Stop loss</td><td class="def">30 pips</td><td class="def">150 pips (15.00)</td></tr>
+  <tr><td>Take profit</td><td class="def">60 pips</td><td class="def">300 pips (30.00)</td></tr>
+  <tr><td>Trailing stop / step</td><td class="def">off</td><td class="def">100 / 10 pips</td></tr>
+  <tr><td>Breakout buffer</td><td class="def">0</td><td class="def">5 pips (0.50)</td></tr>
+  <tr><td>Max spread</td><td class="def">2 pips</td><td class="def">5 pips (0.50)</td></tr>
+</table>
+<div class="note warn">Do not use the EURUSD preset on gold. Gold moves far more than a Forex pair, and a 30-pip stop on gold is only a 3.00 move, which normal price movement hits often.</div>
+
+<h2><span class="n">07</span>The panel</h2>
+<table>
+  <tr><th>Line</th><th>Meaning</th></tr>
+  <tr><td>Range</td><td>The window and, once it has closed, the high, the low and the size in pips.</td></tr>
+  <tr><td>Entries</td><td>The entry window and whether it is open now.</td></tr>
+  <tr><td>Buy / Sell</td><td><i>taken today</i>, or the price Bid has to cross, or <i>stopped for today</i> after three failed orders.</td></tr>
+  <tr><td>Lot</td><td>Fixed lot or % risk per trade.</td></tr>
+  <tr><td>SL / TP / Trail</td><td>Your stop settings in pips and the pip size the EA uses for this symbol.</td></tr>
+  <tr><td>Now</td><td>What the EA is doing. The messages are explained below.</td></tr>
+</table>
+
+<h2><span class="n">08</span>Troubleshooting</h2>
+<table>
+  <tr><th>Message or problem</th><th>What to do</th></tr>
+  <tr><td>Waiting for M1 history of the range window</td><td>The terminal has not loaded today's M1 bars yet. Open an M1 chart of the symbol once, or wait a minute. If the market was closed during the range window, there is no range that day.</td></tr>
+  <tr><td>Algo Trading is switched off in the terminal</td><td>Click the Algo Trading button in the toolbar so it turns green.</td></tr>
+  <tr><td>Allow Algo Trading is off in the EA settings</td><td>Press F7 on the chart, open the Common tab and tick Allow Algo Trading.</td></tr>
+  <tr><td>The broker does not allow EAs on this account</td><td>Ask your broker to enable automated trading for the account.</td></tr>
+  <tr><td>Spread ... is above MaxSpreadPips, waiting</td><td>Normal around news and the daily rollover. Raise MaxSpreadPips or set it to 0 if your broker's normal spread is wider.</td></tr>
+  <tr><td>Risk lot is below the broker minimum, trade skipped</td><td>Your balance and stop distance give a lot smaller than the broker allows. Raise RiskPercent, shorten the stop, or use a fixed lot.</td></tr>
+  <tr><td>Not enough free margin for the minimum lot</td><td>Deposit more, close other trades, or lower FixedLotSize or RiskPercent.</td></tr>
+  <tr><td>Netting account: waiting for the open position to close</td><td>Your account allows one position per symbol. The EA waits instead of reversing your trade.</td></tr>
+  <tr><td>Buy failed / Sell failed with a code</td><td>The broker refused the order. The code and reason are also in the Experts tab. After three hard refusals on one side, that side stops for the day.</td></tr>
+  <tr><td>Alert: licensed to a different MT5 account</td><td>The file is locked to another account number. Ask for a copy licensed to your account.</td></tr>
+  <tr><td>No trades in a backtest</td><td>Check that the hours fit your broker's server time and that the test covers weekdays with data.</td></tr>
+</table>
+
+<h2><span class="n">09</span>Licence and support</h2>
+<p>If you bought the EA on the MQL5 Market, MQL5 handles the licence and the activations. If you bought it directly, your copy is locked to the MT5 account number you gave when you bought it. It runs on that account only, and the Strategy Tester runs on any account. If you change account, ask for a new copy.</p>
+<p>For help, message me through the platform you bought from: MQL5 messages, or a reply to your Payhip receipt email. Include a screenshot of the panel and the lines from the Experts tab.</p>
+
+<h2><span class="n">10</span>Risk</h2>
+<p class="small">Trading Forex and CFDs, including gold, carries a high level of risk and may not be suitable for all investors. You can lose some or all of your capital. Past performance, including backtest results, does not guarantee future results. Session Breakout EA is a tool that carries out a fixed set of rules. It does not guarantee profit and it is not financial advice. Use it only with money you can afford to lose, test it on a demo account first, and consider getting independent financial advice. You are responsible for the settings you choose and for every trade placed on your account. The developer is not responsible for any trading losses, missed trades, broker errors, internet or power outages, or differences between backtest and live results.</p>
+
+<script src="chart.js"></script>
+<script>
+  document.getElementById('d').innerHTML =
+    chartSVG({ w: 640, h: 300, pad: [26, 8, 34, 8], after: 12, labels: true, bg: false, stroke: 1.6, gap: 0.36 });
+</script>
+</body></html>

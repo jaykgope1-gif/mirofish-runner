@@ -1,0 +1,29 @@
+PRODUCT TITLE
+Session Breakout EA for MetaTrader 5
+
+DESCRIPTION
+An Expert Advisor for MetaTrader 5 that trades the breakout of a time range you choose.
+
+It marks the high and low of a window in your broker's server time (08:00-10:00 by default). From 10:00 until 18:00 it opens at most one Buy, when price breaks above the high, and at most one Sell, when price breaks below the low. Then it stops for the day and starts again tomorrow.
+
+What it does
+- Every trade has a stop loss. Take profit and trailing stop are optional.
+- Lot size: a fixed lot, or a % of your balance worked out from the stop loss distance.
+- If your free margin is too low it reduces the lot, and if even the smallest lot will not fit it skips the trade.
+- It follows your broker's rules for minimum stop distance, freeze level and lot steps.
+- After a restart it checks your trade history, so it never takes a second Buy or Sell on the same day.
+- An on-chart panel shows the range, today's Buy and Sell status and what the EA is doing.
+- Works on XAUUSD and Forex pairs (2, 3, 4 and 5-digit quotes).
+
+What you get
+- SessionBreakoutEA.ex5, licensed to your MT5 account number
+- Starting presets for XAUUSD and EURUSD (.set files)
+- User guide (PDF): installing, every input explained, the panel messages, troubleshooting
+
+How the licence works
+This copy runs on one MT5 account. After you buy, reply to your receipt email with your MT5 account number (the login, not the password). You will get your licensed file within 24 hours. The Strategy Tester works without a licence, so you can backtest on any account.
+
+Please read before buying
+I do not promise profit, and nobody can honestly promise it with an EA. Backtest it on your broker's data and run it on a demo account before using real money. Gold moves fast, so use the wider gold preset, not the Forex one.
+
+Risk disclaimer: Trading Forex and CFDs, including gold, carries a high level of risk and may not be suitable for all investors. You can lose some or all of your capital. Past performance, including backtest results, does not guarantee future results. This Expert Advisor carries out a fixed set of rules and does not guarantee profit. Use it only with money you can afford to lose.
