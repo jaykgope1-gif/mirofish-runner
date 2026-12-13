@@ -1,16 +1,12 @@
 # Selling Session Breakout EA: step by step
 
-Work through these steps in order. Steps 1–3 happen on your Windows PC with MetaTrader 5.
+Work through these steps in order. Step 2 (backtest) needs MetaTrader 5 on your PC, logged in to a demo account at your broker.
 
-## 1. Compile (5 minutes)
+## 1. Compile: done
 
-1. In MetaTrader 5 press **F4** to open MetaEditor.
-2. In MetaEditor: **File > Open Data Folder**, go to `MQL5\Experts`, and copy `MQL5/Experts/SessionBreakoutEA.mq5` from this folder into it.
-3. Open the file in MetaEditor and press **F7**.
-4. The Errors tab at the bottom should end with `0 errors, 0 warnings`. That creates `SessionBreakoutEA.ex5` next to the `.mq5`.
-5. If you see any error or warning, copy the whole Errors tab and send it to me. I'll fix it.
+`build/SessionBreakoutEA.ex5` was compiled with the real MetaEditor (MT5 build 6410) on 13 Dec 2026: **0 errors, 0 warnings** (`build/compile_result.txt`). This is the unlocked file for the MQL5 Market.
 
-The code was checked here with a strict C++ build (0 warnings) and 30+ simulated scenarios (see `tools/sim`), but MetaEditor itself could not run here. That's why step 4 matters.
+To recompile after a change, press F7 in MetaEditor on Windows, or run `tools/compile_wine.sh` in a cloud session set up as described at the top of that script.
 
 ## 2. Backtest before you list anything (1–2 evenings)
 
@@ -62,7 +58,7 @@ You can do both. **Never upload a locked copy to MQL5**: `LOCKED_ACCOUNT` and `A
    ```
    tools/make_buyer_copy.sh 12345678
    ```
-   Open `buyer_copies/SessionBreakoutEA_12345678.mq5` in MetaEditor, press F7, and email the buyer **only** `SessionBreakoutEA_12345678.ex5`. Never send the `.mq5` source.
+   Then compile it: open `buyer_copies/SessionBreakoutEA_12345678.mq5` in MetaEditor and press F7, or run `tools/compile_wine.sh buyer_copies/SessionBreakoutEA_12345678.mq5`. Email the buyer **only** `SessionBreakoutEA_12345678.ex5`. Never send the `.mq5` source.
 6. The description promises the file within 24 hours. Keep that promise or change the wording.
 
 The lock checks the account number, so a buyer can't share their copy with someone on another account. It is not unbreakable (no MT5 lock is), but it stops casual sharing.
@@ -72,6 +68,8 @@ The lock checks the account number, so a buyer can't share their copy with someo
 | Path | What it is |
 |---|---|
 | `MQL5/Experts/SessionBreakoutEA.mq5` | The EA source. Keep it private. |
+| `build/SessionBreakoutEA.ex5` | Compiled EA, unlocked, for the MQL5 Market |
+| `tools/compile_wine.sh` | Compile with MetaEditor under Wine on Linux |
 | `presets/*.set` | Starting presets for XAUUSD and EURUSD (MT5 UTF-16 format) |
 | `listing/MQL5_Market_Description.txt` | MQL5 product description |
 | `listing/Payhip_Description.txt` | Payhip title and description |
